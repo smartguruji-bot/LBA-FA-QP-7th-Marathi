@@ -2,953 +2,1519 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1e1b4b">
-<meta name="description" content="इयत्ता 5 वी गणित विषयासाठी मराठी माध्यमातील LBA आधारित प्रश्नपत्रिका जनरेटर - SmartGuruji.">
-<title>इयत्ता 5 वी गणित LBA प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>इयत्ता 7 वी मराठी (प्रथम भाषा) - LBA / FA 15/20/30 गुण प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-
-/* =========================================================
-   SMARTGURUJI CLASS 5 MATHS LBA GENERATOR
-   UNIQUE CLASSES & IDS FOR WORDPRESS / BLOCKSY SECURITY
-   ========================================================= */
-
-#sgM5LbaWrapper,
-#sgM5LbaWrapper * {
-    box-sizing: border-box;
+body{margin:0;padding:0;background:#f1f5f9;color:#1e293b;-webkit-text-size-adjust:100%}
+#sg7MarLba26Root,#sg7MarLba26Root *{box-sizing:border-box}
+#sg7MarLba26Root{width:100%;max-width:1180px;margin:20px auto;padding:0 10px;font-family:"Mukta","Noto Sans Devanagari","Nirmala UI",Mangal,sans-serif!important;color:#1e293b!important;font-size:1.2rem;line-height:1.55}
+#sg7MarLba26Root .sg7m26-shell{background:#fff;border:1px solid #e2e8f0;border-radius:22px;overflow:hidden;box-shadow:0 18px 38px rgba(15,23,42,.08)}
+#sg7MarLba26Root .sg7m26-hero{padding:28px 20px 24px;text-align:center;color:#fff!important;background:linear-gradient(135deg,#0f766e,#0369a1 55%,#1e3a8a)}
+#sg7MarLba26Root .sg7m26-brand{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:8px}
+#sg7MarLba26Root .sg7m26-logo{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);font-size:26px}
+#sg7MarLba26Root .sg7m26-brand h2{margin:0!important;color:#fff!important;font-size:1.9rem!important;font-weight:800}
+#sg7MarLba26Root .sg7m26-hero h3{margin:0!important;color:#e0f2fe!important;font-size:1.35rem!important;font-weight:700}
+#sg7MarLba26Root .sg7m26-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+#sg7MarLba26Root .sg7m26-tag{padding:5px 13px;border-radius:999px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.28);color:#fff!important;font-size:.9rem;font-weight:700}
+#sg7MarLba26Root .sg7m26-work{padding:24px;background:#f8fafc}
+#sg7MarLba26Root .sg7m26-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#sg7MarLba26Root .sg7m26-card{background:#fff;border:1px solid #cbd5e1;border-radius:16px;padding:16px 18px;box-shadow:0 4px 8px rgba(15,23,42,.03)}
+#sg7MarLba26Root .sg7m26-full{grid-column:1/-1}
+#sg7MarLba26Root .sg7m26-label{display:flex;align-items:center;gap:9px;margin-bottom:9px;font-weight:800;font-size:1.05rem;color:#0f172a!important}
+#sg7MarLba26Root .sg7m26-step{padding:2px 9px;border-radius:8px;background:#ccfbf1;color:#0f766e!important;font-size:.85rem;font-weight:800}
+#sg7MarLba26Root .sg7m26-control{width:100%;padding:10px 13px;border:2px solid #cbd5e1;border-radius:10px;background:#fff!important;color:#0f172a!important;font:600 1.02rem inherit;-webkit-appearance:none;appearance:none}
+#sg7MarLba26Root select.sg7m26-control{background-image:linear-gradient(45deg,transparent 50%,#334155 50%),linear-gradient(135deg,#334155 50%,transparent 50%);background-position:calc(100% - 18px) calc(50% - 2px),calc(100% - 12px) calc(50% - 2px);background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:36px}
+#sg7MarLba26Root .sg7m26-control:focus{outline:none;border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+#sg7MarLba26Root .sg7m26-marksTabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#sg7MarLba26Root .sg7m26-modeTabs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sg7MarLba26Root .sg7m26-tabBtn,#sg7MarLba26Root .sg7m26-markBtn{padding:11px 14px;border:2px solid #cbd5e1;border-radius:12px;background:#f8fafc;color:#1e293b!important;font:700 1rem inherit;cursor:pointer;transition:.2s;text-align:center}
+#sg7MarLba26Root .sg7m26-tabBtn:hover,#sg7MarLba26Root .sg7m26-markBtn:hover{border-color:#0f766e;background:#f0fdfa}
+#sg7MarLba26Root .sg7m26-tabBtn.sg7m26-active,#sg7MarLba26Root .sg7m26-markBtn.sg7m26-active{background:linear-gradient(135deg,#0f766e,#0369a1)!important;color:#fff!important;border-color:transparent;box-shadow:0 4px 12px rgba(3,105,161,.22)}
+#sg7MarLba26Root .sg7m26-lesson-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+#sg7MarLba26Root .sg7m26-catTabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#sg7MarLba26Root .sg7m26-catBtn{padding:5px 13px;border:1px solid #94a3b8;border-radius:20px;background:#fff;color:#1e293b!important;font:700 .9rem inherit;cursor:pointer}
+#sg7MarLba26Root .sg7m26-catBtn.sg7m26-catOn{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
+#sg7MarLba26Root .sg7m26-selectall{padding:7px 13px;border:0;border-radius:9px;background:#334155!important;color:#fff!important;font:700 .92rem inherit;cursor:pointer}
+#sg7MarLba26Root .sg7m26-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#sg7MarLba26Root .sg7m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:.98rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important;opacity:1!important;visibility:visible!important}
+#sg7MarLba26Root .sg7m26-lesson span{color:#0f172a!important;display:inline!important;visibility:visible!important}
+#sg7MarLba26Root .sg7m26-lesson:hover{background:#f0fdfa!important;border-color:#5eead4}
+#sg7MarLba26Root .sg7m26-lesson input{width:18px;height:18px;margin-top:3px;accent-color:#0f766e;flex-shrink:0}
+#sg7MarLba26Root .sg7m26-badge{display:inline-block!important;padding:1px 6px;border-radius:5px;font-size:.75rem!important;font-weight:800!important;margin-right:4px}
+#sg7MarLba26Root .sg7m26-bS1{background:#dbeafe!important;color:#1e40af!important}
+#sg7MarLba26Root .sg7m26-bS2{background:#fce7f3!important;color:#9d174d!important}
+#sg7MarLba26Root .sg7m26-actions{margin-top:18px;padding:16px;background:#fff;border:1px solid #cbd5e1;border-radius:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#sg7MarLba26Root .sg7m26-btn{width:100%;padding:12px 10px;border:0;border-radius:10px;color:#fff!important;font:800 .98rem inherit;cursor:pointer;transition:.2s;box-shadow:0 5px 12px rgba(15,23,42,.11)}
+#sg7MarLba26Root .sg7m26-btn:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.06)}
+#sg7MarLba26Root .sg7m26-btn:disabled{opacity:.5;cursor:not-allowed}
+#sg7MarLba26Root .sg7m26-generate{background:linear-gradient(135deg,#7c3aed,#5b21b6)!important}
+#sg7MarLba26Root .sg7m26-key{background:#d97706!important}
+#sg7MarLba26Root .sg7m26-preview{background:#2563eb!important}
+#sg7MarLba26Root .sg7m26-print{background:#059669!important}
+#sg7MarLba26Root .sg7m26-status{display:none;margin-top:14px;padding:10px 14px;border-radius:10px;font-size:1rem;font-weight:700;text-align:center}
+#sg7MarLba26Root .sg7m26-ok{display:block;background:#dcfce7;color:#166534;border:1px solid #86efac}
+#sg7MarLba26Root .sg7m26-warn{display:block;background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+#sg7MarLba26Root .sg7m26-previewArea{display:none;padding:24px;background:#e2e8f0;border-top:1px solid #cbd5e1;overflow-x:auto}
+#sg7MarLba26Root .sg7m26-previewBar{max-width:210mm;margin:0 auto 14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+#sg7MarLba26Root .sg7m26-miniTab{padding:7px 16px;border:2px solid #94a3b8;border-radius:50px;background:#fff;color:#1e293b!important;font:700 .95rem inherit;cursor:pointer}
+#sg7MarLba26Root .sg7m26-miniTab.sg7m26-active{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
+#sg7MarLba26Root .sg7m26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:15.5px;line-height:1.65;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
+#sg7MarLba26Root .sg7m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:9px;margin-bottom:14px}
+#sg7MarLba26Root .sg7m26-school{font-size:21px;font-weight:800;margin:0;color:#000!important}
+#sg7MarLba26Root .sg7m26-test{font-size:17px;font-weight:800;margin:3px 0 4px;color:#000!important}
+#sg7MarLba26Root .sg7m26-lessonInfo{font-size:13.5px;font-weight:700;color:#1e293b;margin:0 0 5px}
+#sg7MarLba26Root .sg7m26-modeBadge{display:inline-block;padding:2px 10px;border:1px solid #000;border-radius:4px;font-size:12.5px;font-weight:800;margin-bottom:5px}
+#sg7MarLba26Root .sg7m26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:14px;font-weight:800;flex-wrap:wrap;padding:0 4px}
+#sg7MarLba26Root .sg7m26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:13.5px;font-weight:700;flex-wrap:wrap}
+#sg7MarLba26Root .sg7m26-sec{margin-bottom:13px}
+#sg7MarLba26Root .sg7m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:800;margin:13px 0 7px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
+#sg7MarLba26Root .sg7m26-qmarks{font-size:13.5px;font-weight:800;white-space:nowrap;margin-left:10px}
+#sg7MarLba26Root .sg7m26-qblock{margin:7px 0 11px;break-inside:avoid;page-break-inside:avoid}
+#sg7MarLba26Root .sg7m26-q{margin:5px 0 4px 10px;font-weight:700}
+#sg7MarLba26Root .sg7m26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:4px 0 6px 24px;font-size:14px;font-weight:600;align-items:start}
+#sg7MarLba26Root .sg7m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:6px 0 11px 24px;font-size:13.5px;font-weight:700;color:#222}
+#sg7MarLba26Root .sg7m26-line{flex:1;height:24px;border-bottom:1.2px dotted #444}
+#sg7MarLba26Root .sg7m26-box{width:94%;height:88px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#e2e8f0 27px,#e2e8f0 28px)}
+#sg7MarLba26Root .sg7m26-medbox{height:122px}
+#sg7MarLba26Root .sg7m26-longbox{height:154px}
+#sg7MarLba26Root .sg7m26-qpOnly .sg7m26-qblock{margin:6px 0 8px}
+#sg7MarLba26Root .sg7m26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
+#sg7MarLba26Root .sg7m26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 12px}
+#sg7MarLba26Root .sg7m26-keyAns{margin:4px 0 4px 18px;color:#b91c1c;font-weight:700;font-size:14.5px}
+#sg7MarLba26Root .sg7m26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
+@media(max-width:900px){#sg7MarLba26Root .sg7m26-actions{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){#sg7MarLba26Root .sg7m26-grid,#sg7MarLba26Root .sg7m26-modeTabs,#sg7MarLba26Root .sg7m26-lessons{grid-template-columns:1fr}#sg7MarLba26Root .sg7m26-full{grid-column:auto}}
+@media(max-width:600px){#sg7MarLba26Root .sg7m26-work{padding:16px}#sg7MarLba26Root .sg7m26-actions{grid-template-columns:1fr;padding:14px}#sg7MarLba26Root .sg7m26-marksTabs{grid-template-columns:1fr}#sg7MarLba26Root .sg7m26-sheet{width:100%;min-height:auto;padding:12px;font-size:14px}#sg7MarLba26Root .sg7m26-options{grid-template-columns:1fr;margin-left:12px}#sg7MarLba26Root .sg7m26-ansLine,#sg7MarLba26Root .sg7m26-box{margin-left:8px;width:96%}}
+@media print{
+  body *{visibility:hidden}
+  #sg7MarLba26Root #sg7m26Paper,#sg7MarLba26Root #sg7m26Paper *{visibility:visible}
+  #sg7MarLba26Root #sg7m26KeySheet{display:none!important}
+  #sg7MarLba26Root #sg7m26Paper{position:absolute;left:0;top:0;width:100%;margin:0;box-shadow:none}
 }
-
-#sgM5LbaWrapper {
-    width: 100%;
-    max-width: 1180px;
-    margin: 28px auto;
-    padding: 0 10px;
-    font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", "Segoe UI", Arial, sans-serif;
-    color: #1e293b;
-}
-
-/* MAIN APP SHELL */
-#sgM5LbaWrapper .sg5-app-shell {
-    position: relative;
-    overflow: hidden;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 24px;
-    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
-}
-
-/* TOP HERO SECTION */
-#sgM5LbaWrapper .sg5-hero-banner {
-    position: relative;
-    overflow: hidden;
-    padding: 35px 25px 30px;
-    text-align: center;
-    color: #ffffff;
-    background: linear-gradient(135deg, #0ea5e9 0%, #3730a3 50%, #1e1b4b 100%);
-}
-
-#sgM5LbaWrapper .sg5-brand-flex {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 15px;
-}
-
-#sgM5LbaWrapper .sg5-logo-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    border: 1px solid rgba(255,255,255,0.4);
-    border-radius: 14px;
-    background: rgba(255,255,255,0.15);
-    font-size: 1.5rem;
-    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
-}
-
-#sgM5LbaWrapper .sg5-brand-title {
-    margin: 0 !important;
-    color: #ffffff !important;
-    font-size: 1.75rem !important;
-    font-weight: 900;
-    letter-spacing: 0.5px;
-}
-
-#sgM5LbaWrapper .sg5-main-heading {
-    position: relative;
-    z-index: 2;
-    margin: 0;
-    color: #f8fafc !important;
-    font-size: 1.35rem !important;
-    font-weight: 800;
-}
-
-#sgM5LbaWrapper .sg5-tags {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 15px;
-    position: relative;
-    z-index: 2;
-}
-
-#sgM5LbaWrapper .sg5-tag {
-    padding: 6px 14px;
-    border: 1px solid rgba(255,255,255,0.3);
-    border-radius: 50px;
-    background: rgba(0,0,0,0.2);
-    font-size: 1.2rem;
-    font-weight: 700;
-}
-
-/* WORKSPACE */
-#sgM5LbaWrapper .sg5-workspace {
-    padding: 30px;
-    background: #f8fafc;
-}
-
-#sgM5LbaWrapper .sg5-input-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-#sgM5LbaWrapper .sg5-form-group {
-    background: #ffffff;
-    padding: 20px;
-    border: 1px solid #cbd5e1;
-    border-radius: 16px;
-    box-shadow: 0 4px 6px rgba(15, 23, 42, 0.03);
-}
-
-#sgM5LbaWrapper .sg5-label-row {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-}
-
-#sgM5LbaWrapper .sg5-step-badge {
-    background: #e2e8f0;
-    color: #334155;
-    padding: 4px 10px;
-    border-radius: 8px;
-    font-size: 1.2rem;
-    font-weight: 900;
-}
-
-#sgM5LbaWrapper .sg5-form-label {
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: #1e293b;
-    margin: 0;
-}
-
-#sgM5LbaWrapper .sg5-control {
-    width: 100%;
-    padding: 12px 15px;
-    border: 2px solid #cbd5e1;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 1.2rem;
-    font-weight: 600;
-    color: #0f172a;
-    transition: all 0.2s ease;
-}
-
-#sgM5LbaWrapper .sg5-control:focus {
-    outline: none;
-    border-color: #0ea5e9;
-    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
-}
-
-/* ACTION BUTTONS */
-#sgM5LbaWrapper .sg5-actions-panel {
-    margin-top: 25px;
-    padding: 20px;
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
-    border-radius: 16px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-}
-
-#sgM5LbaWrapper .sg5-btn {
-    padding: 14px;
-    border: none;
-    border-radius: 10px;
-    font-family: inherit;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: #ffffff !important;
-    cursor: pointer;
-    transition: transform 0.2s, filter 0.2s;
-    text-align: center;
-}
-
-#sgM5LbaWrapper .sg5-btn:hover:not(:disabled) {
-    transform: translateY(-2px);
-    filter: brightness(1.1);
-}
-
-#sgM5LbaWrapper .sg5-btn:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
-#sgM5LbaWrapper .sg5-btn-generate { background: #2563eb; }
-#sgM5LbaWrapper .sg5-btn-key { background: #d97706; }
-#sgM5LbaWrapper .sg5-btn-preview { background: #7c3aed; }
-#sgM5LbaWrapper .sg5-btn-print { background: #059669; }
-
-/* PREVIEW AREA */
-#sgM5LbaWrapper .sg5-preview-section {
-    display: none;
-    padding: 30px;
-    background: #e2e8f0;
-    border-top: 1px solid #cbd5e1;
-}
-
-#sgM5LbaWrapper .sg5-a4-sheet {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 0 auto;
-    padding: 15mm;
-    background: #ffffff;
-    color: #000000;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-    font-size: 1.2rem;
-    line-height: 1.5;
-    position: relative;
-    padding-bottom: 50px;
-}
-
-/* WATERMARK */
-#sgM5LbaWrapper .sg5-watermark {
-    position: absolute;
-    bottom: 15px;
-    right: 20px;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: rgba(0, 0, 0, 0.3);
-    font-style: italic;
-    pointer-events: none;
-    z-index: 10;
-}
-
-/* PAPER TYPOGRAPHY */
-#sgM5LbaWrapper .sg5-paper-header {
-    text-align: center;
-    border-bottom: 2px solid #000;
-    padding-bottom: 10px;
-    margin-bottom: 15px;
-}
-#sgM5LbaWrapper .sg5-school-title { font-size: 1.5rem; font-weight: 900; margin: 0; }
-#sgM5LbaWrapper .sg5-exam-title { font-size: 1.3rem; font-weight: 800; margin: 5px 0; }
-#sgM5LbaWrapper .sg5-meta-row { display: flex; justify-content: space-between; font-weight: 700; margin-top: 10px; font-size: 1.2rem; }
-#sgM5LbaWrapper .sg5-q-main { font-weight: 900; font-size: 1.2rem; margin: 15px 0 5px; }
-#sgM5LbaWrapper .sg5-q-sub { font-weight: 600; margin: 8px 0 4px 15px; }
-#sgM5LbaWrapper .sg5-options { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-left: 30px; margin-bottom: 10px; }
-#sgM5LbaWrapper .sg5-ans-line { width: 95%; height: 20px; border-bottom: 1px dotted #666; margin: 5px 0 10px 30px; }
-#sgM5LbaWrapper .sg5-ans-box { width: 95%; height: 60px; border: 1px solid #999; margin: 5px 0 10px 30px; }
-
-/* ANSWER KEY STYLING */
-#sgM5LbaWrapper .sg5-key-sheet {
-    display: none; 
-    margin-top: 20px;
-    border-top: 3px dashed #cbd5e1;
-    padding-top: 20px;
-}
-#sgM5LbaWrapper .sg5-key-title {
-    text-align: center; font-size: 20px; font-weight: 900; text-decoration: underline; margin-bottom: 15px;
-}
-#sgM5LbaWrapper .sg5-key-ans { font-weight: 800; color: #b91c1c; margin-left: 30px; margin-bottom: 5px;}
-
-/* RESPONSIVE */
-@media(max-width: 900px) {
-    #sgM5LbaWrapper .sg5-input-grid, #sgM5LbaWrapper .sg5-actions-panel { grid-template-columns: 1fr 1fr; }
-}
-@media(max-width: 600px) {
-    #sgM5LbaWrapper .sg5-input-grid, #sgM5LbaWrapper .sg5-actions-panel { grid-template-columns: 1fr; }
-    #sgM5LbaWrapper .sg5-a4-sheet { width: 100%; padding: 10px; }
-}
-
-
-
-
-/* GitHub Pages / mobile / isolated printing improvements */
-#sgM5LbaWrapper .sg5-preview-section {
-    overflow-x: auto;
-}
-#sgM5LbaWrapper .sg5-a4-sheet {
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-#sgM5LbaWrapper .sg5-control,
-#sgM5LbaWrapper .sg5-btn {
-    min-height: 46px;
-}
-@media (max-width: 600px) {
-    #sgM5LbaWrapper .sg5-workspace { padding: 16px; }
-    #sgM5LbaWrapper .sg5-form-group { padding: 16px; }
-    #sgM5LbaWrapper .sg5-hero-banner { padding: 25px 14px; }
-    #sgM5LbaWrapper .sg5-brand-title { font-size: 1.5rem !important; }
-    #sgM5LbaWrapper .sg5-main-heading { font-size: 1.2rem !important; }
-    #sgM5LbaWrapper .sg5-a4-sheet { min-width: 0; }
-}
-
 </style>
 </head>
 <body>
-<div id="sgM5LbaWrapper">
 
+<div id="sg7MarLba26Root">
+<div class="sg7m26-shell">
+<header class="sg7m26-hero">
+  <div class="sg7m26-brand"><div class="sg7m26-logo">📝</div><h2>SmartGuruji</h2></div>
+  <h3>इयत्ता 7 वी मराठी (प्रथम भाषा) – LBA / FA प्रश्नपत्रिका जनरेटर</h3>
+  <div class="sg7m26-tags">
+    <span class="sg7m26-tag">📘 LBA / FA 2026-27</span>
+    <span class="sg7m26-tag">🎯 15 / 20 / 30 गुण</span>
+    <span class="sg7m26-tag">📚 सर्व 26 पाठ व कविता</span>
+    <span class="sg7m26-tag">📄 QP &amp; Q-Cum-Answer PDF</span>
+  </div>
+</header>
 
+<section class="sg7m26-work">
+<div class="sg7m26-grid">
+  <div class="sg7m26-card">
+    <div class="sg7m26-label"><span class="sg7m26-step">1</span>शाळेचे नाव</div>
+    <input id="sg7m26School" class="sg7m26-control" type="text" placeholder="उदा. सरकारी मराठी उच्च प्राथमिक शाळा">
+  </div>
+  <div class="sg7m26-card">
+    <div class="sg7m26-label"><span class="sg7m26-step">2</span>चाचणीचे नाव</div>
+    <input id="sg7m26Test" class="sg7m26-control" type="text" placeholder="उदा. आकारिक मूल्यमापन (FA) / LBA घटक चाचणी">
+  </div>
 
-<div class="sg5-app-shell">
-    
-    <!-- HEADER -->
-    <header class="sg5-hero-banner">
-        <div class="sg5-brand-flex">
-            <div class="sg5-logo-icon">📘</div>
-            <h2 class="sg5-brand-title">SmartGuruji</h2>
-        </div>
-        <h3 class="sg5-main-heading">इयत्ता 5 वी (गणित) – LBA प्रश्नपत्रिका जनरेटर</h3>
-        <div class="sg5-tags">
-            <span class="sg5-tag">📝 LBA आधारित</span>
-            <span class="sg5-tag">🎯 10 गुण</span>
-            <span class="sg5-tag">📄 A4 Print</span>
-            <span class="sg5-tag">✍️ मराठी माध्यम</span>
-        </div>
-    </header>
+  <div class="sg7m26-card">
+    <div class="sg7m26-label"><span class="sg7m26-step">3</span>एकूण गुण निवडा (15 / 20 / 30)</div>
+    <div class="sg7m26-marksTabs" id="sg7m26MarksTabs">
+      <button type="button" class="sg7m26-markBtn" data-marks="15">15 गुण</button>
+      <button type="button" class="sg7m26-markBtn sg7m26-active" data-marks="20">20 गुण</button>
+      <button type="button" class="sg7m26-markBtn" data-marks="30">30 गुण</button>
+    </div>
+  </div>
 
-    <!-- WORKSPACE -->
-    <section class="sg5-workspace">
-        <div class="sg5-input-grid">
-            
-            <!-- School Name -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">01</span>
-                    <label class="sg5-form-label">शाळेचे नाव (School Name)</label>
-                </div>
-                <input type="text" id="sg5School" class="sg5-control" placeholder="उदा. सरकारी उच्च प्राथमिक शाळा">
-            </div>
+  <div class="sg7m26-card">
+    <div class="sg7m26-label"><span class="sg7m26-step">4</span>वेळ निवडा</div>
+    <select id="sg7m26Time" class="sg7m26-control">
+      <option value="30">वेळ: 30 मिनिटे</option>
+      <option value="45" selected="">वेळ: 45 मिनिटे</option>
+      <option value="60">वेळ: 60 मिनिटे</option>
+      <option value="90">वेळ: 90 मिनिटे</option>
+    </select>
+  </div>
 
-            <!-- Marks Selection -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">02</span>
-                    <label class="sg5-form-label">गुण निवडा (Marks)</label>
-                </div>
-                <select id="sg5Marks" class="sg5-control">
-                    <option value="10">10 गुण (10 Marks)</option>
-                </select>
-            </div>
+  <div class="sg7m26-card sg7m26-full">
+    <div class="sg7m26-label"><span class="sg7m26-step">5</span>पेपर / PDF चा प्रकार निवडा</div>
+    <div class="sg7m26-modeTabs">
+      <button type="button" class="sg7m26-tabBtn sg7m26-active" data-mode="qcas">📝 प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)</button>
+      <button type="button" class="sg7m26-tabBtn" data-mode="qp">📄 फक्त प्रश्नपत्रिका (Question Paper Only)</button>
+    </div>
+  </div>
 
-            <!-- Select Topic -->
-            <div class="sg5-form-group">
-                <div class="sg5-label-row">
-                    <span class="sg5-step-badge">03</span>
-                    <label class="sg5-form-label">पाठ निवडा (Select Chapter)</label>
-                </div>
-                <select id="sg5Chapter" class="sg5-control">
-                    <option value="1">1. 5 अंकी संख्या</option>
-                    <option value="2">2. बेरीज</option>
-                    <option value="3">3. वजाबाकी</option>
-                    <option value="4">4. अवयव आणि पट</option>
-                    <option value="5">5. अपूर्णांक</option>
-                    <option value="6">6. कोन</option>
-                    <option value="7">7. वर्तुळ रचना</option>
-                    <option value="8">8. लांबी</option>
-                    <option value="9">9. परिमिती आणि क्षेत्रफळ</option>
-                    <option value="10">10. माहिती संकलन व विवरण</option>
-                    <option value="11">11. गुणाकार</option>
-                    <option value="12">12. भागाकार</option>
-                    <option value="13">13. बौद्धिक अंकगणित</option>
-                    <option value="14">14. दशांश अपूर्णांक</option>
-                    <option value="15">15. आर्थिक व्यवहार (पैसे)</option>
-                    <option value="16">16. वजन आणि घनफळ</option>
-                    <option value="17">17. वेळ</option>
-                    <option value="18">18. सममितीय आकृत्या</option>
-                    <option value="19">19. त्रिमितीय आकृत्या</option>
-                    <option value="20">20. आकृतीबंध</option>
-                </select>
-            </div>
-            
-            
-            
-        </div>
-
-        <!-- ACTIONS -->
-        <div class="sg5-actions-panel">
-            <button id="sg5BtnGenerate" class="sg5-btn sg5-btn-generate">📄 पेपर तयार करा</button>
-            <button id="sg5BtnKey" class="sg5-btn sg5-btn-key" disabled="">🔑 उत्तरतालिका दाखवा/लपवा</button>
-            <button id="sg5BtnPreview" class="sg5-btn sg5-btn-preview" disabled="">👁️ Preview पाहा</button>
-            <button id="sg5BtnPrint" class="sg5-btn sg5-btn-print" disabled="">🖨️ Print / Save PDF</button>
-        </div>
-    </section>
-
-    <!-- PREVIEW AREA (QUESTION PAPER) -->
-    <section id="sg5PreviewArea" class="sg5-preview-section">
-        <div id="sg5PaperTarget" class="sg5-a4-sheet">
-            <!-- JS Will Inject Question Paper Here -->
-        </div>
-    </section>
-
+  <div class="sg7m26-card sg7m26-full">
+    <div class="sg7m26-lesson-head">
+      <div class="sg7m26-label" style="margin:0"><span class="sg7m26-step">6</span>एक किंवा अनेक पाठ निवडा (प्रथम व द्वितीय सत्र – सर्व 26 घटक)</div>
+      <button type="button" id="sg7m26SelectAll" class="sg7m26-selectall">दिसणारे सर्व निवडा / काढा</button>
+    </div>
+    <div class="sg7m26-catTabs" id="sg7m26CatTabs">
+      <button type="button" class="sg7m26-catBtn sg7m26-catOn" data-cat="all">सर्व (26)</button>
+      <button type="button" class="sg7m26-catBtn" data-cat="s1">प्रथम सत्र (पाठ 1 ते 12)</button>
+      <button type="button" class="sg7m26-catBtn" data-cat="s2">द्वितीय सत्र (पाठ 13 ते 26)</button>
+    </div>
+    <div class="sg7m26-lessons" id="sg7m26Lessons"></div>
+  </div>
 </div>
 
-
+<div class="sg7m26-actions">
+  <button type="button" id="sg7m26Generate" class="sg7m26-btn sg7m26-generate">📄 पेपर तयार करा</button>
+  <button type="button" id="sg7m26Key" class="sg7m26-btn sg7m26-key" disabled="">🔑 उत्तरतालिका दाखवा / लपवा</button>
+  <button type="button" id="sg7m26Preview" class="sg7m26-btn sg7m26-preview" disabled="">👁️ Preview पाहा</button>
+  <button type="button" id="sg7m26Print" class="sg7m26-btn sg7m26-print" disabled="">🖨️ Print / Save PDF</button>
 </div>
+<div id="sg7m26Status" class="sg7m26-status"></div>
+</section>
+
+<section id="sg7m26PreviewArea" class="sg7m26-previewArea">
+  <div class="sg7m26-previewBar">
+    <button type="button" class="sg7m26-miniTab sg7m26-active" data-mode="qcas">📝 Question Cum Answer Sheet</button>
+    <button type="button" class="sg7m26-miniTab" data-mode="qp">📄 Question Paper Only</button>
+  </div>
+  <div id="sg7m26Paper" class="sg7m26-sheet"></div>
+</section>
+</div>
+</div>
+
 <script>
 (function(){
-    "use strict";
-    if(window.__SG5MathsLbaLoaded) return;
-    window.__SG5MathsLbaLoaded = true;
+"use strict";
+function initSg7Mar26(){
+var root=document.getElementById("sg7MarLba26Root");
+if(!root||root.getAttribute("data-ready")==="1") return;
+root.setAttribute("data-ready","1");
 
-    /* DATABASE: Framework for Class 5 Maths Marathi Medium PDF Content */
-    /* 10 Marks Format: MCQ (2x1) + Fill/Short (2x1) + Solve (2x2) + Word Problem (1x2) = 10 Marks */
-    
-    var DB = {
-        "1": {
-            title: "5 अंकी संख्या",
-            mcq: [
-                { q: "१. 70,000 मधील दहा हजाराचे गट.", opts: ["2", "8", "7", "6"], ans: "7" },
-                { q: "२. 93,415 मधील 9 ची स्थानिक किंमत-", opts: ["9", "90000", "900", "9000"], ans: "90000" }
-            ],
-            fill: [
-                { q: "१. 75,384 च्या मागील संख्या लिहा.", ans: "75383" },
-                { q: "२. पस्तीस हजार चारशे बारा हे अंकात लिहा.", ans: "35,412" }
-            ],
-            solve: [
-                { q: "१. अधोरेखित अंकाची स्थानिक किंमत आणि दर्शनी किंमत लिहा: 82471 (येथे 8 अधोरेखित आहे)", ans: "स्थानिक किंमत: 80000, दर्शनी किंमत: 8" },
-                { q: "२. उतरत्या क्रमात लिहा: 32,654,  43,765,  21,435,  54,786", ans: "54,786,  43,765,  32,654,  21,435" }
-            ],
-            long: [
-                { q: "१. खालील संख्या विस्तार रूपात लिहा: 95,361", ans: "9 x 10,000 + 5 x 1,000 + 3 x 100 + 6 x 10 + 1 x 1" }
-            ]
-        },
-        "2": {
-            title: "बेरीज",
-            mcq: [
-                { q: "१. 20,000 + 30,000 = ?", opts: ["50,000", "60,000", "20,000", "40,000"], ans: "50,000" },
-                { q: "२. 40,000 + 12,000 = ?", opts: ["62,000", "52,000", "32,000", "12,000"], ans: "52,000" }
-            ],
-            fill: [
-                { q: "१. 69,000 + _____ = 70,000", ans: "1,000" },
-                { q: "२. 38,000 + 2,000 = _____", ans: "40,000" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 36,417 + 32,532 = ?", ans: "68,949" },
-                { q: "२. किंमत काढा: 25,700 + 2,246 + 16,413 = ?", ans: "44,359" }
-            ],
-            long: [
-                { q: "१. रामनहळळीची लोकसंख्या 12,389 आणि सोमनहळळीची लोकसंख्या 11,089 आहे. दोन्ही गावाची एकूण लोकसंख्या किती ?", ans: "23,478" }
-            ]
-        },
-        "3": {
-            title: "वजाबाकी",
-            mcq: [
-                { q: "१. 26235 - 12124 = 14111 ह्यामधील व्यवकलक कोणता?", opts: ["14111", "12124", "26235", "यापैकी नाही"], ans: "12124" },
-                { q: "२. वजा करावयाच्या संख्येला काय म्हणतात?", opts: ["व्यवकल्य", "व्यवकलक", "गुणक", "बाकी"], ans: "व्यवकलक" }
-            ],
-            fill: [
-                { q: "१. 40000 - 16543 = _____", ans: "23457" },
-                { q: "२. 20000 - 8625 = _____", ans: "11375" }
-            ],
-            solve: [
-                { q: "१. वजाबाकी करा: 42695 - 20746", ans: "21949" },
-                { q: "२. 67215 मधून किती वजा केल्यास 28941 होतात?", ans: "38274" }
-            ],
-            long: [
-                { q: "१. दोन संख्यांची बेरीज 87065 आहे. त्यामधील एक संख्या 49726 आहे तर दुसरी संख्या शोधा.", ans: "37339" }
-            ]
-        },
-        "4": {
-            title: "अवयव आणि पट",
-            mcq: [
-                { q: "१. खालीलपैकी 8 ची पट", opts: ["2", "6", "32", "4"], ans: "32" },
-                { q: "२. 15 चे अवयव कोणते?", opts: ["4, 3, 6, 5", "1, 2, 3, 4", "1, 3, 5, 15", "2, 4, 6, 8"], ans: "1, 3, 5, 15" }
-            ],
-            fill: [
-                { q: "१. 2 ही संख्या _________ आहे.", ans: "अविभाज्य" },
-                { q: "२. 10 ही संख्या _________ आहे.", ans: "भाज्य" }
-            ],
-            solve: [
-                { q: "१. 20 आणि 30 मधील तीनच्या पटीतील सर्व संख्या लिहा.", ans: "21, 24, 27" },
-                { q: "२. 6 आणि 15 चे सामायिक अवयव लिहा.", ans: "1, 3" }
-            ],
-            long: [
-                { q: "१. 48 चा अवयव वृक्ष तयार करा.", ans: "48 चे अवयव: 6 x 8, पुढे 6 चे 2 x 3 आणि 8 चे 2 x 4 (किंवा 2 x 2 x 2)." }
-            ]
-        },
-        "5": {
-            title: "अपूर्णांक",
-            mcq: [
-                { q: "१. 2/4 ह्या अपूर्णांकातील अंश कोणता?", opts: ["4", "2/4", "2", "4/2"], ans: "2" },
-                { q: "२. अर्धा हे अपूर्णांकात असे लिहितात-", opts: ["1/3", "2/3", "2/4", "1/2"], ans: "1/2" }
-            ],
-            fill: [
-                { q: "१. 6/12 चे संक्षिप्त रूप ________ आहे.", ans: "1/2" },
-                { q: "२. 3/7 मधील अंश ________ आहे.", ans: "3" }
-            ],
-            solve: [
-                { q: "१. दोन षष्ठमांश अंकात लिहा.", ans: "2/6" },
-                { q: "२. 12 चे 1/3 भाग म्हणजे किती?", ans: "4" }
-            ],
-            long: [
-                { q: "१. राजूने त्याच्याकडील 12 चॉकलेटपैकी 2/6 भाग आपल्या मित्राला दिला. तर राजूने मित्राला दिलेल्या चॉकलेटची संख्या किती?", ans: "4 चॉकलेट" }
-            ]
-        },
-        "6": {
-            title: "कोन",
-            mcq: [
-                { q: "१. घड्याळात 6.00 वाजले असताना काट्यांमधील कोन किती असतो?", opts: ["120°", "45°", "180°", "90°"], ans: "180°" },
-                { q: "२. सरळकोनाचे माप किती?", opts: ["80°", "90°", "45°", "180°"], ans: "180°" }
-            ],
-            fill: [
-                { q: "१. 90° पेक्षा कमी असलेल्या कोनाला ________ कोन म्हणतात.", ans: "लघुकोन" },
-                { q: "२. 90° च्या कोनाला ________ म्हणतात.", ans: "काटकोन" }
-            ],
-            solve: [
-                { q: "१. विशाल कोन 180 अंशाचा असतो. (चूक की बरोबर ओळखा)", ans: "चूक" },
-                { q: "२. घड्याळात 3 वाजले की 90 अंशाचा कोन दर्शवितो. (चूक की बरोबर ओळखा)[span_40][span_40]", ans: "बरोबर" }
-            ],
-            long: [
-                { q: "१. मापांच्या आधारे खालील कोनांचे वर्गीकरण करा: 110°, 90°, 15°, 180°", ans: "लघुकोन: 15°, काटकोन: 90°, विशालकोन: 110°, सरळकोन: 180°" }
-            ]
-        },
-        "7": {
-            title: "वर्तुळ रचना",
-            mcq: [
-                { q: "१. केंद्रबिंदूपासून परिघावरील बिंदूला जोडणारी रेषा म्हणजे काय?", opts: ["त्रिज्या", "व्यास", "ज्या", "वर्तुळखंड"], ans: "त्रिज्या" },
-                { q: "२. वर्तुळाला ________ नसतात.", opts: ["बिंदू", "त्रिज्या", "कडा", "परिघ"], ans: "कडा" }
-            ],
-            fill: [
-                { q: "१. एका वर्तुळाला फक्त एकच ________ असते.", ans: "केंद्रबिंदू" },
-                { q: "२. त्रिज्या व्यासाच्या ________ असते.", ans: "अर्धी" }
-            ],
-            solve: [
-                { q: "१. वर्तुळ म्हणजे काय?", ans: "एका प्रतलातील एका निश्चित बिंदूपासून समान अंतरावर काढलेली वक्राकार रेषा." },
-                { q: "२. वर्तुळातील त्रिज्यांची संख्या किती असते?", ans: "असंख्य" }
-            ],
-            long: [
-                { q: "१. भूमिती टूलबॉक्समधील साधनांची नावे सांगा.", ans: "मोजपट्टी, विभाजक, कैवार, कोनमापक, त्रिकोणी गुण्या." }
-            ]
-        },
-        "8": {
-            title: "लांबी",
-            mcq: [
-                { q: "१. वस्तूची लांबी मोजण्याचे प्रमाणित एकक कोणते?", opts: ["कि. मी.", "मीटर", "सें. मी.", "मी. मी."], ans: "मीटर" },
-                { q: "२. लांबी 9 कि.मी. म्हणजे किती मीटर?", opts: ["90 मी.", "9000 मी", "900 मी", "9 मी"], ans: "9000 मी" }
-            ],
-            fill: [
-                { q: "१. 642 सें.मी. म्हणजे ________ मीटर.", ans: "6.42" },
-                { q: "२. 1 किलोमीटर = ________ मीटर.", ans: "1000" }
-            ],
-            solve: [
-                { q: "१. 15 कि.मी.चे मीटर मध्ये रूपांतर करा.", ans: "15000 मी" },
-                { q: "२. 429 सेंटीमीटरचे मीटर मध्ये रूपांतर करा.", ans: "4.29 मी" }
-            ],
-            long: [
-                { q: "१. 22 मी. 71 सें. मी. व 14 मी. 30 सें. मी. ची बेरीज करा.", ans: "37 मी. 01 सें. मी." }
-            ]
-        },
-        "9": {
-            title: "परिमिती आणि क्षेत्रफळ",
-            mcq: [
-                { q: "१. आयताच्या विरुद्ध बाजू समान असतात.", opts: ["बरोबर", "चूक", "सांगता येत नाही", "पर्याय नाही"], ans: "बरोबर" },
-                { q: "२. 5 सेंटिमीटर बाजू असणाऱ्या चौरसाची परिमिती किती?", opts: ["12 सें.मी.", "20 सें.मी.", "15 सें.मी.", "6 सें.मी."], ans: "20 सें.मी." }
-            ],
-            fill: [
-                { q: "१. आयताची परिमिती = 2 x (________).", ans: "लांबी + रुंदी" },
-                { q: "२. चौरसाची परिमिती त्याच्या लांबीच्या ________ पट असते.", ans: "4" }
-            ],
-            solve: [
-                { q: "१. एका चौरसाकार मैदानाची लांबी 80 मीटर आहे तर परिमिती काढा.", ans: "320 मीटर" },
-                { q: "२. चौरसाकार पत्र्याची लांबी 21 सेमी आहे, तर क्षेत्रफळ काढा.", ans: "441 चौ. सें. मी." }
-            ],
-            long: [
-                { q: "१. एका आयताकार शेताची लांबी 150 मी. व रुंदी 120 मी. आहे तर त्या शेताचे क्षेत्रफळ किती?", ans: "18000 चौ.मी." }
-            ]
-        },
-        "10": {
-            title: "माहिती संकलन व विवरण",
-            mcq: [
-                { q: "१. संग्रहित माहिती चित्र रूपात दाखवण्यासाठी आवश्यक असणारी गोष्ट.", opts: ["चित्र", "नकाशा", "चित्रालेख", "आलेख"], ans: "चित्रालेख" },
-                { q: "२. माहिती उभ्या सरळ किंवा आडव्या स्तंभामध्ये दाखवण्याऱ्या आलेख.", opts: ["कच्चा आलेख", "स्तंभालेख", "चित्रालेख", "चौकआलेख"], ans: "स्तंभालेख" }
-            ],
-            fill: [
-                { q: "१. चित्रालेख म्हणजे काय?", ans: "संग्रहित माहिती चित्ररूपाने दाखवणे" },
-                { q: "२. 1 वर्तुळ = 5 विद्यार्थी, तर 4 वर्तुळे = ________ विद्यार्थी.", ans: "20" }
-            ],
-            solve: [
-                { q: "१. योग्य क्रम लावा: माहिती संग्रह, कोष्टक, वर्गीकरण, विश्लेषण", ans: "माहिती संग्रह, वर्गीकरण, कोष्टक, विश्लेषण" },
-                { q: "२. रवीकडे 10 चेंडू आणि राजूकडे 5 चेंडू आहेत. (1 चित्र = 5 चेंडू) हे चित्रालेखात कसे दाखवाल?", ans: "रवी = 2 चित्रे, राजू = 1 चित्र" }
-            ],
-            long: [
-                { q: "१. स्तंभालेख तयार करण्यासाठी वापरण्यात येणाऱ्या पायऱ्या कोणत्या?", ans: "काटकोनात छेदणाऱ्या रेषा काढणे, समान रुंदीचे स्तंभ घेणे, योग्य प्रमाण घेणे, स्तंभांना नाव आणि रंग देणे." }
-            ]
-        },
-        "11": {
-            title: "गुणाकार",
-            mcq: [
-                { q: "१. एका संख्येला दुसऱ्या संख्येने गुणले असता येणाऱ्या संख्येला काय म्हणतात?", opts: ["भागाकार", "बेरीज", "गुणाकार", "वजाबाकी"], ans: "गुणाकार" },
-                { q: "२. (4 x 5) x 3 = ?", opts: ["40", "90", "80", "60"], ans: "60" }
-            ],
-            fill: [
-                { q: "१. 30 x 700 = ________", ans: "21000" },
-                { q: "२. 156 x 137 चा गुणाकार ________ येतो.", ans: "21372" }
-            ],
-            solve: [
-                { q: "१. गुणाकार शोधा: 10093 x 3", ans: "30279" },
-                { q: "२. गुणाकार शोधा: 8261 x 8", ans: "66088" }
-            ],
-            long: [
-                { q: "१. एका शाळेत 28 खोल्या आहेत, प्रत्येक खोलीत 32 विद्यार्थी आहेत, तर त्या शाळेत एकूण विद्यार्थी किती ?", ans: "896 विद्यार्थी" }
-            ]
-        },
-        "12": {
-            title: "भागाकार",
-            mcq: [
-                { q: "१. वस्तूंना समान प्रमाणात विभागण्याच्या प्रक्रियेला काय म्हणतात?", opts: ["बेरीज", "वजाबाकी", "गुणाकार", "भागाकार"], ans: "भागाकार" },
-                { q: "२. भाज्य = भाजक x ________ + बाकी", opts: ["भाज्य", "भागाकार", "शेष", "शून्य"], ans: "भागाकार" }
-            ],
-            fill: [
-                { q: "१. 64 ÷ 4 या क्रियेतील भागाकार ________ येतो.", ans: "16" },
-                { q: "२. 360 ÷ 9 ही क्रिया केल्यानंतर येणारी बाकी ________ आहे.", ans: "0" }
-            ],
-            solve: [
-                { q: "१. उदाहरणे सोडवा: 648 ÷ 12 = ?", ans: "54" },
-                { q: "२. उदाहरणे सोडवा: 3647 ला 9 ने भाग द्या.", ans: "भागाकार 405, बाकी 2" }
-            ],
-            long: [
-                { q: "१. एका शिंप्याकडे 18 मीटर शर्टाचे कापड आहे. त्यातून त्याने 9 शर्ट शिवले. तर प्रत्येक शर्ट शिवण्यासाठी लागणारे कापड किती ?", ans: "2 मीटर" }
-            ]
-        },
-        "13": {
-            title: "बौद्धिक अंकगणित",
-            mcq: [
-                { q: "१. 395 ची दशक स्थानापर्यंत अंदाजे किंमत सांगा.", opts: ["300", "400", "350", "390"], ans: "400" },
-                { q: "२. 1275 ची शतक स्थानापर्यंत अंदाजे किंमत सांगा.", opts: ["1300", "1280", "1250", "1000"], ans: "1300" }
-            ],
-            fill: [
-                { q: "१. 583 ची दशसहस्त्र स्थानापर्यंतची अंदाजे किंमत ________ आहे.", ans: "0" },
-                { q: "२. 2837 ची दशक स्थानापर्यंतची अंदाजे किंमत ________ आहे.", ans: "2840" }
-            ],
-            solve: [
-                { q: "१. 2462 आणि 3487 यांच्या बेरजेची दशक स्थानापर्यंत अंदाजे किंमत काढा.", ans: "5950" },
-                { q: "२. 1249 आणि 48 यांच्या गुणाकाराची कमाल स्थानापर्यंत अंदाजे किंमत काढा.", ans: "50000" }
-            ],
-            long: [
-                { q: "१. 86,853 आणि 47,829 यांच्या वजाबाकीची शतक स्थानापर्यंत अंदाजे किंमत काढा.", ans: "39100" }
-            ]
-        },
-        "14": {
-            title: "दशांश अपूर्णांक",
-            mcq: [
-                { q: "१. 1/2 ही संख्या दशांशात लिहा.", opts: ["0.2", "0.5", "1.2", "0.05"], ans: "0.5" },
-                { q: "२. 'शून्य बिंदू एक दोन' हे अंकात लिहा.", opts: ["0.012", "0.21", "0.12", "1.20"], ans: "0.12" }
-            ],
-            fill: [
-                { q: "१. 2 रुपये 15 पैसे दशांशात ________ असे लिहितात.", ans: "2.15" },
-                { q: "२. 15 मीटर 6 सेंटीमीटर दशांशात ________ असे लिहितात.", ans: "15.06" }
-            ],
-            solve: [
-                { q: "१. 2/5 चे दशांशात रूपांतर करा.", ans: "0.4" },
-                { q: "२. 108.06 हे अक्षरात लिहा.", ans: "एकशे आठ बिंदू शून्य सहा" }
-            ],
-            long: [
-                { q: "१. खालील अपूर्णांक दशांशात लिहा: 2/10, 3/10, 12/100", ans: "0.2,  0.3,  0.12" }
-            ]
-        },
-        "15": {
-            title: "आर्थिक व्यवहार (पैसे)",
-            mcq: [
-                { q: "१. 1 रुपये = ________ पैसे.", opts: ["10", "100", "1000", "50"], ans: "100" },
-                { q: "२. 12 चॉकलेटस् ची किंमत 96 रुपये असल्यास एका चॉकलेटची किंमत?", opts: ["6", "7", "8", "9"], ans: "8" }
-            ],
-            fill: [
-                { q: "१. 5.20 रुपये - 2.10 रुपये = ________ रुपये", ans: "3.10" },
-                { q: "२. 26.10 रुपये x 2 = ________ रुपये", ans: "52.20" }
-            ],
-            solve: [
-                { q: "१. 325 पैसे रुपयांमध्ये लिहिल्यास कसे लिहाल?", ans: "3.25 रुपये" },
-                { q: "२. एका पिशवीची किंमत 15.20 रुपये असल्यास अशा 6 पिशव्यांची किंमत किती ?", ans: "91.20 रुपये" }
-            ],
-            long: [
-                { q: "१. विनोद मोलमजुरी करून सात दिवसांमध्ये 9436 रुपये कमावतो. तर त्याचे एका दिवसाचे उत्पन्न किती ?", ans: "1348 रुपये" }
-            ]
-        },
-        "16": {
-            title: "वजन आणि घनफळ",
-            mcq: [
-                { q: "१. 1 किलोग्रॅम = ________ ग्रॅम", opts: ["10", "100", "1000", "10000"], ans: "1000" },
-                { q: "२. 1 लिटर = ________ मिलिलिटर", opts: ["10", "100", "1000", "10000"], ans: "1000" }
-            ],
-            fill: [
-                { q: "१. अर्धा किलोग्रॅम = ________ ग्रॅम.", ans: "500" },
-                { q: "२. 1 क्विंटल = ________ किलोग्रॅम.", ans: "100" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 4 किलोग्रॅम 250 ग्रॅम आणि 12 किलोग्रॅम 355 ग्रॅम.", ans: "16 किलोग्रॅम 605 ग्रॅम" },
-                { q: "२. 4 किलोलीटर द्रवाचे लिटरमध्ये रूपांतर करा.", ans: "4000 लिटर" }
-            ],
-            long: [
-                { q: "१. एका पोत्यात 20 किलोग्रॅम रवा भरलेला आहे. तर 140 किलोग्रॅम रव्यासाठी किती पिशव्या लागतील ?", ans: "7 पिशव्या" }
-            ]
-        },
-        "17": {
-            title: "वेळ",
-            mcq: [
-                { q: "१. एका मिनिटात किती सेकंद असतात ?", opts: ["30", "60", "90", "120"], ans: "60" },
-                { q: "२. एका वर्षात किती महिने असतात?", opts: ["10", "11", "12", "15"], ans: "12" }
-            ],
-            fill: [
-                { q: "१. सकाळी 7 ते दुपारी 2 पर्यंत किती तास असतात ?", ans: "7 तास" },
-                { q: "२. 90 मिनिटे म्हणजे किती तास आणि मिनिटे ?", ans: "1 तास 30 मिनिटे" }
-            ],
-            solve: [
-                { q: "१. बेरीज करा: 4 तास 40 मिनिटे आणि 6 तास 30 मिनिटे.]]", ans: "11 तास 10 मिनिटे" },
-                { q: "२. 1 तास 40 मिनिटे फक्त सेकंदात मोजा.", ans: "6000 सेकंद" }
-            ],
-            long: [
-                { q: "१. श्याम सकाळी 9:00 वाजता ऑफिसला येतो आणि 8 तास ऑफिसमध्ये काम करतो. तर तो संध्याकाळी किती वाजता ऑफिसमधून निघतो?", ans: "संध्याकाळी 5:00 वाजता" }
-            ]
-        },
-        "18": {
-            title: "सममितीय आकृत्या",
-            mcq: [
-                { q: "१. सममितीय आकृत्यांना काय काढता येतो?", opts: ["त्रिज्या", "सममिती अक्ष", "केंद", "व्यास"], ans: "सममिती अक्ष" },
-                { q: "२. इंग्रजीतील M हे अक्षर सममितीय आहे का?", opts: ["होय", "नाही", "सांगता येत नाही", "कधी कधी"], ans: "होय" }
-            ],
-            fill: [
-                { q: "१. आयताला किती सममिती अक्ष असतात?", ans: "2" },
-                { q: "२. चौरसाला किती सममिती अक्ष असतात?", ans: "4" }
-            ],
-            solve: [
-                { q: "१. 1/2 गोल फिरवील्यानंतर पूर्वीसारख्याच दिसणाऱ्या 2 आकृत्यांची नावे सांगा.", ans: "आयत, वर्तुळ" },
-                { q: "२. कोणतेही २ सममितीय आकारांची उदाहरणे द्या.", ans: "फुलपाखरू, चौरस" }
-            ],
-            long: [
-                { q: "१. इंग्रजीतील कोणत्या मोठ्या अक्षरांना 1/2 वळण दिल्यावर आकार बदलत नाही?", ans: "H, I, O, X" }
-            ]
-        },
-        "19": {
-            title: "त्रिमितीय आकृत्या",
-            mcq: [
-                { q: "१. घनाच्या पृष्ठभागांची संख्या किती असते?", opts: ["4", "6", "8", "12"], ans: "6" },
-                { q: "२. वृत्तचितीच्या पृष्ठांची संख्या किती असते?", opts: ["1", "2", "3", "4"], ans: "3" }
-            ],
-            fill: [
-                { q: "१. घनायताला ________ कडा असतात.", ans: "12" },
-                { q: "२. शंकूच्या शिरोबिंदूंची संख्या ________ आहे.", ans: "1" }
-            ],
-            solve: [
-                { q: "१. घनायताची दोन उदाहरणे द्या.", ans: "वीट, पुस्तक (किंवा पेटी)" },
-                { q: "२. वृत्तचितीची दोन उदाहरणे द्या.", ans: "पाईप, डबा" }
-            ],
-            long: [
-                { q: "१. वृत्तचितीतील समतल आणि वक्राकार पृष्ठभागांची संख्या सांगा.", ans: "2 समतल पृष्ठभाग आणि 1 वक्राकार पृष्ठभाग" }
-            ]
-        },
-        "20": {
-            title: "आकृतीबंध",
-            mcq: [
-                { q: "१. आकृतीबंध पूर्ण करा: 1, 3, 6, 10, ____", opts: ["12", "14", "15", "16"], ans: "15" },
-                { q: "२. वर्ग संख्या आकृतीबंध पूर्ण करा: 1, 4, 9, 16, ____", opts: ["20", "24", "25", "36"], ans: "25" }
-            ],
-            fill: [
-                { q: "१. 30, 35, 40, ________", ans: "45" },
-                { q: "२. 21, 20, 19, ________", ans: "18" }
-            ],
-            solve: [
-                { q: "१. पहिल्या चार त्रिकोणी संख्या लिहा.", ans: "1, 3, 6, 10" },
-                { q: "२. पहिल्या चार वर्ग संख्या लिहा.", ans: "1, 4, 9, 16" }
-            ],
-            long: [
-                { q: "१. खाली दिलेल्या वर्ग संख्यांना क्रमवार विषम संख्यांच्या बेरजेच्या स्वरूपात व्यक्त करा: 4, 9", ans: "4 = 1+3  आणि  9 = 1+3+5" }
-            ]
-        }
-    };
+var DB={
+"1":{
+  sem:"s1", title:"सर्वात्मका शिवसुंदरा (कविता)",
+  mcq:[
+    ["'सर्वात्मका शिवसुंदरा' ही कविता कोणी लिहिली?",["वि. स. खांडेकर","पु. ल. देशपांडे","कुसुमाग्रज","केशवसुत"],"C) कुसुमाग्रज"],
+    ["कुसुमाग्रजांचा जन्म केव्हा झाला?",["1912","1999","1998","1922"],"A) 1912"],
+    ["मराठी भाषेला ज्ञानपीठ पारितोषिक कोणी मिळवून दिले?",["केशवसुत","कुसुमाग्रज","मनोहर आंधळे","अविनाश ओगले"],"B) कुसुमाग्रज"],
+    ["'अभिवादन' या शब्दाचा अर्थ कोणता?",["तिरस्कार","श्रम","सुमन","नमन"],"D) नमन"],
+    ["'सतत काम करणारा' – या शब्दसमूहाबद्दल एक शब्द लिहा.",["धार्मिक","श्रमिक","रोगी","समाजसुधारक"],"B) श्रमिक"],
+    ["'सुमन' या शब्दाला समानार्थी शब्द कोणता?",["सूर्य","रवी","पुष्प","वसुंधरा"],"C) पुष्प"]
+  ],
+  fill:[
+    ["________ हा आपला राष्ट्रीय प्राणी आहे.","वाघ"],
+    ["आज रविवार असल्यामुळे ________ बंद आहे.","शाळा"],
+    ["आम्ही ________ शाळेला जातो.","दररोज"],
+    ["तो ________ आहे म्हणून त्याच्या पायात वहाणा नाहीत.","गरीब"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) न्याय  (2) भय","(1) अन्याय  (2) निर्भय"],
+    ["विरुद्धार्थी शब्द लिहा : (1) नीती  (2) स्वार्थ","(1) अनीती  (2) निस्वार्थ"],
+    ["वाक्यात उपयोग करा : (1) अभिवादन  (2) साधना","(1) आपण थोर नेत्यांना अभिवादन करतो. (2) प्रामाणिक कष्ट हीच खरी साधना आहे."],
+    ["शब्दांची जात ओळखा : (1) बंगळूरू  (2) सुंदरता","(1) विशेषनाम  (2) भाववाचक नाम"]
+  ],
+  m1:[
+    ["कवीने प्रभूला कोणती विनंती केली आहे?","माझे हे अभिवादन स्वीकार कर, अशी विनंती केली आहे."],
+    ["चोहीकडे कोणाची रूपे आहेत?","चोहीकडे प्रभूची (ईश्वराची) रूपे आहेत."],
+    ["श्रमिकांसवे कोण काम करत आहे?","श्रमिकांसवे प्रभू (ईश्वर) काम करत आहे."],
+    ["माणसाला केव्हा भय वाटत नाही?","प्रभूची सोबत व आशीर्वाद असल्यावर माणसाला भय वाटत नाही."]
+  ],
+  m2:[
+    ["ईश्वर कोणकोणत्या रूपांमध्ये वसलेला आहे?","ईश्वर फुलांत, ताऱ्यांत, शेतात राबणाऱ्या श्रमिकांत आणि न्यायप्रिय लोकांच्या मनात वसलेला आहे."],
+    ["न्यायासाठी लढणाऱ्यांना ईश्वर काय देतो?","न्यायासाठी व सत्यासाठी लढणाऱ्यांना ईश्वर बळ, धैर्य आणि अखंड प्रेरणा देतो."],
+    ["ईश्वर कोणाची आसवे पुसतो आहे?","दीनदुबळ्या, दुःखी व कष्टकरी लोकांची आसवे ईश्वर पुसतो आहे."]
+  ],
+  m3:[
+    ["ओळींचा अर्थ स्पष्ट करा : 'सर्वात्मका शिवसुंदरा स्वीकार या अभिवादना!'","हे सर्वव्यापी, कल्याणकारी आणि सुंदर अशा ईश्वरा, माझे हे नम्र अभिवादन व वंदन तू स्वीकार कर."],
+    ["ओळींचा अर्थ स्पष्ट करा : 'श्रमतोस तू शेतामध्ये तू राबसी श्रमिकांसवे!'","शेतकरी आणि कष्टकरी जेव्हा शेतात व कामात घाम गाळतात, तेव्हा प्रत्यक्ष ईश्वरच त्यांच्यासोबत राहून श्रम करतो."]
+  ],
+  m4:[
+    ["कवितेच्या ओळी पूर्ण करून भावार्थ लिहा : 'सुमनात तू .................... वसतोस तू!!'","सुमनात तू, गगनात तू, ताऱ्यांमध्ये फुलतोस तू; सृष्टीच्या प्रत्येक कणात, सुंदर निसर्गात आणि मानवाच्या हृदयात ईश्वराचेच अस्तित्व आहे."]
+  ]
+},
+"2":{
+  sem:"s1", title:"अभ्यास एक छंद",
+  mcq:[
+    ["'अभ्यास एक छंद' या पाठाचे लेखक कोण?",["कुसुमाग्रज","पु. ल. देशपांडे","डॉ. रघुनाथ माशेलकर","केशवसुत"],"B) पु. ल. देशपांडे"],
+    ["पु. ल. देशपांडे यांचे पूर्ण नाव काय?",["पुंडलीक लक्ष्मण देशपांडे","पुरुषोत्तम लक्ष्मण देशपांडे","पुरुषोत्तम लखन देशपांडे","पांडुरंग लक्ष्मण देशपांडे"],"B) पुरुषोत्तम लक्ष्मण देशपांडे"],
+    ["अभ्यास करणे हे ________ सोडविण्यासारखे आहे.",["गोष्ट","अभ्यास","कोडी","नाच"],"C) कोडी"],
+    ["'रुक्ष' या शब्दाचा अर्थ कोणता?",["झाड","कंटाळवाणा","खूप","आनंद"],"B) कंटाळवाणा"],
+    ["'धूम ठोकणे' या वाक्प्रचाराचा अर्थ काय?",["चालणे","जाणे","पळत सुटणे","निघून जाणे"],"C) पळत सुटणे"],
+    ["पु. ल. देशपांडे यांचा प्रसिद्ध एकपात्री प्रयोग कोणता?",["दगडी चाळ","बटाट्याची चाळ","सुंदर मी होणार","ती फुलराणी"],"B) बटाट्याची चाळ"]
+  ],
+  fill:[
+    ["पिंपळाची ________ पाने सळसळत होती.","हिरवीगार"],
+    ["बागेत शेवंतीची ________ फुले फुलली आहेत.","पिवळीजर्द"],
+    ["आकाशात ________ ढग जमले होते.","काळेकुट्ट"],
+    ["दारात जाई-जुईच्या ________ फुलांचा सडा पडला होता.","पांढऱ्याशुभ्र"]
+  ],
+  gram:[
+    ["शब्दांतील अर्थफरक लिहा : (1) कोडी – कोंडी  (2) दिन – दीन","(1) कोडी (गुंतागुंतीचा प्रश्न) – कोंडी (अडचण)  (2) दिन (दिवस) – दीन (गरीब)"],
+    ["वाक्प्रचाराचा अर्थ सांगून वाक्यात उपयोग करा : कानगोष्टी करणे","हळूच कुजबुजणे. (वाक्य: दोन मित्र वर्गात कानगोष्टी करत होते.)"],
+    ["नमुन्याप्रमाणे लिहा (कविता – कवी) : (1) नाटक  (2) चित्रकला","(1) नाटककार  (2) चित्रकार"],
+    ["क्रियाविशेषण ओळखा : (1) तो झाडावर सरसर चढला. (2) बैल अचानक थांबला.","(1) सरसर  (2) अचानक"]
+  ],
+  m1:[
+    ["विनोदी लेखक म्हणून कोणाला ओळखतात?","पु. ल. देशपांडे यांना ओळखतात."],
+    ["पोहता न येणाऱ्या मुलांना कशाची भीती वाटते?","पाण्याची भीती वाटते."],
+    ["पुस्तक आपल्याला केव्हा सुलभ वाटेल?","पुस्तकाशी मैत्री केल्यावर ते सुलभ वाटेल."],
+    ["'लेखक' या शब्दाचे लिंग बदला.","लेखिका."]
+  ],
+  m2:[
+    ["पुस्तकातील पाठाशी आपला संवाद केव्हा सुरू होईल?","पुस्तकाची भीती न बाळगता ते आवडीने वाचू लागल्यावर आणि त्याच्याशी मैत्री केल्यावर संवाद सुरू होईल."],
+    ["परीक्षा हा आनंद सोहळा केव्हा होईल?","अभ्यासाचा कंटाळा न करता तो छंद म्हणून केल्यास आणि सतत सराव ठेवल्यास परीक्षा हा आनंद सोहळा होईल."],
+    ["आपल्याला एखादा विषय न आवडल्यास आपण काय करावे?","त्या विषयाची भीती न बाळगता कोडे सोडवल्याप्रमाणे त्याचा हळूहळू व आवडीने सराव करावा."]
+  ],
+  m3:[
+    ["अभ्यासाला 'एक छंद' असे का म्हटले आहे? स्पष्ट करा.","आपण छंदाचे काम कधीही कंटाळा न करता आनंदाने करतो. त्याचप्रमाणे अभ्यासाला ओझे न मानता आवडीने आणि कुतूहलाने केल्यास तो छंदासारखा आनंददायी बनतो."],
+    ["नवीन पुस्तकाशी आपण मैत्री कशी करावी?","नवीन पुस्तक हातात आल्यावर त्याची भीती न बाळगता ते उत्सुकतेने चाळावे, त्यातील चित्रे व पाठ आवडीने वाचावेत आणि शंका विचारून ते समजून घ्यावे."]
+  ],
+  m4:[
+    ["'माझा आवडता छंद' या विषयावर आठ ते दहा ओळींचा निबंध लिहा.","वाचन हा माझा आवडता छंद आहे. रिकाम्या वेळेत मी गोष्टींची, थोर पुरुषांच्या चरित्रांची व विज्ञानाची पुस्तके वाचतो. वाचनामुळे माझे ज्ञान वाढते, शब्दसंपत्ती समृद्ध होते आणि अभ्यासातही चांगली प्रगती होते."]
+  ]
+},
+"3":{
+  sem:"s1", title:"माझी आई",
+  mcq:[
+    ["'माझी आई' या पाठाचे लेखक कोण आहेत?",["पु. ल. देशपांडे","साने गुरुजी","डॉ. रघुनाथ माशेलकर","स्वामी विवेकानंद"],"C) डॉ. रघुनाथ माशेलकर"],
+    ["डॉ. माशेलकर कोणत्या क्षेत्रातील मोठे वैज्ञानिक आहेत?",["साहित्य","कला","विज्ञान आणि तंत्रज्ञान","संगीत"],"C) विज्ञान आणि तंत्रज्ञान"],
+    ["डॉ. रघुनाथ माशेलकर यांचा जन्म कधी झाला?",["1 जानेवारी 1940","1 जानेवारी 1943","1 जानेवारी 1950","1 जानेवारी 1953"],"B) 1 जानेवारी 1943"],
+    ["डॉ. माशेलकर यांचे मूळ गाव कोणते?",["पुणे","मुंबई","माशेल (दक्षिण गोवा)","रत्नागिरी"],"C) माशेल (दक्षिण गोवा)"],
+    ["डॉ. माशेलकर यांच्या आईचे नाव काय होते?",["अंजलीबाई","अनुराधाबाई","अंजनाबाई","आनंदीबाई"],"A) अंजलीबाई"],
+    ["डॉ. माशेलकर यांच्या वडिलांचे निधन ते कितव्या वर्षी असताना झाले?",["5 व्या वर्षी","6 व्या वर्षी","7 व्या वर्षी","12 व्या वर्षी"],"B) 6 व्या वर्षी"]
+  ],
+  fill:[
+    ["माझी आई माझे ________ आहे.","प्रेरणास्थान"],
+    ["शिक्षणाशिवाय या जगात ________ नाही.","तरणोपाय"],
+    ["अंजलीबाई प्रचंड सोशिक, धीराची अन् ________ होती.","कष्टाळू"],
+    ["डॉ. रघुनाथ माशेलकर हे विज्ञान आणि ________ क्षेत्रातील मोठे वैज्ञानिक आहेत.","तंत्रज्ञान"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) प्रतिकूल  (2) कीर्ती","(1) अनुकूल  (2) अपकीर्ती"],
+    ["शब्दसमूहाबद्दल एक शब्द लिहा : (1) देशाची सेवा करणारा  (2) इतरांना मार्ग दाखविणारा","(1) देशसेवक  (2) मार्गदर्शक"],
+    ["कोणी कोणास म्हटले? : 'मी माझ्या मुलाला खूप खूप शिकवीन.'","अंजलीबाईंनी (आईने) स्वतःशी निश्चय करताना म्हटले."],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) सामोरे जाणे  (2) सार्थक होणे","(1) धैर्याने तोंड देणे  (2) यशस्वी / सफल होणे"]
+  ],
+  m1:[
+    ["डॉ. रघुनाथ माशेलकर यांना कोणाकडून प्रेरणा मिळाली?","त्यांच्या आईकडून (अंजलीबाईंकडून) प्रेरणा मिळाली."],
+    ["वडिलांच्या निधनानंतर डॉ. माशेलकर आणि त्यांची आई कोठे आले?","मुंबई येथे आले."],
+    ["चाचणी परीक्षेसाठी किती पैशांचा कागद आणणे त्यांना अशक्य व्हायचे?","तीन पैशांचा कागद आणणे अशक्य व्हायचे."],
+    ["अंजलीबाईंचे शिक्षण किती झाले होते?","लिहिण्या-वाचण्यापुरते (जेमतेम) झाले होते."]
+  ],
+  m2:[
+    ["आईने मुलाला खूप शिकवायचा निश्चय का केला?","शिक्षणाशिवाय या जगात तरणोपाय नाही हे आईला ठाऊक होते, म्हणून तिने मुलाला खूप शिकवायचा निश्चय केला."],
+    ["महाविद्यालयीन शिक्षणानंतर माशेलकर नोकरी का शोधू लागले?","घरातील अत्यंत हलाखीच्या आर्थिक परिस्थितीमुळे आईला हातभार लावण्यासाठी ते नोकरी शोधू लागले."],
+    ["डॉ. माशेलकर यांच्या आयुष्यात त्यांच्या शिक्षकांचे योगदान काय होते?","शिक्षकांनी त्यांना योग्य मार्गदर्शन, प्रोत्साहन आणि अभ्यासाची गोडी लावून त्यांच्यातील वैज्ञानिक घडविला."]
+  ],
+  m3:[
+    ["'माझी आई माझे प्रेरणास्थान आहे' या विधानाचे महत्त्व डॉ. माशेलकरांनी कसे स्पष्ट केले?","अत्यंत गरिबीतही आईने हार मानली नाही, स्वतः कष्ट करून मुलाला शिकवले आणि प्रत्येक टप्प्यावर धैर्य दिले; म्हणून तीच त्यांचे खरे प्रेरणास्थान होती."],
+    ["सायन्स काँग्रेसच्या अधिवेशनात डॉ. माशेलकरांचे भाषण टीव्हीवर पाहून आईला काय वाटले?","आपल्या मुलाने मिळवलेले जागतिक यश व सन्मान पाहून आईचे मन आनंदाने व अभिमानाने भरून आले आणि तिच्या कष्टाचे सार्थक झाले."]
+  ],
+  m4:[
+    ["डॉ. माशेलकर यांच्या बालपणीची प्रतिकूल परिस्थिती कशी होती व त्यावर त्यांनी कशी मात केली?","लहानपणीच वडिलांचे छत्र हरपल्याने त्यांच्यावर गरिबीचे संकट कोसळले; तीन पैशांचा कागद घेणेही कठीण होते. परंतु आईच्या कष्टांमुळे, प्रेरणेमुळे आणि स्वतःच्या जिद्दीमुळे त्यांनी सर्व अडचणींवर मात करून सर्वोच्च वैज्ञानिक पद मिळविले."]
+  ]
+},
+"4":{
+  sem:"s1", title:"जिंकू आम्ही लढाई (कविता)",
+  mcq:[
+    ["'जिंकू आम्ही लढाई' ही कविता कोणी लिहिली आहे?",["साने गुरुजी","मनोहर आंधळे","कुसुमाग्रज","व. पु. काळे"],"B) मनोहर आंधळे"],
+    ["कवितेत 'तंत्र व विज्ञान युगातील' कोणाचा उल्लेख आहे?",["सैनिकांचा","शिक्षकांचा","मुलांचा (बालकांचा)","राजकारण्यांचा"],"C) मुलांचा (बालकांचा)"],
+    ["सर्वांच्या मनात कोणता झेंडा प्रिय आहे?",["हिरवा झेंडा","भगवा झेंडा","तिरंगा झेंडा","पिवळा झेंडा"],"C) तिरंगा झेंडा"],
+    ["'छत्रपती शिवराय' कोणाचे आदर्श आहेत?",["शिक्षकांचे","आमचे (मुलांचे)","शेतकऱ्यांचे","पोलिसांचे"],"B) आमचे (मुलांचे)"],
+    ["विविध फुले आणि धर्मांनी काय सजले आहे?",["बाग","भारत","रांगोळी","मंदिर"],"B) भारत"]
+  ],
+  fill:[
+    ["तंत्र आणि ________ युगातील आम्ही बालक सारे.","विज्ञान"],
+    ["ज्ञानाच्या ________ आता घेऊ उच्च भरारी.","पंखांनी"],
+    ["राष्ट्राचे सर्वश्रेष्ठ ________ ही विज्ञानाच्या हाती.","भविष्य"],
+    ["अभिमानाने गातो आम्ही या ________ महती.","देशाची"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द भरा : शाळेत गेल्याने ज्ञान वाढते आणि ________ दूर होते.","अज्ञान"],
+    ["विरुद्धार्थी शब्द लिहा : (1) यश  (2) एकता","(1) अपयश  (2) अनैक्य / फूट"],
+    ["विरुद्धार्थी शब्द लिहा : (1) प्रगती  (2) अभिमान","(1) अधोगती  (2) दुरभिमान"],
+    ["योग्य जोड्या जुळवा : (1) शिवराय छत्रपती  (2) ज्ञानाच्या पंखांनी","(1) आमचे आदर्श  (2) घेऊ उच्च भरारी"]
+  ],
+  m1:[
+    ["'ज्ञानाच्या पंखांनी' या ओळीत काय सांगितले आहे?","ज्ञानाच्या बळावर प्रगतीची उंच भरारी घ्यावी असे सांगितले आहे."],
+    ["'घेऊ उच्च भरारी' याचा अर्थ काय होतो?","मोठे ध्येय ठेवून यशाची उंच शिखरे गाठणे असा अर्थ होतो."],
+    ["तिरंगा सर्वांना का प्रिय आहे?","तिरंगा हा आपल्या देशाच्या स्वातंत्र्याचे, अभिमानाचे व एकतेचे प्रतीक आहे म्हणून."],
+    ["विज्ञानाचे भवितव्य कोणाच्या हाती आहे?","विद्यार्थ्यांच्या व नव्या पिढीच्या हाती आहे."]
+  ],
+  m2:[
+    ["'तंत्र आणि विज्ञान युगातील आम्ही बालक सारे' या ओळीचा अर्थ स्पष्ट करा.","आजची मुले ही आधुनिक तंत्रज्ञान व विज्ञानाच्या युगातील असून ती नवीन ज्ञान आत्मसात करून देशाची प्रगती करणार आहेत."],
+    ["भारत विविधतेने सजलेला आहे, असे कसे म्हटले आहे?","भारतात अनेक भाषा, धर्म, जाती व परंपरा नांदत असूनही सर्वजण एकोप्याने राहतात, म्हणून भारत विविधतेने सजलेला आहे."],
+    ["'भारताच्या अखंडतेची जिंकू आम्ही लढाई' या ओळीचा अर्थ काय?","कोणताही भेदभाव न करता देशाची एकता आणि अखंडता जपण्याचा निर्धार आम्ही पूर्ण करू."]
+  ],
+  m3:[
+    ["'शिवराय छत्रपती आदर्श आमचा' या ओळीतून काय बोध मिळतो?","छत्रपती शिवाजी महाराजांप्रमाणे शौर्य, धैर्य, देशप्रेम, न्यायप्रियता आणि स्वराज्यनिष्ठा हे गुण विद्यार्थ्यांनी आपल्या अंगी बाणवावेत."],
+    ["'विज्ञानाच्या हाती भविष्य' हे विधान कसे योग्य आहे?","आजच्या काळात शिक्षण, आरोग्य, शेती, उद्योग व अवकाश संशोधन या सर्वच क्षेत्रांत विज्ञानाच्या जोरावर देशाची प्रगती घडत आहे."]
+  ],
+  m4:[
+    ["ओळींचा भावार्थ स्पष्ट करा : 'विविध फुले अन् धर्मांनी नटलेला भारत सारा, पण सर्वांना मनापासूनी एक तिरंगा प्यारा.'","ज्याप्रमाणे विविध रंगांच्या फुलांनी बाग सुंदर दिसते, त्याचप्रमाणे अनेक धर्म व संस्कृतींनी भारत देश सजला आहे; तरीही प्रत्येक भारतीयाला आपला तिरंगा ध्वज प्राणप्रिय आहे."]
+  ]
+},
+"5":{
+  sem:"s1", title:"आमचा राष्ट्रीय खेळ - हॉकी",
+  mcq:[
+    ["आपला राष्ट्रीय खेळ कोणता?",["क्रिकेट","हॉकी","फुटबॉल","कबड्डी"],"B) हॉकी"],
+    ["हॉकीचे जादूगार कोणाला म्हणतात?",["विराट कोहली","गौतम गंभीर","पेले","मेजर ध्यानचंद"],"D) मेजर ध्यानचंद"],
+    ["हॉकी खेळातील चेंडूचा रंग कसा असतो?",["लाल","काळा","पांढरा","पिवळा"],"C) पांढरा"],
+    ["खालीलपैकी बैठा खेळ कोणता?",["टेनिस","कॅरम","उंच उडी","खो-खो"],"B) कॅरम"],
+    ["हॉकी स्टिक कशाची बनवलेली असते?",["रबरी","प्लॅस्टिकची","लाकडी","लोखंडी"],"C) लाकडी"],
+    ["पूर्वी वेल्समध्ये हॉकी हा खेळ कोणत्या नावाने ओळखला जाई?",["बँडी","हॉकी","विटी","गोल्फ"],"A) बँडी"]
+  ],
+  fill:[
+    ["हॉकी खेळाचे मैदान ________ आकाराचे असते.","आयताकृती"],
+    ["________ यांना हॉकीचे जादूगार म्हणतात.","मेजर ध्यानचंद"],
+    ["गोलपोस्टला ________ रंग लावतात.","पांढरा"],
+    ["आपला राष्ट्रीय खेळ ________ हा होय.","हॉकी"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) स्वदेशी  (2) विजय","(1) परदेशी  (2) पराजय"],
+    ["समानार्थी शब्द लिहा : (1) निकोप  (2) विश्रांती","(1) निरोगी / सुदृढ  (2) आराम"],
+    ["जोड्या जुळवा : (1) सचिन तेंडुलकर  (2) विश्वनाथन आनंद","(1) क्रिकेट  (2) बुद्धिबळ"],
+    ["शब्दयोगी अव्यय ओळखा : (1) घरासमोर सुंदर तुळस आहे. (2) खेळल्यानंतर हातपाय धुवावेत.","(1) समोर  (2) नंतर"]
+  ],
+  m1:[
+    ["खेळामुळे शरीर कसे राहते?","खेळामुळे शरीर निरोगी, चपळ आणि सुदृढ राहते."],
+    ["हॉकी खेळात एका संघात किती खेळाडू असतात?","एका संघात 11 खेळाडू असतात."],
+    ["मैदानी खेळ कोणकोणते? (कोणतेही दोन)","हॉकी, कबड्डी, खो-खो, फुटबॉल."],
+    ["स्टिकच्या खालच्या बाजूस कोणत्या आकाराचे वळण असते?","'J' (जे) आकाराचे वळण असते."]
+  ],
+  m2:[
+    ["खेळामुळे आपल्याला कोणकोणते फायदे होतात?","शरीर निरोगी व बळकट बनते, मन उत्साही राहते, शिस्त व संघभावना वाढते आणि आत्मविश्वास निर्माण होतो."],
+    ["हॉकी खेळणारे खेळाडू कसे असावेत?","हॉकी खेळणारे खेळाडू चपळ, तंदुरुस्त, शिस्तप्रिय, संघभावनेने खेळणारे आणि एकाग्र असावेत."],
+    ["हॉकी या खेळातील स्टिकचे वर्णन करा.","हॉकीची स्टिक लाकडाची असते; तिचा वरचा भाग सरळ व खालचा भाग चेंडू मारण्यासाठी थोडा वळलेला (चपटा) असतो."]
+  ],
+  m3:[
+    ["मैदानी खेळ आणि बैठे खेळ यांतील फरक उदाहरणासह स्पष्ट करा.","मैदानी खेळ खुल्या मैदानात खेळले जातात व त्यामुळे शारीरिक व्यायाम होतो (उदा. हॉकी, कबड्डी, खो-खो). बैठे खेळ घरात बसून खेळले जातात व त्यामुळे बौद्धिक विकास होतो (उदा. कॅरम, बुद्धिबळ)."],
+    ["आपण खेळ खेळलो नाही तर शरीरावर कोणते परिणाम होऊ शकतात?","शारीरिक हालचाल कमी झाल्याने आळस येतो, लठ्ठपणा वाढतो, रोगप्रतिकारक शक्ती कमी होते आणि मानसिक ताण वाढू शकतो."]
+  ],
+  m4:[
+    ["'खेळाचे महत्त्व' या विषयावर आठ ते दहा ओळींचा निबंध लिहा.","निरोगी शरीरातच निरोगी मन वास करते. नियमित मैदानी खेळ खेळल्यामुळे शरीराचा उत्तम व्यायाम होतो, रक्तप्रवाह सुरळीत राहतो, संघभावना व शिस्त लागते आणि अभ्यासातही एकाग्रता येते; म्हणून प्रत्येकाने दररोज थोडा वेळ खेळले पाहिजे."]
+  ]
+},
+"6":{
+  sem:"s1", title:"डॉ. चंद्रशेखर व्यंकटरामन",
+  mcq:[
+    ["भारताला विज्ञानातील सर्वप्रथम नोबेल पारितोषिक मिळवून देणारे ज्येष्ठ शास्त्रज्ञ कोण?",["डॉ. होमी भाभा","डॉ. चंद्रशेखर व्यंकटरामन","डॉ. कलाम","डॉ. माशेलकर"],"B) डॉ. चंद्रशेखर व्यंकटरामन"],
+    ["डॉ. व्यंकटरामन यांना नोबेल पुरस्कार कोणत्या वर्षी मिळाला?",["1925","1950","1930","1940"],"C) 1930"],
+    ["राष्ट्रीय विज्ञान दिन कोणत्या दिवशी साजरा करतात?",["28 जानेवारी","28 मार्च","28 फेब्रुवारी","28 मे"],"C) 28 फेब्रुवारी"],
+    ["डॉ. व्यंकटरामन यांचा जन्म कोणत्या साली झाला?",["1879","1898","1888","1808"],"C) 1888"],
+    ["भारत सरकारने 1954 साली कोणता सर्वोच्च पुरस्कार देऊन त्यांचा गौरव केला?",["भारतरत्न","पद्मश्री","पद्मभूषण","पद्मविभूषण"],"A) भारतरत्न"]
+  ],
+  fill:[
+    ["डॉ. रामन यांच्या आईचे नाव ________ हे होते.","पार्वती अम्मा"],
+    ["1930 साली त्यांना ________ पुरस्कार मिळाला.","नोबेल"],
+    ["लंडनच्या रॉयल सोसायटीमध्ये त्यांनी ________ हा शोधनिबंध सादर केला.","भारतीय तंतुवाद्ये"],
+    ["बंगळूरू येथे त्यांनी ________ संस्थेची स्थापना केली.","रामन इन्स्टिट्यूट ऑफ सायन्स"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) आवड  (2) परकीय","(1) नावड  (2) स्वकीय"],
+    ["समानार्थी शब्द लिहा : (1) पाणी  (2) आई","(1) जल / नीर  (2) माता / जननी"],
+    ["उभयान्वयी अव्यय ओळखा : (1) शाळेतील मुले आणि शिक्षक सहलीला गेले. (2) मी गावी जाणार होतो परंतु मला सुट्टी नाही.","(1) आणि  (2) परंतु"],
+    ["जोड्या जुळवा : (1) नोबेल पुरस्कार  (2) भारतरत्न","(1) 1930  (2) 1954"]
+  ],
+  m1:[
+    ["सर सी. व्ही. रामन यांचे पूर्ण नाव काय?","डॉ. चंद्रशेखर व्यंकटरामन."],
+    ["वयाच्या पंधराव्या वर्षी ते कोणत्या विषयाचे पदवीधर झाले?","इंग्रजी व भौतिकशास्त्राचे पदवीधर झाले."],
+    ["ते उच्च शिक्षणासाठी 1921 साली कोठे गेले?","ब्रिटनला (लंडनला) गेले."],
+    ["डॉ. रामन यांच्या वडिलांचा व्यवसाय काय होता?","ते शाळेत / महाविद्यालयात शिक्षक (प्राध्यापक) होते."]
+  ],
+  m2:[
+    ["28 फेब्रुवारी हा दिवस 'विज्ञान दिन' म्हणून का साजरा केला जातो?","28 फेब्रुवारी 1928 रोजी डॉ. सी. व्ही. रामन यांनी 'रामन परिणाम' हा ऐतिहासिक शोध लावला, त्याच्या स्मरणार्थ हा दिवस विज्ञान दिन म्हणून साजरा करतात."],
+    ["उभयान्वयी अव्यय म्हणजे काय? एक उदाहरण द्या.","दोन शब्द किंवा दोन वाक्ये जोडणाऱ्या अविकारी शब्दाला उभयान्वयी अव्यय म्हणतात. उदा. आणि, पण, परंतु."],
+    ["पाच भारतीय शास्त्रज्ञांची नावे लिहा.","डॉ. सी. व्ही. रामन, डॉ. होमी भाभा, डॉ. ए. पी. जे. अब्दुल कलाम, डॉ. जगदीशचंद्र बोस, डॉ. रघुनाथ माशेलकर."]
+  ],
+  m3:[
+    ["डॉ. सी. व्ही. रामन यांनी लावलेल्या शोधामुळे विज्ञानात कोणते बदल घडले?","त्यांनी प्रकाशाच्या विकिरणावरील 'रामन परिणाम' शोधून काढला; त्यामुळे पदार्थांच्या अणू-रेणूंची रचना समजणे सोपे झाले व भारताचे नाव जागतिक विज्ञान क्षेत्रात उंचावले."],
+    ["नोबेल पारितोषिक मिळविलेल्या कोणत्याही तीन भारतीयांची नावे लिहा.","रवींद्रनाथ टागोर (साहित्य), डॉ. सी. व्ही. रामन (भौतिकशास्त्र), मदर तेरेसा (शांतता) / डॉ. अमर्त्य सेन / कैलास सत्यार्थी."]
+  ],
+  m4:[
+    ["डॉ. सी. व्ही. रामन यांच्या जीवनाबद्दल व वैज्ञानिक कार्याबद्दल आठ ओळींत माहिती लिहा.","डॉ. चंद्रशेखर व्यंकटरामन यांचा जन्म 1888 मध्ये झाला. लहानपणापासूनच त्यांना विज्ञान व संगीताची आवड होती. 28 फेब्रुवारी 1928 रोजी त्यांनी 'रामन परिणाम' शोधला. त्याबद्दल 1930 मध्ये नोबेल पुरस्कार व 1954 मध्ये 'भारतरत्न' मिळाले. बंगळूरू येथे त्यांनी रामन इन्स्टिट्यूट ऑफ सायन्सची स्थापना केली."]
+  ]
+},
+"7":{
+  sem:"s1", title:"आठवणींचे गाव (कविता)",
+  mcq:[
+    ["'राई' हा कोणता शब्द आहे?",["संख्यादर्शक","समूहदर्शक","गुणवाचक","सर्वनाम"],"B) समूहदर्शक"],
+    ["ढवळ्या-पवळ्या ही कोणाची नावे आहेत?",["गाईची","घोड्याची","झाडाची","बैलांची"],"D) बैलांची"],
+    ["कवितेत कोणत्या पक्षाच्या पिसाचा उल्लेख आला आहे?",["चिमणी","पोपट","मोर","कावळा"],"C) मोर"],
+    ["गाईचे नाव काय होते?",["कपिला","कविता","कमल","कुसुम"],"A) कपिला"],
+    ["पापणीचा किनारा कशाने भिजतो?",["पाण्याने","हिरव्या पाऊलवाटांनी","पावसाने","समुद्राच्या पाण्याने"],"B) हिरव्या पाऊलवाटांनी"]
+  ],
+  fill:[
+    ["भाषेला ज्या गुणधर्मांमुळे शोभा येते त्यांना ________ असे म्हणतात.","अलंकार"],
+    ["एखाद्या वाक्यात एकाच अक्षराची पुनरावृत्ती होत असेल तर ________ अलंकार होतो.","अनुप्रास"],
+    ["'सुसंगती सदा घडो, सुजनवाक्य कानी पडो' या ओळीत ________ अलंकार आहे.","अनुप्रास"],
+    ["एकच शब्द वाक्यात दोन अर्थांनी वापरल्यास ________ अलंकार होतो.","श्लेष"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) आकाश  (2) नदी","(1) नभ / गगन  (2) सरिता"],
+    ["विरुद्धार्थी शब्द लिहा : (1) सुख  (2) आठवण","(1) दुःख  (2) विसर"],
+    ["जोड्या जुळवा : (1) आमराई  (2) माड","(1) आंब्याच्या झाडांची बाग  (2) नारळाचे झाड"],
+    ["विशेषण ओळखा : (1) अथांग समुद्रावर लाटा धडकत होत्या. (2) निळ्या आकाशात ढग तरंगत होते.","(1) अथांग  (2) निळ्या"]
+  ],
+  m1:[
+    ["माड असे कोणत्या वृक्षाला म्हटले आहे?","नारळाच्या वृक्षाला म्हटले आहे."],
+    ["जिव्हाळ्याच्या घराभोवती काय असावे?","आठवणींचे गाव असावे."],
+    ["आपुलकीच्या गप्पा बोलण्याची इच्छा कवीला कोठे होते?","पिंपळाच्या पारावर होते."],
+    ["गावाच्या कडेने काय असावे असे कवीला वाटते?","नदी असावी असे वाटते."]
+  ],
+  m2:[
+    ["नारळाच्या झाडाला 'आकांक्षांचे माड' असे का म्हटले आहे?","नारळाचे झाड आकाशाकडे उंच वाढते, तसेच माणसाच्या इच्छा व आकांक्षाही उंच असाव्यात म्हणून तसे म्हटले आहे."],
+    ["ओळींचा अर्थ लिहा : 'आठवणींचा गाव असावा जिव्हाळ्याच्या घराभोवती, पिंपळाचा पार असावा आपुलकीच्या गप्पांभोवती.'","आपल्या प्रेमळ घराभोवती गोड आठवणींचे गाव असावे आणि पिंपळाच्या पारावर सर्वांच्या आपुलकीच्या गप्पा रंगाव्यात."],
+    ["भाषेच्या अलंकाराचे मुख्य प्रकार किती व कोणते?","दोन प्रकार आहेत : 1) शब्दालंकार  2) अर्थालंकार."]
+  ],
+  m3:[
+    ["ग्रामीण जीवन व शहरी जीवन यांतील तीन फरक लिहा.","1) ग्रामीण जीवन शांत, निसर्गरम्य व एकोप्याचे असते; शहरी जीवन वेगवान व गर्दीचे असते. 2) गावात शुद्ध हवा व शेती व्यवसाय असतो; शहरात कारखाने, नोकऱ्या व प्रदूषण जास्त असते. 3) गावात आपुलकी जास्त असते; शहरात आधुनिक सुविधा जास्त असतात."],
+    ["तुमच्या स्वप्नातील गाव कसा असावा ते 3–4 वाक्यांत लिहा.","माझ्या स्वप्नातील गाव स्वच्छ, हिरवेगार व प्रदूषणमुक्त असावा. गावात उत्तम शाळा, ग्रंथालय, स्वच्छ पाण्याची नदी आणि सर्व लोक एकोप्याने व प्रेमाने राहणारे असावेत."]
+  ],
+  m4:[
+    ["'माझे गाव' या विषयावर आठ ते दहा ओळींचा निबंध लिहा.","माझे गाव निसर्गाच्या कुशीत वसलेले अत्यंत सुंदर व शांत गाव आहे. गावाशेजारून वाहणारी नदी, हिरवीगार शेते, शाळा, मंदिर आणि एकोप्याने राहणारे प्रेमळ लोक हे माझ्या गावाचे खरे वैभव आहे."]
+  ]
+},
+"8":{
+  sem:"s1", title:"परोपकाराचे फळ",
+  mcq:[
+    ["वैद्याच्या पत्नीचे नाव काय होते?",["रेखा","रेश्मा","रत्ना","राधा"],"C) रत्ना"],
+    ["भीमनायक चोरांचा कोण होता?",["भाऊ","वडील","गुरू (धनी)","सदस्य"],"C) गुरू (धनी)"],
+    ["चोरांनी वैद्याच्या घरातील काय चोरले नव्हते?",["पैसे","दागिने","घरातील वस्तू","औषधांच्या बाटल्या"],"D) औषधांच्या बाटल्या"],
+    ["परोपकार म्हणजे काय?",["इतरांना त्रास देणे","स्वतःसाठी जगणे","इतरांना मदत करणे","पैशांचा वापर करणे"],"C) इतरांना मदत करणे"],
+    ["मुलाला जाग आल्यानंतर त्याने कोणता शब्द उच्चारला?",["रत्ना","आप्पा","दादा","पारधी"],"B) आप्पा"]
+  ],
+  fill:[
+    ["वैद्यकीय ज्ञान हे ________ सेवेसाठी आहे.","मानव"],
+    ["रक्षण करणे ________ चे काम आहे.","वैद्याचे"],
+    ["परोपकारामुळे समाजात ________ वाढतो.","एकोपा"],
+    ["चोरापासून सम्राटापर्यंत सर्वांना ________ चा लोभ असतो.","धनाचा / सोन्याचा"]
+  ],
+  gram:[
+    ["गटात न बसणारा शब्द ओळखा : (1) काळोख, तिमिर, उजेड, तम  (2) असुर, दानव, दैत्य, सुर","(1) उजेड  (2) सुर"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) दाताच्या कण्या करणे  (2) अचंबित होणे","(1) वारंवार विनंती करणे  (2) आश्चर्यचकित होणे"],
+    ["जोडशब्द पूर्ण करा : (1) दाग________  (2) अक्राळ________","(1) दागदागिने  (2) अक्राळविक्राळ"],
+    ["योग्य केवलप्रयोगी अव्यय भरा : (1) ________! किती सुंदर गाणे आहे. (2) ________! केवढा मोठा साप हा.","(1) आहाहा  (2) अबब"]
+  ],
+  m1:[
+    ["चोरांचा धनी कोण होता?","पारधी गावाचा भीमनायक होता."],
+    ["भीमनायक कोणाच्या पाया पडला?","वैद्यांच्या पाया पडला."],
+    ["वैद्याचे घर कोठे होते?","गावाबाहेर होते."],
+    ["'देव दयाळू आहे, तो कोणाचे वाईट करत नाही.' असे कोणी म्हटले?","वैद्यांनी आपल्या पत्नीला (रत्नाला) म्हटले."]
+  ],
+  m2:[
+    ["वैद्याची पत्नी वैद्यावर का रागावली होती?","चोरांनी काही दिवसांपूर्वीच त्यांचे घर लुटले होते, तरीही वैद्य रात्रीच्या वेळी चोराच्या मुलावर उपचार करायला निघाले म्हणून ती रागावली होती."],
+    ["चोराच्या धन्याचे मन परिवर्तन कसे झाले?","ज्या वैद्याचे घर आपण लुटले, त्याच वैद्यांनी निःस्वार्थपणे आपल्या मुलाचे प्राण वाचवले हे पाहून भीमनायकाचे मन परिवर्तन झाले."],
+    ["तत्सम व प्रचलित शब्दांच्या जोड्या लावा : (1) भ्रमणध्वनी  (2) दूरदर्शन  (3) दिनदर्शिका","(1) मोबाईल  (2) टी.व्ही.  (3) कॅलेंडर"]
+  ],
+  m3:[
+    ["चोराच्या बरोबर जाताना वैद्यांच्या मनात कोणते विचार आले?","वैद्यांना सुरुवातीला थोडी भीती वाटली, पण 'रक्षण करणे हे वैद्याचे कर्तव्य आहे व देव दयाळू आहे' या विश्वासाने ते रुग्णावर उपचार करण्यास निघाले."],
+    ["तुम्ही शाळेत किंवा घरी केलेल्या एखाद्या परोपकाराच्या प्रसंगाचे वर्णन करा.","(विद्यार्थी स्वतःच्या अनुभवातील एखाद्या गरजू मित्राला, वृद्धाला किंवा प्राण्याला मदत केल्याचा प्रसंग 3–4 वाक्यांत लिहितील)."]
+  ],
+  m4:[
+    ["'परोपकाराचे फळ' या कथेतून आपण काय शिकलो ते तुमच्या शब्दांत सविस्तर लिहा.","कोणत्याही परिस्थितीत आपले कर्तव्य आणि माणुसकी सोडू नये. शत्रूवरही संकट आले असता निःस्वार्थपणे मदत केल्यास वाईट माणसाचेही हृदय बदलते आणि शेवटी चांगल्या कर्माचे फळ नेहमी चांगलेच मिळते."]
+  ]
+},
+"9":{
+  sem:"s1", title:"आम्ही टिकलो तर तुम्ही टिकाल",
+  mcq:[
+    ["पृथ्वीवर प्रदूषण कोण वाढवत आहे?",["प्राणी","पक्षी","निसर्ग","मानव"],"D) मानव"],
+    ["पृथ्वीला तापमानवाढीपासून वाचविण्यासाठी काय केले पाहिजे?",["विकास साधला पाहिजे","झाडे लावली पाहिजेत","मोठमोठ्या इमारती बांधल्या पाहिजेत","यापैकी काहीही नाही"],"B) झाडे लावली पाहिजेत"],
+    ["समुद्राच्या मते पाणी कोण दूषित करत आहेत?",["मासेमारी करणारे","डोंगरात राहणारे","नद्या व माणसे","फक्त वारा"],"C) नद्या व माणसे"],
+    ["ओझोनचा थर कमी होण्याचे मुख्य कारण कोणते?",["वृक्षारोपण","प्लॅस्टिक","प्रदूषण","पावसाचे पाणी"],"C) प्रदूषण"],
+    ["पृथ्वीवर सर्वात बुद्धिमान गणला जाणारा प्राणी कोणता?",["हत्ती","सिंह","मानव","डॉल्फिन"],"C) मानव"]
+  ],
+  fill:[
+    ["जंगलतोड केल्याने ________ घटले आहे.","पर्जन्यमान"],
+    ["जलप्रदूषणामुळे समुद्री जीव ________ आले आहेत.","धोक्यात"],
+    ["________ टिकले तर आपण टिकतो.","पर्यावरण"],
+    ["ओझोन थरामुळे पृथ्वीवरील सर्व ________ सुखाने राहतात.","सजीव"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) समुद्र  (2) सूर्य","(1) सागर / रत्नाकर  (2) रवी / भास्कर"],
+    ["म्हण पूर्ण करा : (1) भटाला दिली ओसरी ________  (2) चोराच्या मनात ________","(1) भट हातपाय पसरी  (2) चांदणे"],
+    ["विरामचिन्हे ओळखून नावे लिहा : (1) .  (2) !  (3) ,","(1) पूर्णविराम  (2) उद्गारवाचक चिन्ह  (3) स्वल्पविराम"],
+    ["जोड्या जुळवा (विरुद्धार्थी) : (1) सुरक्षित  (2) सजीव","(1) असुरक्षित  (2) निर्जीव"]
+  ],
+  m1:[
+    ["या पाठात 'पवनराजा' असे कोणाला म्हटले आहे?","वाऱ्याला म्हटले आहे."],
+    ["वसुंधरा दिन केव्हा साजरा करतात?","22 एप्रिल रोजी साजरा करतात."],
+    ["'आम्ही टिकलो तरच तो टिकेल' असे कोणी म्हटले?","निसर्गातील घटकांनी (पृथ्वी/झाडांनी) म्हटले."],
+    ["हवा दूषित झाल्यामुळे काय वाढले आहे?","श्वसनाचे आजार वाढले आहेत."]
+  ],
+  m2:[
+    ["नद्या व समुद्र दूषित का झाले आहेत?","माणसे कारखान्यातील रसायने, सांडपाणी आणि कचरा नद्यांत व समुद्रात सोडतात, त्यामुळे पाणी दूषित झाले आहे."],
+    ["आपले जीवन सुरक्षित राहण्यासाठी आपण काय करायला हवे?","जास्तीत जास्त झाडे लावावीत, प्लॅस्टिक व प्रदूषण टाळावे आणि निसर्गाचे रक्षण करावे."],
+    ["शेवटी पृथ्वीने कोणता संदेश दिला?","निसर्गातील सर्व घटक टिकले तरच मानव टिकेल, म्हणून सर्वांनी मिळून पर्यावरणाचे रक्षण करावे."]
+  ],
+  m3:[
+    ["आकाशावर व ओझोनच्या थरावर कोणकोणत्या घटकांचा परिणाम झाला आहे?","कारखाने व वाहनांमधून निघणारे विषारी धूर, रासायनिक वायू (CFC) आणि वाढत्या प्रदूषणामुळे आकाशातील ओझोनचा थर पातळ होत चालला आहे."],
+    ["या नाटकात कोणकोणती पात्रे आहेत व त्यांची मुख्य तक्रार काय आहे?","पृथ्वी, पवनराजा (वारा), समुद्र, नद्या, झाडे, आकाश ही पात्रे आहेत; मानवाच्या स्वार्थी कृतींमुळे प्रदूषण वाढून निसर्गाचे अस्तित्व धोक्यात आले आहे ही त्यांची तक्रार आहे."]
+  ],
+  m4:[
+    ["माणसाच्या कोणत्या कृतींमुळे पर्यावरणाचा ऱ्हास होतो? सविस्तर लिहा.","जंगलतोड, वाहनांचा व कारखान्यांचा विषारी धूर, नद्यांमध्ये सोडले जाणारे रासायनिक सांडपाणी, प्लॅस्टिकचा अतिवापर आणि नैसर्गिक साधनसंपत्तीचा अमाप उपसा यामुळे पर्यावरणाचा ऱ्हास होतो."]
+  ]
+},
+"10":{
+  sem:"s1", title:"वाच पुस्तक (कविता)",
+  mcq:[
+    ["पुस्तक कशाचे भांडार आहे?",["सुखाचे","ज्ञानाचे","खेळाचे","कोणतेही नाही"],"B) ज्ञानाचे"],
+    ["पुस्तके कोणासारखी असतात?",["शत्रूसारखी","शिक्षकासारखी","मित्रासारखी","आईसारखी"],"C) मित्रासारखी"],
+    ["'वाच पुस्तक' या कवितेचे कवी कोण आहेत?",["मंगेश पाडगावकर","वि. वा. शिरवाडकर","अविनाश ओगले","शंकर पाटील"],"C) अविनाश ओगले"],
+    ["'षड्रिपू' म्हणजे काय?",["सहा मित्र","सहा रिपू (शत्रू)","सहा पुस्तके","सहा ऋतू"],"B) सहा रिपू (शत्रू)"],
+    ["खालीलपैकी कोणता काव्यप्रकार अविनाश ओगले यांनी लिहिला नाही?",["बालकविता","गझल","चारोळ्या","श्लोक"],"D) श्लोक"]
+  ],
+  fill:[
+    ["पुस्तक म्हणजे ________ भांडार.","ज्ञानाचे"],
+    ["वाचनामुळे चांगले ________ होतात.","संस्कार"],
+    ["रोज वाचन केल्याने ________ वाढते.","विचारशक्ती / ज्ञान"],
+    ["सुसंस्कारी माणूस समाजासाठी ________ ठरतो.","आदर्श / उपयुक्त"]
+  ],
+  gram:[
+    ["शब्दार्थ लिहा : (1) सन्मान  (2) अध्ययन","(1) आदर / मान  (2) अभ्यास"],
+    ["जोडून येणारे शब्द लिहा : (1) शिक्षक – ________  (2) ग्रंथालय – ________","(1) विद्यार्थी  (2) पुस्तके"],
+    ["वाक्यात उपयोग करा : (1) सन्मान  (2) सुसंस्कृत","(1) ज्ञानी माणसाचा सर्वत्र सन्मान होतो. (2) वाचनाने माणूस सुसंस्कृत बनतो."],
+    ["जोड्या जुळवा : (1) चांगली पुस्तके  (2) रिपू","(1) आपले खरे मित्र असतात  (2) शत्रू"]
+  ],
+  m1:[
+    ["या कवितेत कशाचे महत्त्व सांगितले आहे?","पुस्तक वाचनाचे महत्त्व सांगितले आहे."],
+    ["जीवन अर्थहीन केव्हा होते?","ग्रंथाशिवाय (वाचनाशिवाय) जीवन अर्थहीन होते."],
+    ["माणसाचे सहा शत्रू (षड्रिपू) कोणते?","काम, क्रोध, लोभ, मोह, मद आणि मत्सर."],
+    ["अविनाश ओगले यांनी कोणते साहित्यप्रकार लिहिले आहेत?","बालकविता, गझल आणि चारोळ्या लिहिल्या आहेत."]
+  ],
+  m2:[
+    ["'वाच पुस्तक' ही ओळ कवितेत वारंवार का आली आहे?","विद्यार्थ्यांच्या मनावर पुस्तक वाचनाचे महत्त्व ठसविण्यासाठी व वाचनाची आवड निर्माण करण्यासाठी ही ओळ वारंवार आली आहे."],
+    ["या कवितेनुसार ज्ञान मिळविण्यासाठी काय केले पाहिजे?","नियमितपणे चांगली पुस्तके वाचली पाहिजेत आणि त्यातील विचारांचे चिंतन केले पाहिजे."],
+    ["कवितेच्या ओळी पूर्ण करा : 'ग्रंथावाचून अर्थही नसे... जिंदगीत जर मान पाहिजे...'","ग्रंथावाचून अर्थही नसे या जीवनाला; जिंदगीत जर मान पाहिजे तर वाच पुस्तक."]
+  ],
+  m3:[
+    ["विद्यार्थ्यांना वाचनाची आवड नसल्यास काय होईल?","शब्दसंपत्ती मर्यादित राहील, विचारशक्ती व कल्पनाशक्तीचा विकास होणार नाही आणि जगातील नवनवीन ज्ञानापासून ते वंचित राहतील."],
+    ["वाचनासाठी कोणकोणते साहित्य उपयोगी आहे?","पाठ्यपुस्तके, गोष्टींची पुस्तके, थोर व्यक्तींची चरित्रे, वृत्तपत्रे, मासिके आणि शब्दकोश."]
+  ],
+  m4:[
+    ["कवीने या कवितेत पुस्तक वाचनाचे महत्त्व कसे वर्णन केले आहे? सविस्तर लिहा.","पुस्तके ही ज्ञानाचे अथांग भांडार व आपले खरे मित्र आहेत. नियमित वाचनामुळे विचारशक्ती वाढते, चांगले संस्कार घडतात, मनातील षड्रिपू दूर होतात आणि समाजात मान-सन्मान प्राप्त होतो."]
+  ]
+},
+"11":{
+  sem:"s1", title:"गोड गाणी (पूरक अभ्यास)",
+  mcq:[
+    ["'या लाडक्या मुलांनो!' कवितेत मुलांना कशाचे शिल्पकार म्हटले आहे?",["राजाचे","घराचे","नवहिंदवी युगाचे","मूर्तीचे"],"C) नवहिंदवी युगाचे"],
+    ["'स्वार आणि सावळ्या' कवितेत स्वार म्हणून कोण चालले आहे?",["मावळा","शिवाजीराजे","तानाजी","धनाजी"],"B) शिवाजीराजे"],
+    ["शिवाजीराजांनी सावळ्याला इनाम म्हणून काय दिले?",["शेला","तलवार","जमीन","सोने"],"A) शेला"],
+    ["'नव्या जगाची आण' मध्ये 'आण' म्हणजे काय?",["आणणे","शपथ","पैसा","यापैकी नाही"],"B) शपथ"],
+    ["कामामधून, घामामधून कशाचे रान पिकेल असे कवी म्हणतात?",["मोत्याचे","आंब्याचे","सोन्याचे","गव्हाचे"],"C) सोन्याचे"]
+  ],
+  fill:[
+    ["मनी विचार ________ प्रमाणे पवित्र ठेवावेत.","गंगेप्रमाणे"],
+    ["खबरदार जर ________ मारूनी पुढे जाल!","टाच"],
+    ["भाग्य घाम आलेल्या ________ लिहिलेले आहे.","कपाळावर (भाळावरी)"],
+    ["टिळकांनी सदैव ________ पूजले.","ध्येयास"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) वंदन  (2) इनाम","(1) नमस्कार  (2) बक्षीस"],
+    ["विरुद्धार्थी शब्द लिहा : (1) पवित्र  (2) इमानी","(1) अपवित्र  (2) बेइमानी"],
+    ["लयबद्ध शब्द लिहा : (1) रान  (2) आस","(1) मान / जीवदान  (2) घास"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) स्वीकार करणे  (2) ध्येयास पूजणे","(1) मान्य करणे  (2) ध्येयप्राप्तीसाठी निष्ठा ठेवणे"]
+  ],
+  m1:[
+    ["जगात भावनेपेक्षा काय श्रेष्ठ आहे?","भावनेपेक्षा कर्तव्य श्रेष्ठ आहे."],
+    ["सावळ्या कोणाचा इमानी चेला आहे?","शिवाजीराजांचा इमानी चेला आहे."],
+    ["जिवंत पाण्याचे झरे कोठून निघतील?","पोलादी टाचेखालून निघतील."],
+    ["कोणासारखे शूर व्हावे असे कवितेत म्हटले आहे?","शिवबासारखे शूर व्हावे असे म्हटले आहे."]
+  ],
+  m2:[
+    ["मुलांना 'नवहिंदवी युगाचे शिल्पकार' असे का म्हटले आहे?","आजची मुलेच उद्याचे जबाबदार नागरिक असून त्यांच्या कर्तृत्वावरच देशाचे भविष्य घडणार आहे म्हणून."],
+    ["'खबरदार जर जाल पुढे तर चिंधड्या उडवीन राई राई एवढ्या' असे सावळ्या का म्हणतो?","राजांच्या हुकुमाशिवाय कोणालाही पुढे जाऊ न देण्याची कर्तव्यनिष्ठा आणि निर्भयता त्याच्यात होती म्हणून तो असे म्हणतो."],
+    ["सोन्याचे रान कशाने पिकणार आहे?","अखंड कष्ट, घाम आणि प्रामाणिक कामातून शेतात सोन्यासारखे पीक येईल."]
+  ],
+  m3:[
+    ["'आपण देशाभिमान का बाळगला पाहिजे?' स्पष्ट करा.","आपला देश ही आपली मातृभूमी आहे; देशाच्या रक्षणासाठी व प्रगतीसाठी प्रत्येकाच्या मनात देशाभिमान आणि कर्तव्याची जाणीव असणे आवश्यक आहे."],
+    ["ओळींचा अर्थ लिहा : 'तुझ्या पोलादी टाचेखालून जित्या पाण्याचे निघतील झरे.'","कष्टकऱ्यांच्या प्रचंड मेहनतीने आणि जिद्दीने कठीण खडकातूनही जिवंत पाण्याचे झरे वाहू लागतील व नवनिर्मिती घडेल."]
+  ],
+  m4:[
+    ["ओळींचा भावार्थ लिहा : 'आईस देव माना, वंदा गुरुजनांना / जगी भावनेहुनी त्या कर्तव्य थोर जाणा / गंगेपरी पवित्र ठेवा मनी विचार / नवहिंदवी युगाचे तुम्हीच शिल्पकार.'","आईला देवासमान मानून गुरुजनांना वंदन करावे, भावनेपेक्षा कर्तव्याला श्रेष्ठ मानावे आणि गंगेसारखे पवित्र विचार ठेवून देशाचे उज्ज्वल भविष्य घडवावे."]
+  ]
+},
+"12":{
+  sem:"s1", title:"शब्दखेळ (सत्र 1)",
+  mcq:[
+    ["म्हण पूर्ण करा : सरड्याची धाव ________.",["घरापर्यंत","दारापर्यंत","गावापर्यंत","कुंपणापर्यंत"],"D) कुंपणापर्यंत"],
+    ["म्हण पूर्ण करा : हातच्या काकणाला ________ कशाला?",["प्रकाश","अंधार","आरसा","काच"],"C) आरसा"],
+    ["म्हण पूर्ण करा : पळसाला पाने ________.",["एक","चार","तीन","पाच"],"C) तीन"],
+    ["म्हण पूर्ण करा : दुरून ________ साजरे.",["धबधबा","नदी","डोंगर","वेली"],"C) डोंगर"],
+    ["म्हण पूर्ण करा : अंथरूण पाहून ________ पसरावे.",["हात","डोळे","पाय","डोके"],"C) पाय"]
+  ],
+  fill:[
+    ["टाकीचे घाव सोसल्याशिवाय ________ येत नाही.","देवपण"],
+    ["ऐकावे ________ करावे मनाचे.","जनाचे"],
+    ["आंधळा मागतो ________ डोळा आणि देव देतो दोन डोळे.","एक"],
+    ["वासरात लंगडी ________ शहाणी.","गाय"]
+  ],
+  gram:[
+    ["शब्दसमूहाबद्दल एक शब्द लिहा : (1) केलेले उपकार जाणणारा  (2) केलेले उपकार न जाणणारा","(1) कृतज्ञ  (2) कृतघ्न"],
+    ["शब्दसमूहाबद्दल एक शब्द लिहा : (1) आठवड्यातून एकदा प्रसिद्ध होणारे  (2) वर्षातून एकदा प्रसिद्ध होणारे","(1) साप्ताहिक  (2) वार्षिक"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) जीवाचे रान करणे  (2) हरभऱ्याच्या झाडावर चढविणे","(1) खूप कष्ट करणे  (2) खोटी स्तुती करणे"],
+    ["प्रमाण मराठी शब्द लिहा : (1) समधी  (2) नाय","(1) सगळी  (2) नाही"]
+  ],
+  m1:[
+    ["दही घुसळण्यासाठी कोणते साधन वापरतात?","रवी वापरतात."],
+    ["शेत नांगरण्यासाठी कोणते साधन वापरतात?","नांगर वापरतात."],
+    ["'ज्याला एकही शत्रू नाही असा' – एक शब्द लिहा.","अजातशत्रू."],
+    ["'दगडावर कोरलेला लेख' – एक शब्द लिहा.","शिलालेख."]
+  ],
+  m2:[
+    ["ओळखा पाहू मी कोण? : (1) डोंगराच्या आड राहे एक मित्र, तेजाने त्याच्या दिपती नेत्र. (2) थुई थुई नाच करतो कोण?","(1) सूर्य  (2) मोर"],
+    ["वाक्प्रचाराचा अर्थ सांगून वाक्यात उपयोग करा : (1) घाम गाळणे  (2) माघार घेणे","(1) कष्ट करणे – शेतकरी शेतात घाम गाळतो. (2) मागे हटणे – शूर सैनिक संकटासमोर माघार घेत नाही."],
+    ["प्रासयुक्त शब्दांच्या जोड्या लावा : (1) जसा  (2) भिजला  (3) असती  (4) वसती","(1) मासा  (2) खोकला  (3) गणती  (4) वरती"]
+  ],
+  m3:[
+    ["शब्दसमूहाबद्दल एक शब्द लिहा : (1) भाषण करणारा  (2) मृत्यूवर विजय मिळविलेला  (3) स्वतःचा फायदा न पाहणारा","(1) वक्ता  (2) मृत्युंजय  (3) निःस्वार्थी."],
+    ["साधन कोणते ते लिहा : (1) पोळ्या लाटण्यासाठी  (2) कपडे कातरण्यासाठी  (3) वेळ पाहण्यासाठी","(1) लाटणे  (2) कात्री  (3) घड्याळ."]
+  ],
+  m4:[
+    ["कोणत्याही चार मराठी म्हणी लिहून प्रत्येकीचा थोडक्यात अर्थ स्पष्ट करा.","(1) अंथरूण पाहून पाय पसरावे – ऐपतीप्रमाणे खर्च करावा. (2) दुरून डोंगर साजरे – कोणतीही गोष्ट दुरून चांगली दिसते. (3) पळसाला पाने तीनच – सर्वत्र सारखीच परिस्थिती असणे. (4) ऐकावे जनाचे करावे मनाचे – सर्वांचा सल्ला घ्यावा पण योग्य तो स्वतःचा निर्णय घ्यावा."]
+  ]
+},
+"13":{
+  sem:"s2", title:"संतवाणी (अभंग व श्लोक)",
+  mcq:[
+    ["'अमृतानुभव' हा ग्रंथ कोणी लिहिला?",["संत तुकाराम","संत ज्ञानेश्वर","संत रामदास","संत नामदेव"],"B) संत ज्ञानेश्वर"],
+    ["'ज्ञानेश्वरी' या ग्रंथाला असेही म्हणतात.",["चांगदेव पासष्टी","अमृतानुभव","दासबोध","भावार्थ दीपिका"],"D) भावार्थ दीपिका"],
+    ["'वृक्षवल्ली आम्हा सोयरे' हा अभंग कोणत्या संतांनी लिहिला?",["संत नामदेव","संत तुकाराम","संत ज्ञानेश्वर","संत रामदास"],"B) संत तुकाराम"],
+    ["'अभंगाची गाथा' हा कोणाचा प्रसिद्ध ग्रंथ आहे?",["संत ज्ञानेश्वर","संत रामदास","संत गोरा कुंभार","संत तुकाराम"],"D) संत तुकाराम"],
+    ["गीतेवरील टीका म्हणजेच कोणता ग्रंथ होय?",["ज्ञानेश्वरी","अमृतानुभव","चांगदेव पासष्टी","दासबोध"],"A) ज्ञानेश्वरी"]
+  ],
+  fill:[
+    ["'ज्ञानेश्वरी' हा ग्रंथ म्हणजेच ________ वरील टीका होय.","भगवद्गीतेवरील"],
+    ["पर्यावरण प्रदूषणावर रामबाण उपाय म्हणजे ________ ची लागवड करणे.","वृक्षांची"],
+    ["'करुणाष्टके' ________ यांनी लिहिली.","समर्थ रामदास"],
+    ["आपला पाठीराखा ________ आहे.","सद्गुरू / ईश्वर"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) मित्र  (2) झाड","(1) सखा / सोयरा  (2) वृक्ष / तरू"],
+    ["विरुद्धार्थी शब्द लिहा : (1) सज्जन  (2) मधुर","(1) दुर्जन  (2) कटू"],
+    ["अर्थातील फरक स्पष्ट करा : (1) पात्र – पात्र  (2) वास – वास","(1) पात्र (भांडे / योग्य)  (2) वास (गंध / राहणे)"],
+    ["शब्दार्थाच्या जोड्या जुळवा : (1) कांता  (2) देह","(1) बायको  (2) शरीर"]
+  ],
+  m1:[
+    ["संत ज्ञानेश्वर यांचे पूर्ण नाव काय?","ज्ञानेश्वर विठ्ठलपंत कुलकर्णी."],
+    ["संत तुकारामांचे पूर्ण नाव काय होते?","तुकाराम बोल्होबा आंबिले (मोरे)."],
+    ["स्वतः नेहमी कसे बोलावे असे संत रामदास सांगतात?","नेहमी सत्य, गोड आणि मृदू बोलावे असे सांगतात."],
+    ["संत ज्ञानेश्वरांची कोणतीही दोन ग्रंथसंपदा सांगा.","ज्ञानेश्वरी, अमृतानुभव, चांगदेव पासष्टी."]
+  ],
+  m2:[
+    ["वन, पशुपक्षी यांचे संरक्षण आपण का केले पाहिजे?","संत तुकारामांनी वृक्ष-वेली व पशुपक्ष्यांना आपले सोयरे म्हटले आहे; निसर्गाचा समतोल राखण्यासाठी त्यांचे संरक्षण आवश्यक आहे."],
+    ["आपण सद्गुरू का केला पाहिजे?","योग्य मार्ग दाखविण्यासाठी, अज्ञानाचा अंधार दूर करण्यासाठी आणि जीवनात सन्मार्गावर चालण्यासाठी सद्गुरू आवश्यक आहे."],
+    ["संत रामदासांचा थोडक्यात परिचय लिहा.","समर्थ रामदास हे महाराष्ट्रातील थोर संत होते. त्यांनी दासबोध, मनाचे श्लोक व करुणाष्टके लिहून समाजाला बलोपासना व सदाचाराची शिकवण दिली."]
+  ],
+  m3:[
+    ["संत ज्ञानेश्वर व संत तुकाराम यांचा थोडक्यात परिचय लिहा.","संत ज्ञानेश्वर यांनी ज्ञानेश्वरी व अमृतानुभव लिहून भागवत धर्माचा पाया रचला. संत तुकाराम यांनी आपल्या अभंगगाथेतून समाजाला भक्ती, नीती व निसर्गप्रेमाचा संदेश दिला."],
+    ["जीवनात गुरूचे महत्त्व तुमच्या शब्दांत स्पष्ट करा.","गुरू आपल्यातील अज्ञान दूर करून योग्य दिशा दाखवतात; आई-वडिलांप्रमाणेच गुरू आपल्यावर चांगले संस्कार करून आपले जीवन घडवितात."]
+  ],
+  m4:[
+    ["काव्यातील ओळींचा अर्थ स्पष्ट करा : 'कल्पतरू तळवटी जो कोणी बैसला, काय वाणी तयाला सांगिजो जी.'","जो कोणी कल्पवृक्षाच्या (सद्गुरूंच्या) सावलीत बसतो, त्याला आयुष्यात कोणत्याही गोष्टीची कमतरता पडत नाही; त्याच्या सर्व चांगल्या इच्छा पूर्ण होतात."]
+  ]
+},
+"14":{
+  sem:"s2", title:"डॉ. मौलाना अबुल कलाम आझाद",
+  mcq:[
+    ["स्वतंत्र भारताचे पहिले शिक्षणमंत्री कोण होते?",["डॉ. राजेंद्र प्रसाद","डॉ. मौलाना अबुल कलाम आझाद","पंडित नेहरू","सरदार पटेल"],"B) डॉ. मौलाना अबुल कलाम आझाद"],
+    ["डॉ. अबुल कलाम आझाद यांना भारत सरकारने 1992 साली कोणता पुरस्कार दिला?",["पद्मश्री","पद्मभूषण","भारतरत्न","ज्ञानपीठ"],"C) भारतरत्न"],
+    ["'खिडकी उघड.' हे कोणत्या प्रकारचे वाक्य आहे?",["विधानार्थी","प्रश्नार्थक","आज्ञार्थी","उद्गारार्थी"],"C) आज्ञार्थी"],
+    ["'अभ्यासाशिवाय परीक्षेत यश मिळत नाही.' हे कोणत्या प्रकारचे वाक्य आहे?",["होकारार्थी","नकारार्थी","आज्ञार्थी","प्रश्नार्थक"],"B) नकारार्थी"],
+    ["डॉ. अबुल कलाम आझाद यांचा जन्म कोठे झाला?",["दिल्ली","मक्का","लखनौ","कोलकाता"],"B) मक्का"]
+  ],
+  fill:[
+    ["डॉ. अबुल कलाम आझाद यांचा जन्म ________ या ठिकाणी झाला.","मक्का"],
+    ["डॉ. अबुल कलाम यांनी ________ हा आत्मचरित्रपर ग्रंथ लिहिला.","इंडिया विन्स फ्रीडम"],
+    ["डॉ. अबुल कलाम लहानपणी ________ या नावाने ओळखले जात.","फिरोज बख्त"],
+    ["________ साली भारत सरकारने कलामांना भारतरत्न हा पुरस्कार दिला.","1992"]
+  ],
+  gram:[
+    ["उलट अर्थाचे शब्द लिहा : (1) देशभक्त  (2) प्रगती","(1) देशद्रोही  (2) अधोगती"],
+    ["समानार्थी शब्द लिहा : (1) गौरव  (2) विद्वान","(1) सन्मान / सत्कार  (2) ज्ञानी / पंडित"],
+    ["समानार्थी शब्द लिहा : (1) फाळणी  (2) आधुनिक","(1) विभागणी  (2) नवीन / अर्वाचीन"],
+    ["वाक्याचा प्रकार ओळखा : 'तुझे नाव काय आहे?'","प्रश्नार्थक वाक्य."]
+  ],
+  m1:[
+    ["डॉ. मौलाना अबुल कलाम आझाद यांनी सुरू केलेली वृत्तपत्रे कोणती?","'अल हिलाल' आणि 'अल बलाग' ही वृत्तपत्रे सुरू केली."],
+    ["बंगालची फाळणी कोणी व केव्हा केली?","लॉर्ड कर्झनने 1905 मध्ये केली."],
+    ["कोणाच्या नेतृत्वाखाली बंगालच्या फाळणीला विरोध चालू होता?","लोकमान्य टिळक व इतर राष्ट्रीय नेत्यांच्या नेतृत्वाखाली."],
+    ["डॉ. मौलाना अबुल कलाम आझाद यांचा जन्म केव्हा झाला?","11 नोव्हेंबर 1888 रोजी झाला."]
+  ],
+  m2:[
+    ["इंग्रज सरकारने अबुल कलामांना तुरुंगात का घातले?","त्यांनी स्वातंत्र्य चळवळीत सक्रिय सहभाग घेतला व वृत्तपत्रांतून ब्रिटिश धोरणांवर कडाडून टीका केली म्हणून."],
+    ["विधानार्थी व प्रश्नार्थक वाक्य म्हणजे काय? प्रत्येकी एक उदाहरण द्या.","ज्या वाक्यात साधे विधान असते ते विधानार्थी (उदा. मी शाळेत जातो). ज्या वाक्यात प्रश्न विचारलेला असतो ते प्रश्नार्थक (उदा. तू कोठे चाललास?)."],
+    ["हिंदू-मुसलमानांमध्ये फूट पडू नये म्हणून अबुल कलाम यांनी कोणते प्रयत्न केले?","त्यांनी वृत्तपत्रे व भाषणांतून राष्ट्रीय एकात्मतेचा संदेश दिला आणि फाळणीला ठाम विरोध केला."]
+  ],
+  m3:[
+    ["संगीत, कला व साहित्याच्या विकासासाठी अबुल कलाम आझाद यांनी कशाप्रकारे प्रोत्साहन दिले?","त्यांनी संगीत नाटक अकादमी, साहित्य अकादमी आणि ललित कला अकादमी यांसारख्या राष्ट्रीय संस्थांच्या स्थापनेत मोलाची भूमिका बजावली."],
+    ["आज्ञार्थी व नकारार्थी वाक्य म्हणजे काय? प्रत्येकी एक उदाहरण द्या.","ज्या वाक्यात आज्ञा, विनंती किंवा उपदेश असतो ते आज्ञार्थी (उदा. नियमित अभ्यास कर). ज्या वाक्यात नकार असतो ते नकारार्थी (उदा. खोटे बोलू नये)."]
+  ],
+  m4:[
+    ["डॉ. अबुल कलाम आझाद यांचे शिक्षणाबद्दलचे विचार व कार्य सविस्तर लिहा.","स्वतंत्र भारताचे पहिले शिक्षणमंत्री म्हणून त्यांनी प्राथमिक शिक्षण मोफत व सक्तीचे करण्यावर भर दिला. तसेच आय.आय.टी., विद्यापीठ अनुदान आयोग (UGC) आणि कला-साहित्याच्या विकासासाठी अनेक राष्ट्रीय संस्था स्थापन केल्या."]
+  ]
+},
+"15":{
+  sem:"s2", title:"तीन प्रश्न (चित्रकथा)",
+  mcq:[
+    ["प्रवाशाने राजाला एकूण किती प्रश्न विचारले?",["1","3","4","2"],"B) 3"],
+    ["राजधानीत कोण आला होता?",["राजा","सेनापती","प्रवासी","लेखक"],"C) प्रवासी"],
+    ["राजा कसा होता?",["स्वार्थी","निर्दयी","उदार","प्रेमळ"],"A) स्वार्थी"],
+    ["राजाला त्याच्या प्रश्नांची उत्तरे कोणी दिली?",["प्रधानजीने","मेंढपाळाने","प्रवाशाने","सरदाराने"],"B) मेंढपाळाने"],
+    ["उत्तर न दिलेल्या व्यक्तीस राजाने कोणती शिक्षा फर्मावली?",["कडेलोट","तुरुंगवास","फाशी","शिरच्छेद"],"D) शिरच्छेद"]
+  ],
+  fill:[
+    ["प्रधानजीने राजाच्या प्रश्नांची उत्तरे मिळविण्यासाठी ________ दिवसांची मुदत मागितली.","सात (काही)"],
+    ["चतुर मेंढपाळाच्या न्यायबुद्धीने ________ आनंदित केले.","दरबारातील सर्वांना"],
+    ["राजाने मंत्रिमंडळाला बोलावण्याचा आदेश ________ यांना दिला.","प्रधानजी"],
+    ["प्रवाशाचे तीन प्रश्न राजाचा ________ नाहीसा करणार होते.","अहंकार / स्वार्थ"]
+  ],
+  gram:[
+    ["संधी विग्रह करा : (1) अंतःकरण  (2) मनोराज्य","(1) अंतः + करण  (2) मनः + राज्य"],
+    ["संधी विग्रह करा : (1) निर्विकार  (2) निस्तेज","(1) निः + विकार  (2) निः + तेज"],
+    ["वाक्यात उपयोग करा : (1) निर्भीड  (2) न्यायबुद्धी","(1) मेंढपाळ निर्भीडपणे राजासमोर बोलला. (2) राजाने न्यायबुद्धीने वागावे."],
+    ["समानार्थी शब्द लिहा : (1) प्रवासी  (2) राजा","(1) वाटसरू  (2) नृप / भूपती"]
+  ],
+  m1:[
+    ["राजा कोणाला नकोसा वाटत होता?","राज्यातील प्रजेला नकोसा वाटत होता."],
+    ["प्रवाशाचे तीन प्रश्न राजाची कोणती गोष्ट नाहीशी करणार होते?","राजाचा अहंकार व स्वार्थ नाहीसा करणार होते."],
+    ["राजाला कोणी धडा शिकवला?","चतुर मेंढपाळाने धडा शिकवला."],
+    ["दरबारातील लोकांनी कोणती घोषणा दिली?","चतुर मेंढपाळाचा जयजयकार केला."]
+  ],
+  m2:[
+    ["चिंताग्रस्त प्रधानजीला मेंढपाळाने कोणता प्रश्न विचारला?","प्रधानजी, तुम्ही इतके चिंताग्रस्त का दिसत आहात? मला सांगा, मी तुमची मदत करतो असे मेंढपाळाने विचारले."],
+    ["प्रवाशाने विचारलेले तीन प्रश्न कोणते होते?","जगात सर्वात योग्य वेळ कोणती, सर्वात महत्त्वाची व्यक्ती कोणती आणि सर्वात महत्त्वाचे काम कोणते हे ते तीन प्रश्न होते."],
+    ["मेंढपाळाच्या चातुर्याचे वर्णन करा.","मेंढपाळ अत्यंत हुशार, निर्भीड व न्यायप्रिय होता; त्याने आपल्या बुद्धिचातुर्याने राजाचा अहंकार दूर करून प्रजेला न्याय मिळवून दिला."]
+  ],
+  m3:[
+    ["प्रधानजी चिंताग्रस्त का झाले होते व मेंढपाळाने त्यांना कशी मदत केली?","राजाने प्रवाशाच्या प्रश्नांची उत्तरे न दिल्यास शिरच्छेदाची शिक्षा जाहीर केली होती म्हणून प्रधानजी चिंताग्रस्त झाले; तेव्हा चतुर मेंढपाळाने स्वतः दरबारात जाऊन अचूक उत्तरे देऊन त्यांचे प्राण वाचवले."],
+    ["लोकांच्या मते राजा कसा होता व शेवटी त्याच्यात कोणता बदल झाला?","लोकांच्या मते राजा स्वार्थी व अहंकारी होता; पण मेंढपाळाच्या चातुर्यामुळे त्याला आपली चूक कळली व त्याचा अहंकार नाहीसा झाला."]
+  ],
+  m4:[
+    ["'तीन प्रश्न' या चित्रकथेतून तुम्हाला कोणता बोध मिळतो? पाच ते सहा वाक्यांत लिहा.","सत्ता आणि संपत्तीचा कधीही अहंकार करू नये. बुद्धिमत्ता ही केवळ पदावर अवलंबून नसते; एक साधा मेंढपाळही आपल्या चातुर्याने व निर्भीडपणाने मोठ्या संकटावर मात करू शकतो आणि सत्याचा नेहमी विजय होतो."]
+  ]
+},
+"16":{
+  sem:"s2", title:"क्षणात जिंकीन (कविता)",
+  mcq:[
+    ["'माझ्या मायदेशी यावेच सर्वांनी' यामध्ये कवींनी कोणत्या देशाचा उल्लेख केला आहे?",["भारत","चीन","श्रीलंका","यापैकी नाही"],"A) भारत"],
+    ["विजेने कसे यावे असे कवीला वाटते?",["फुगड्या घालत","हळद लावून","लवत फुलत","पळत पळत"],"C) लवत फुलत"],
+    ["भूपाळीचे गायन केव्हा करतात?",["रात्री","पहाटे","दुपारी","संध्याकाळी"],"B) पहाटे"],
+    ["शेती कोणत्या रंगाने नटली आहे?",["निळ्या","हिरव्या","पिवळ्या","तपकिरी"],"B) हिरव्या"],
+    ["'मालकंस' हा कशाचा प्रकार आहे?",["संगीतातील एक राग","पक्षी","फूल","नदी"],"A) संगीतातील एक राग"]
+  ],
+  fill:[
+    ["'तीट' या शब्दाचा अर्थ ________ असा होतो.","काळा ठिपका (दृष्ट लागू नये म्हणून)"],
+    ["'मालकंस' या शब्दाचा अर्थ संगीतातील एक ________ असा होतो.","राग"],
+    ["या कवितेद्वारे ________ वरील प्रेम व्यक्त केले आहे.","मातृभूमी"],
+    ["मेघांनी ________ यावे असे कवीला वाटते.","डुलत डुलत"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) अमृत  (2) प्राचीन","(1) विष  (2) अर्वाचीन / आधुनिक"],
+    ["विरुद्धार्थी शब्द लिहा : (1) जिंकणे  (2) फुलणे","(1) हरणे  (2) कोमेजणे"],
+    ["जोड्या जुळवा : (1) मेघांनी यावे  (2) भूपाळीत ओवा","(1) डुलत डुलत  (2) मालकंस राग"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) माथा टेकणे  (2) पैज लावणे","(1) नमस्कार करणे  (2) शर्यत लावणे"]
+  ],
+  m1:[
+    ["भूपाळी म्हणजे काय?","पहाटेच्या वेळी गायले जाणारे भक्तिगीत म्हणजे भूपाळी."],
+    ["मायदेशी फुगड्या घालत कोण आले आहे?","तारे / तारका आल्या आहेत."],
+    ["भूपाळीत कोणता राग आळविण्यास कवीने सांगितले आहे?","मालकंस राग आळविण्यास सांगितले आहे."],
+    ["'सह्याद्रीचा मोर' असे कोणास संबोधले आहे?","आपल्या महाराष्ट्र भूमीला / शिवरायांच्या भूमीला."]
+  ],
+  m2:[
+    ["विभक्ती म्हणजे काय?","वाक्यातील नामाचा किंवा सर्वनामाचा क्रियापदाशी असलेला संबंध ज्या प्रत्ययांनी दाखविला जातो, त्यास विभक्ती म्हणतात."],
+    ["कवी सूर्यदेवाला कोणती विनंती करतो?","सकाळी लवकर उगवून आपल्या सोन्यासारख्या किरणांनी माझ्या मायदेशाला उजळून टाक, अशी विनंती कवी करतो."],
+    ["कवी कोणाची दृष्ट काढण्यास सांगत आहे व का?","नटलेल्या सुंदर मायदेशाला कोणाचीही दृष्ट लागू नये म्हणून कवी काळी तीट लावून दृष्ट काढण्यास सांगत आहे."]
+  ],
+  m3:[
+    ["वाक्यात उपयोग करा : (1) तीट लावणे  (2) माथा टेकणे  (3) मायदेश","(1) बाळाला दृष्ट लागू नये म्हणून आईने काळी तीट लावली. (2) आपण मंदिरात देवासमोर माथा टेकतो. (3) भारत माझा प्रिय मायदेश आहे."],
+    ["चूक की बरोबर ते लिहा : (1) मेघांनी फुगड्या घालत यावे असे कवीला वाटते. (2) या कवितेद्वारे मातृभूमीवरील प्रेम व्यक्त केले आहे. (3) 'तीट' म्हणजे तिरस्कार.","(1) चूक  (2) बरोबर  (3) चूक."]
+  ],
+  m4:[
+    ["'क्षणात जिंकीन' या कवितेतून कवीचे मातृभूमीवरील प्रेम कसे व्यक्त होते? सविस्तर लिहा.","कवीने मेघ, वीज, तारका, सूर्य आणि शेती यांना आपल्या मायदेशाच्या सौंदर्यात सहभागी होण्याचे निमंत्रण दिले आहे. आपल्या देशाच्या नैसर्गिक समृद्धीचा व संस्कृतीचा कवीला अपार अभिमान वाटतो."]
+  ]
+},
+"17":{
+  sem:"s2", title:"आमची गोव्याची सहल",
+  mcq:[
+    ["गोव्यातील प्रमुख नदी कोणती?",["गंगा","मलप्रभा","मांडवी","कावेरी"],"C) मांडवी"],
+    ["दशावतार हा कोकणातील ________ आहे.",["नाट्यप्रकार","समुद्रकिनारा","मसाला","साप"],"A) नाट्यप्रकार"],
+    ["हेमाडपंथी बांधणीचे शिवमंदिर कोठे आहे?",["तांबडी सुर्ला","फोंडा","मोलम","मंगेशी"],"A) तांबडी सुर्ला"],
+    ["गोव्याला स्वातंत्र्य कोणाच्या ताब्यातून मिळाले?",["पोर्तुगीज","इंग्रज","डच","फ्रेंच"],"A) पोर्तुगीज"],
+    ["वास्को हे ________ आहे.",["राज्य","बंदर","गाव","विमानतळ"],"B) बंदर"]
+  ],
+  fill:[
+    ["गोव्याची मुख्य भाषा ________ आहे.","कोकणी"],
+    ["गोव्यातील मध्यवर्ती शहर ________ होय.","पणजी"],
+    ["________ येथे सेंट फ्रान्सिस चर्च आहे.","जुने गोवे (ओल्ड गोवा)"],
+    ["गोव्यातील ________ सरबत प्रसिद्ध आहे.","कोकम"]
+  ],
+  gram:[
+    ["विभक्ती ओळखा : (1) झाडावर फूल आहे.  (2) मी आज गावाहून येणार आहे.","(1) सप्तमी (वर)  (2) पंचमी (हून)"],
+    ["विभक्ती ओळखा : (1) मुलांनो, उद्या शाळेला सुट्टी आहे.  (2) घराचा भाग कोसळला.","(1) संबोधन / चतुर्थी  (2) षष्ठी (चा)"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) मंत्रमुग्ध होणे  (2) उत्तेजन देणे","(1) तल्लीन / मोहित होणे  (2) प्रोत्साहन देणे"],
+    ["शब्दार्थ लिहा : (1) साळिंदर  (2) दशावतार","(1) काटेरी प्राणी  (2) कोकणातील पारंपरिक नाट्यप्रकार"]
+  ],
+  m1:[
+    ["'आमची गोव्याची सहल' हे पत्र कोणी कोणास लिहिले?","कावेरीने आपल्या दादाला लिहिले."],
+    ["गोव्याला कोणत्या साली स्वातंत्र्य मिळाले?","1961 साली स्वातंत्र्य मिळाले."],
+    ["बहिणीला पत्र लिहिताना कोणता मायना वापरतात?","'प्रिय बहीण ... हिंस सप्रेम नमस्कार' असा मायना वापरतात."],
+    ["गोव्याच्या सहलीला एकूण किती जण गेले होते?","120 जण गेले होते."]
+  ],
+  m2:[
+    ["गोव्यातील प्रमुख शहरे व त्यांची वैशिष्ट्ये कोणती?","पणजी (राजधानी व मध्यवर्ती शहर), मडगाव (व्यापारी शहर), वास्को (प्रमुख बंदर) आणि फोंडा (मंदिरांचे शहर)."],
+    ["मुलांनी गोव्याच्या अभयारण्यात काय पाहिले?","मुलांनी बोंडला अभयारण्यात विविध प्राणी, पक्षी, साळिंदर आणि धामण-घोणस यांसारखे साप पाहिले."],
+    ["आपण शैक्षणिक सहलीला का जावे?","सहलीमुळे प्रत्यक्ष अनुभवातून भौगोलिक, ऐतिहासिक व सांस्कृतिक ज्ञान मिळते आणि मित्रांसोबत आनंद व एकोपा वाढतो."]
+  ],
+  m3:[
+    ["'घर' किंवा 'शाळा' या शब्दाची विभक्ती प्रत्यय लावून सहा रूपे लिहा.","घर: घर (प्रथमा), घराला (द्वितीया/चतुर्थी), घराने (तृतीया), घराहून (पंचमी), घराचा (षष्ठी), घरात (सप्तमी)."],
+    ["पूर्वी पत्रे का लिहिली जात असत व आज संदेश पाठविण्याच्या कोणत्या जलद सुविधा आहेत?","पूर्वी फोन व इंटरनेट नव्हते म्हणून दूरच्या नातेवाईकांशी संपर्क साधण्यासाठी पत्रे लिहिली जात. आज मोबाईल, ई-मेल, व्हॉट्सॲप व व्हिडिओ कॉल या जलद सुविधा उपलब्ध आहेत."]
+  ],
+  m4:[
+    ["तुम्ही पाहिलेल्या एका प्रेक्षणीय स्थळाचे वर्णन करणारे पत्र तुमच्या आई-वडिलांना किंवा मित्राला लिहा.","(दिनांक, योग्य मायना, स्थळाचे नाव, प्रवासाचा अनुभव, तेथील निसर्गसौंदर्य व ऐतिहासिक महत्त्व आणि शेवटी समारोप असा पत्राचा नमुना लिहावा)."]
+  ]
+},
+"18":{
+  sem:"s2", title:"वयाची अट नाही",
+  mcq:[
+    ["शिकण्यासाठी कशाची अट नसते?",["पैशांची","वयाची","वेळेची","पुस्तकांची"],"B) वयाची"],
+    ["माणसाने आयुष्यभर काय करत राहिले पाहिजे?",["आराम","शिकत राहिले पाहिजे","तक्रार","भांडण"],"B) शिकत राहिले पाहिजे"],
+    ["नवीन ज्ञान मिळविण्यासाठी सर्वात महत्त्वाचे काय असते?",["जिद्द व इच्छाशक्ती","वयाचा दाखला","मोठे घर","संपत्ती"],"A) जिद्द व इच्छाशक्ती"],
+    ["प्रौढ शिक्षणाचा मुख्य उद्देश कोणता?",["लहान मुलांना शिकवणे","निरक्षर प्रौढांना साक्षर करणे","खेळ शिकवणे","प्रवास करणे"],"B) निरक्षर प्रौढांना साक्षर करणे"],
+    ["'साक्षर' या शब्दाचा विरुद्धार्थी शब्द कोणता?",["हुशार","निरक्षर","अशिक्षितपणा","विद्वान"],"B) निरक्षर"]
+  ],
+  fill:[
+    ["ज्ञान मिळविण्यासाठी ________ अट नसते.","वयाची"],
+    ["इच्छा असेल तर ________ दिसतो.","मार्ग"],
+    ["वाचनामुळे माणसाचा ________ वाढतो.","आत्मविश्वास"],
+    ["शिक्षणामुळे माणूस ________ बनतो.","स्वावलंबी"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) साक्षर  (2) तरुण","(1) निरक्षर  (2) वृद्ध / म्हातारा"],
+    ["समानार्थी शब्द लिहा : (1) जिद्द  (2) इच्छा","(1) चिकाटी / निर्धार  (2) आकांक्षा / मनीषा"],
+    ["वाक्यात उपयोग करा : (1) साक्षर होणे  (2) आत्मविश्वास वाढणे","(1) आजीने प्रयत्न करून साक्षर होण्याचा निश्चय केला. (2) अभ्यासामुळे विद्यार्थ्याचा आत्मविश्वास वाढतो."],
+    ["शब्दाचा अर्थ लिहा : (1) स्वावलंबी  (2) ज्ञानार्जन","(1) स्वतःवर अवलंबून असणारा  (2) ज्ञान मिळविणे"]
+  ],
+  m1:[
+    ["'वयाची अट नाही' या पाठाचा मुख्य संदेश कोणता?","शिक्षण व ज्ञान घेण्यासाठी कोणत्याही वयाची मर्यादा नसते."],
+    ["साक्षर झाल्यामुळे व्यक्तीला कोणता फायदा होतो?","स्वतःचे व्यवहार स्वावलंबनाने करता येतात व कोणावर अवलंबून राहावे लागत नाही."],
+    ["ज्ञानार्जनाची प्रक्रिया केव्हापर्यंत चालते?","जन्मापासून मृत्यूपर्यंत (आयुष्यभर) चालते."],
+    ["अडचणींवर मात करण्यासाठी कोणता गुण आवश्यक आहे?","जिद्द आणि चिकाटी हा गुण आवश्यक आहे."]
+  ],
+  m2:[
+    ["मोठ्या वयातही शिक्षण घेणे का शक्य आहे?","मनात शिकण्याची तीव्र इच्छा, जिद्द आणि नियमित सराव असेल तर कोणत्याही वयात लिहिता-वाचता व नवीन कौशल्ये शिकता येतात."],
+    ["तुमच्या घरातील किंवा परिसरातील निरक्षर व्यक्तीला तुम्ही कशी मदत कराल?","मी त्यांना रोज थोडा वेळ देऊन मुळाक्षरे, अंक, स्वाक्षरी करणे आणि साधे शब्द वाचायला शिकवीन."],
+    ["शिक्षणामुळे जीवनात कोणता बदल घडतो?","अज्ञान व अंधश्रद्धा दूर होतात, चांगले-वाईट समजण्याची दृष्टी येते आणि स्वावलंबी जीवन जगता येते."]
+  ],
+  m3:[
+    ["प्रौढ साक्षरता मोहिमेचे समाजातील महत्त्व तीन मुद्द्यांत स्पष्ट करा.","1) निरक्षर नागरिकांना स्वतःचे बँक व दैनंदिन व्यवहार करता येतात. 2) फसवणूक टळते व आत्मविश्वास वाढतो. 3) सुशिक्षित समाजामुळे देशाची प्रगती वेगवान होते."],
+    ["नवीन कौशल्ये शिकताना कोणकोणत्या सवयी उपयुक्त ठरतात?","नियमित सराव, शंका विचारण्याची तयारी, अपयशाला न घाबरता पुन्हा प्रयत्न करणे आणि सकारात्मक दृष्टिकोन."]
+  ],
+  m4:[
+    ["'शिकण्याला वयाची अट नसते' हे विधान उदाहरणासह सविस्तर स्पष्ट करा.","अनेक ज्येष्ठ नागरिक उतारवयातही लिहायला-वाचायला, मोबाईल चालवायला किंवा नवीन भाषा शिकतात. जर मनात जिद्द, चिकाटी व आवड असेल तर वय कधीही प्रगतीच्या आड येत नाही."]
+  ]
+},
+"19":{
+  sem:"s2", title:"अपंग आम्हा म्हणू नका (कविता)",
+  mcq:[
+    ["दिव्यांग व्यक्तींना कोणती गोष्ट आवडत नाही?",["आदर","समान संधी","दया किंवा कीव करणे","प्रोत्साहन"],"C) दया किंवा कीव करणे"],
+    ["कवितेत दिव्यांग मुले काय मागतात?",["भीक","सहानुभूती नव्हे तर समान संधी","आराम","पैसे"],"B) सहानुभूती नव्हे तर समान संधी"],
+    ["माणसाचे खरे सामर्थ्य कशात असते?",["शरीराच्या उंचीत","मनाच्या जिद्दीत व आत्मविश्वासात","संपत्तीत","कपड्यांत"],"B) मनाच्या जिद्दीत व आत्मविश्वासात"],
+    ["'अपंग आम्हा म्हणू नका' या कवितेतून कोणती भावना व्यक्त होते?",["निराशा","स्वाभिमान व आत्मविश्वास","भीती","आळस"],"B) स्वाभिमान व आत्मविश्वास"],
+    ["दिव्यांग व्यक्तींसाठी सन्मानजनक शब्द कोणता वापरला जातो?",["कमकुवत","दिव्यांग","आळशी","बिचारे"],"B) दिव्यांग"]
+  ],
+  fill:[
+    ["आम्हाला दया नको, तर कामाची ________ द्या.","संधी"],
+    ["मनात ________ असेल तर कोणतेही काम अशक्य नाही.","जिद्द"],
+    ["आम्ही कोणापेक्षाही ________ नाही.","कमी"],
+    ["दिव्यांग व्यक्तींशी नेहमी ________ वागावे.","सन्मानाने"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) सबळ  (2) स्वाभिमान","(1) दुर्बळ  (2) अभिमानशून्य / लाचारी"],
+    ["समानार्थी शब्द लिहा : (1) बळ  (2) संधी","(1) शक्ती / सामर्थ्य  (2) मोका / अवसर"],
+    ["वाक्यात उपयोग करा : (1) कीव करणे  (2) स्वावलंबी","(1) दिव्यांग व्यक्तींची कीव न करता त्यांना सन्मान द्यावा. (2) प्रत्येकाने स्वावलंबी बनावे."],
+    ["विरुद्धार्थी शब्द लिहा : (1) शक्य  (2) आदर","(1) अशक्य  (2) अनादर"]
+  ],
+  m1:[
+    ["कवितेतील मुले स्वतःला काय म्हणू नका असे सांगतात?","आम्हाला 'अपंग' म्हणू नका असे सांगतात."],
+    ["दिव्यांग व्यक्तींशी आपण कसे वागले पाहिजे?","त्यांच्याशी सन्मानाने, प्रेमाने आणि समानतेने वागले पाहिजे."],
+    ["कशाच्या जोरावर दिव्यांग व्यक्ती यशाची शिखरे गाठतात?","आत्मविश्वास, जिद्द आणि कठोर परिश्रमाच्या जोरावर."],
+    ["मानवाचे खरे बळ कोणते?","मनाची जिद्द व खंबीर आत्मविश्वास."]
+  ],
+  m2:[
+    ["दिव्यांग मुलांनी कवितेत समाजाकडे कोणती अपेक्षा व्यक्त केली आहे?","आमची दया किंवा कीव करू नका, आम्हाला कमी लेखू नका; तर आमचे कर्तृत्व दाखविण्यासाठी समान संधी द्या अशी अपेक्षा व्यक्त केली आहे."],
+    ["शारीरिक उणीव असूनही यशस्वी झालेल्या कोणत्याही दोन क्षेत्रांचा उल्लेख करा.","खेळ (पॅरालिम्पिक), संगीत, शिक्षण, चित्रकला व विज्ञान या क्षेत्रांत दिव्यांग व्यक्तींनी उत्तुंग यश मिळविले आहे."],
+    ["'मन खंबीर असेल तर कोणतेही अपंगत्व आड येत नाही' हे स्पष्ट करा.","शारीरिक कमतरतेपेक्षा मानसिक दुर्बलता मोठी असते; खंबीर मनोबलाने माणूस कोणतीही अशक्य वाटणारी गोष्ट साध्य करू शकतो."]
+  ],
+  m3:[
+    ["शाळेत व समाजात दिव्यांग मित्रांसाठी आपण कोणकोणत्या सुविधा व सहकार्य केले पाहिजे?","त्यांच्यासाठी रॅम्प व बसण्याची योग्य सोय असावी, खेळ व सांस्कृतिक कार्यक्रमांत त्यांना सहभागी करून घ्यावे आणि कधीही त्यांची थट्टा करू नये."],
+    ["'दया नको, संधी द्या' या विचाराचे महत्त्व स्पष्ट करा.","दयेमुळे व्यक्तीला परावलंबी वाटते; परंतु योग्य संधी व प्रोत्साहन मिळाल्यास दिव्यांग व्यक्ती स्वतःच्या कौशल्याने स्वावलंबी व यशस्वी बनते."]
+  ],
+  m4:[
+    ["'अपंग आम्हा म्हणू नका' या कवितेचा मुख्य आशय तुमच्या शब्दांत सविस्तर लिहा.","ही कविता दिव्यांग व्यक्तींचा स्वाभिमान व आत्मविश्वास जागवते. त्यांना कोणाच्या दयेची गरज नाही; संधी व प्रोत्साहन मिळाल्यास ते आपल्या कौशल्याने समाजाच्या प्रगतीत मोलाचा वाटा उचलू शकतात."]
+  ]
+},
+"20":{
+  sem:"s2", title:"जावयाची करामत",
+  mcq:[
+    ["'जावयाची करामत' हा पाठ कोणत्या प्रकारचा आहे?",["शोककथा","विनोदी कथा","प्रवासवर्णन","आत्मचरित्र"],"B) विनोदी कथा"],
+    ["'करामत' या शब्दाचा अर्थ काय?",["आळस","युक्ती / अजब कृती","राग","भीती"],"B) युक्ती / अजब कृती"],
+    ["जावयाने कोणत्या गुणामुळे प्रसंग सांभाळून घेतला?",["रागामुळे","चतुराई व समयसूचकतेमुळे","रडल्यामुळे","पळून गेल्यामुळे"],"B) चतुराई व समयसूचकतेमुळे"],
+    ["'सासू' या शब्दाचे विरुद्धलिंगी रूप कोणते?",["मामा","काका","सासरे","आजोबा"],"C) सासरे"],
+    ["'हजरजबाबी' म्हणजे काय?",["लगेच चपखल उत्तर देणारा","गप्प बसणारा","रागवणारा","झोपणारा"],"A) लगेच चपखल उत्तर देणारा"]
+  ],
+  fill:[
+    ["जावयाची ________ पाहून सासरचे लोक थक्क झाले.","करामत (चातुर्य)"],
+    ["हजरजबाबीपणामुळे कठीण प्रसंगही ________ होतात.","सोपे / विनोदी"],
+    ["पाठात जावयाचा ________ स्वभाव दिसून येतो.","चतुर व विनोदी"],
+    ["या पाठातून ________ रस अनुभवाला येतो.","हास्य"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) हुशार  (2) आनंद","(1) मूर्ख / अडाणी  (2) दुःख"],
+    ["वचन बदला : (1) जावई  (2) भाकरी","(1) जावई  (2) भाकऱ्या"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) फजिती होणे  (2) थक्क होणे","(1) हसे होणे  (2) आश्चर्य वाटणे"],
+    ["लिंग बदला : (1) सासरे  (2) जावई","(1) सासू  (2) सून / मुलगी"]
+  ],
+  m1:[
+    ["'जावयाची करामत' या पाठातून कोणता रस अनुभवाला येतो?","हास्यरस (विनोद) अनुभवाला येतो."],
+    ["जावयाने कोणाला चकित केले?","सासरच्या मंडळींना चकित केले."],
+    ["समयसूचकता म्हणजे काय?","योग्य वेळी योग्य विचार करून तात्काळ निर्णय घेणे."],
+    ["'करामत' या शब्दाचा समानार्थी शब्द लिहा.","युक्ती / कौशल्य / अजब कृती."]
+  ],
+  m2:[
+    ["जावयाच्या स्वभावाची कोणती दोन वैशिष्ट्ये तुम्हाला आवडली?","जावयाचा हजरजबाबीपणा, विनोदबुद्धी आणि कोणत्याही प्रसंगातून सहज मार्ग काढण्याची समयसूचकता मला आवडली."],
+    ["विनोदी कथा वाचल्याने कोणता फायदा होतो?","मनाचा ताण हलका होतो, आनंद मिळतो आणि जीवनातील प्रसंग हसतखेळत हाताळण्याची दृष्टी येते."],
+    ["अतिशयोक्ती व चातुर्य यांतून विनोद कसा निर्माण होतो?","साध्या प्रसंगाला अनपेक्षित व चतुर वळण मिळाल्यास वाचकांना हसू येते व विनोद निर्माण होतो."]
+  ],
+  m3:[
+    ["आपल्या दैनंदिन जीवनात समयसूचकतेचे महत्त्व काय आहे?","अचानक आलेल्या अडचणीच्या वेळी न घाबरता शांत डोक्याने योग्य उपाय शोधल्यास मोठी फजिती किंवा संकट टळते."],
+    ["चातुर्यकथा आणि विनोदी कथा यांतील समानता स्पष्ट करा.","दोन्ही कथांमध्ये बुद्धीचा चलाख वापर, अनपेक्षित प्रसंग आणि शेवटी वाचकांना आनंद व बोध देणारा चपखल शेवट असतो."]
+  ],
+  m4:[
+    ["तुम्हाला आवडलेला एखादा विनोदी प्रसंग किंवा चतुर कथा आठ ओळींत लिहा.","(विद्यार्थी आपल्या अनुभवातील किंवा वाचलेला एखादा छान विनोदी प्रसंग शुद्ध व सोप्या मराठीत लिहितील)."]
+  ]
+},
+"21":{
+  sem:"s2", title:"वाढती लोकसंख्या - एक समस्या",
+  mcq:[
+    ["जागतिक लोकसंख्या दिन कोणत्या दिवशी साजरा केला जातो?",["11 जुलै","15 ऑगस्ट","5 जून","26 जानेवारी"],"A) 11 जुलै"],
+    ["लोकसंख्या वाढीमुळे कोणत्या समस्येत वाढ होते?",["बेरोजगारी","अन्न व पाण्याची टंचाई","प्रदूषण","वरील सर्व"],"D) वरील सर्व"],
+    ["लोकसंख्या नियंत्रणासाठी कोणता उपाय सर्वात प्रभावी आहे?",["जंगलतोड","शिक्षण व जनजागृती","कारखाने बंद करणे","प्रवास थांबवणे"],"B) शिक्षण व जनजागृती"],
+    ["'छोटे कुटुंब, ________ कुटुंब' ही प्रसिद्ध घोषणा पूर्ण करा.",["मोठे","सुखी","दुःखी","श्रीमंत"],"B) सुखी"],
+    ["भारतात दर किती वर्षांनी जनगणना केली जाते?",["5 वर्षांनी","10 वर्षांनी","15 वर्षांनी","20 वर्षांनी"],"B) 10 वर्षांनी"]
+  ],
+  fill:[
+    ["वाढत्या लोकसंख्येमुळे ________ संसाधनांवर ताण पडतो.","नैसर्गिक"],
+    ["भारतातील दर ________ वर्षांनी जनगणना केली जाते.","10"],
+    ["________ ही देशाच्या प्रगतीपुढील मोठी समस्या आहे.","वाढती लोकसंख्या"],
+    ["लोकसंख्या नियंत्रणासाठी ________ प्रसार आवश्यक आहे.","शिक्षणाचा"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) वाढ  (2) टंचाई","(1) घट  (2) मुबलकता"],
+    ["समानार्थी शब्द लिहा : (1) समस्या  (2) कुटुंब","(1) अडचण / प्रश्न  (2) परिवार"],
+    ["वाक्यात उपयोग करा : (1) जनजागृती  (2) तुटवडा","(1) लोकसंख्या नियंत्रणासाठी जनजागृती आवश्यक आहे. (2) उन्हाळ्यात पाण्याचा तुटवडा जाणवतो."],
+    ["विरुद्धार्थी शब्द लिहा : (1) सुखी  (2) नैसर्गिक","(1) दुःखी  (2) कृत्रिम"]
+  ],
+  m1:[
+    ["लोकसंख्या विस्फोट म्हणजे काय?","अल्प काळात लोकसंख्येत झालेली प्रचंड वाढ म्हणजे लोकसंख्या विस्फोट."],
+    ["लोकसंख्या वाढीचा शिक्षणावर कोणता परिणाम होतो?","शाळा-महाविद्यालयांत गर्दी वाढते व दर्जेदार शिक्षणावर ताण येतो."],
+    ["वाढत्या लोकसंख्येमुळे राहण्यासाठी काय कमी पडते?","जमीन व निवारा (घरे) कमी पडतात."],
+    ["छोट्या कुटुंबाचा एक फायदा लिहा.","मुलांना चांगले शिक्षण, आरोग्य आणि पोषक आहार देता येतो."]
+  ],
+  m2:[
+    ["वाढत्या लोकसंख्येमुळे निर्माण होणाऱ्या कोणत्याही चार समस्या लिहा.","1) बेरोजगारी  2) अन्नधान्य व पाण्याची टंचाई  3) आरोग्य व निवाऱ्याचा प्रश्न  4) जंगलतोड व पर्यावरण प्रदूषण."],
+    ["वाढती लोकसंख्या नियंत्रणात आणण्यासाठी कोणते उपाय करावेत?","शिक्षणाचा प्रसार करणे, बालविवाह रोखणे, कुटुंब नियोजनाबद्दल जनजागृती करणे आणि स्त्रियांचे सक्षमीकरण करणे."],
+    ["लोकसंख्या वाढीचा पर्यावरणावर कोणता परिणाम होतो?","राहण्यासाठी व शेतीसाठी जंगलतोड वाढते, वाहने व कचरा वाढून हवा व जलप्रदूषण तीव्र होते."]
+  ],
+  m3:[
+    ["वाढत्या लोकसंख्येचा वाहतूक व आरोग्य सुविधांवर काय परिणाम होतो?","रस्त्यांवर वाहनांची व प्रवाशांची प्रचंड गर्दी वाढून अपघात व प्रदूषण वाढते; तसेच रुग्णालयांवर ताण येऊन सर्वांना वेळेवर उपचार मिळणे कठीण होते."],
+    ["जनजागृतीसाठी लोकसंख्या नियंत्रणावरील कोणत्याही तीन घोषणा तयार करा.","1) छोटे कुटुंब, सुखी कुटुंब! 2) लोकसंख्या नियंत्रण, देशाचे संरक्षण! 3) शिक्षित समाज, सुखी जीवन!"]
+  ],
+  m4:[
+    ["'वाढती लोकसंख्या – एक गंभीर समस्या' या विषयावर आठ ते दहा ओळींचा निबंध लिहा.","आज देशाच्या विकासापुढील सर्वात मोठे आव्हान म्हणजे वाढती लोकसंख्या होय. लोकसंख्या वाढल्याने अन्न, पाणी, रोजगार, आरोग्य व निवारा या मूलभूत सुविधांवर ताण पडतो. शिक्षण व जनजागृतीच्या माध्यमातून लोकसंख्या नियंत्रण करणे ही काळाची गरज आहे."]
+  ]
+},
+"22":{
+  sem:"s2", title:"भलरी (कविता)",
+  mcq:[
+    ["'भलरी' हे कोणत्या प्रकारचे गीत आहे?",["अंगाईगीत","शेतकरी लोकगीत (श्रमगीत)","देशभक्तीपर गीत","प्रार्थनागीत"],"B) शेतकरी लोकगीत (श्रमगीत)"],
+    ["शेतकरी भलरीचे गाणे केव्हा गातात?",["झोपताना","शेतात कापणी व मळणी करताना","बाजारात","शाळेत"],"B) शेतात कापणी व मळणी करताना"],
+    ["भलरी गीतामुळे शेतकऱ्यांचा ________ नाहीसा होतो.",["आनंद","थकवा (शीण)","उत्साह","राग"],"B) थकवा (शीण)"],
+    ["'पीक' या शब्दाचा समानार्थी शब्द कोणता?",["धान्य / सुगी","वारा","पाऊस","जमीन"],"A) धान्य / सुगी"],
+    ["शेतकऱ्याला सन्मानाने काय म्हणतात?",["बळीराजा","व्यापारी","प्रवासी","शिपाई"],"A) बळीराजा"]
+  ],
+  fill:[
+    ["भलरी गीतामध्ये शेतकऱ्यांच्या ________ आनंद व्यक्त होतो.","श्रमाचा व सुगीचा"],
+    ["शेतात सोन्यासारखे ________ डोलत आहे.","पीक"],
+    ["काम करताना गाणे गायल्याने कामाचा ________ येत नाही.","कंटाळा / थकवा"],
+    ["लोकगीते एका पिढीकडून दुसऱ्या पिढीकडे ________ परंपरेने जतन झाली आहेत.","मौखिक"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) शेतकरी  (2) घाम","(1) कृषक / बळीराजा  (2) स्वेद"],
+    ["विरुद्धार्थी शब्द लिहा : (1) कष्ट  (2) आनंद","(1) आराम  (2) दुःख"],
+    ["लयबद्ध शब्द लिहा : (1) भलरी  (2) शेत","(1) सुंदरी / पंढरी  (2) गीत / प्रीत"],
+    ["अर्थ लिहा : (1) सुगी  (2) शीण","(1) पीक कापणीचा काळ  (2) थकवा"]
+  ],
+  m1:[
+    ["भलरी कोणाचे गीत आहे?","शेतकऱ्यांचे (कष्टकऱ्यांचे) लोकगीत आहे."],
+    ["सुगीचा काळ म्हणजे काय?","शेतातील पीक तयार होऊन कापणीला येण्याचा काळ."],
+    ["शेतकरी शेतात कोणकोणती कामे करतात?","नांगरणी, पेरणी, खुरपणी, कापणी व मळणी ही कामे करतात."],
+    ["लोकगीते कशी जतन झाली आहेत?","एका पिढीकडून दुसऱ्या पिढीकडे मौखिक परंपरेने जतन झाली आहेत."]
+  ],
+  m2:[
+    ["शेतकरी काम करताना भलरी का गातात?","भलरीच्या तालासुरामुळे कामात उत्साह येतो, एकत्र काम करण्याची लय जुळते आणि कष्टाचा थकवा जाणवत नाही."],
+    ["'भलरी' कवितेतून ग्रामीण संस्कृतीचे दर्शन कसे घडते?","शेतातील सामूहिक काम, बळीराजाची मेहनत, निसर्गाविषयीची कृतज्ञता आणि सण-सुगीचा आनंद यांतून ग्रामीण संस्कृतीचे दर्शन घडते."],
+    ["आपल्या जीवनात शेतकऱ्याचे स्थान महत्त्वाचे का आहे?","शेतकरी ऊन-पावसाची पर्वा न करता शेतात राबतो आणि संपूर्ण देशाला अन्नधान्य पुरवितो, म्हणून तो आपला अन्नदाता आहे."]
+  ],
+  m3:[
+    ["श्रमगीतांचे कष्टकऱ्यांच्या जीवनातील महत्त्व स्पष्ट करा.","श्रमगीतांमुळे कष्टाच्या कामात आनंद निर्माण होतो, सर्वांमध्ये एकोपा वाढतो, कामाचा वेग वाढतो आणि शारीरिक थकवा विसरला जातो."],
+    ["अन्नाचा आदर आपण कसा करावा?","ताटात गरजेपुरतेच अन्न घ्यावे, अन्नाचा एकही कण वाया घालवू नये आणि शेतकऱ्यांच्या कष्टाबद्दल सदैव कृतज्ञ राहावे."]
+  ],
+  m4:[
+    ["'शेतकऱ्याचे कष्ट आणि भलरीचे महत्त्व' या विषयावर आठ ओळींचा निबंध लिहा.","शेतकरी पहाटेपासून रात्रीपर्यंत शेतात घाम गाळून अन्नधान्य पिकवितो. ऊन-पावसाची पर्वा न करता तो सर्वांचे पोट भरतो. कापणीच्या वेळी सर्व शेतकरी मिळून भलरी हे लोकगीत गातात; त्यामुळे कामात आनंद व उत्साह भरतो आणि कष्टाचे गाणे होऊन जाते."]
+  ]
+},
+"23":{
+  sem:"s2", title:"मनातलं चांदणं",
+  mcq:[
+    ["'मनातलं चांदणं' या शीर्षकातील 'चांदणं' कशाचे प्रतीक आहे?",["अंधाराचे","प्रेम, शांती व निर्मळ विचारांचे","उष्णतेचे","रागाचे"],"B) प्रेम, शांती व निर्मळ विचारांचे"],
+    ["माणसाचे मन कसे असले पाहिजे?",["रागीट","स्वच्छ व निर्मळ","स्वार्थी","चंचल"],"B) स्वच्छ व निर्मळ"],
+    ["इतरांना आनंद दिल्याने आपल्या मनात काय पसरते?",["अंधार","समाधानाचे चांदणे","भीती","दुःख"],"B) समाधानाचे चांदणे"],
+    ["'चांदणे' कोणामुळे पडते?",["सूर्यामुळे","चंद्राच्या शीतल प्रकाशामुळे","ढगामुळे","वाऱ्यामुळे"],"B) चंद्राच्या शीतल प्रकाशामुळे"],
+    ["'शीतल' या शब्दाचा विरुद्धार्थी शब्द कोणता?",["थंड","उष्ण","शांत","गोड"],"B) उष्ण"]
+  ],
+  fill:[
+    ["चांगल्या विचारांनी मनात ________ पसरते.","चांदणे (प्रसन्नता)"],
+    ["इतरांच्या दुःखात सहभागी होणे म्हणजे ________ होय.","संवेदनशीलता / माणुसकी"],
+    ["________ बोलण्याने सर्वांची मने जिंकता येतात.","गोड व प्रेमळ"],
+    ["मनातील द्वेष ________ दूर करावा.","क्षमाशीलतेने व प्रेमाने"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) चंद्र  (2) मन","(1) शशी / इंदू  (2) चित्त / अंतःकरण"],
+    ["विरुद्धार्थी शब्द लिहा : (1) शीतल  (2) निर्मळ","(1) उष्ण  (2) मळकट / गढूळ"],
+    ["वाक्यात उपयोग करा : (1) प्रसन्न वाटणे  (2) मन भरून येणे","(1) पहाटेच्या शांत वातावरणात खूप प्रसन्न वाटते. (2) आजीचे प्रेम पाहून माझे मन भरून आले."],
+    ["विरुद्धार्थी शब्द लिहा : (1) प्रेम  (2) समाधान","(1) द्वेष  (2) असमाधान"]
+  ],
+  m1:[
+    ["मनाला शांती केव्हा मिळते?","चांगले कर्म केल्यावर व मनात निर्मळ विचार ठेवल्यावर शांती मिळते."],
+    ["'मनातलं चांदणं' म्हणजे काय?","मनातील प्रेमळ, शांत, सकारात्मक आणि माणुसकीच्या भावना."],
+    ["मनातील द्वेष कसा दूर करावा?","क्षमाशीलता आणि प्रेमभावनेने मनातील द्वेष दूर करावा."],
+    ["सकारात्मक विचारांचा एक फायदा लिहा.","जीवनातील संकटांशी धैर्याने लढण्याचे बळ मिळते."]
+  ],
+  m2:[
+    ["आपले मन नेहमी प्रसन्न व आनंदी कसे ठेवावे?","इतरांचा हेवा न करता सर्वांशी प्रेमाने वागावे, चांगली पुस्तके वाचावीत आणि गरजूंना मदत करावी."],
+    ["संवेदनशीलता म्हणजे काय? एक उदाहरण द्या.","दुसऱ्याचे सुख-दुःख स्वतःचे मानून त्याला मदत करण्याची भावना म्हणजे संवेदनशीलता. उदा. जखमी पक्ष्याची काळजी घेणे."],
+    ["चांगल्या विचारांचा आपल्या व्यक्तिमत्त्वावर काय परिणाम होतो?","चांगल्या विचारांमुळे आपले आचरण शुद्ध होते, चेहऱ्यावर प्रसन्नता राहते आणि समाजात आदर मिळतो."]
+  ],
+  m3:[
+    ["बाह्य सौंदर्यापेक्षा मनाचे सौंदर्य का श्रेष्ठ असते?","बाह्य सौंदर्य काळाबरोबर कमी होते; पण मनातील दया, नम्रता, सत्य व प्रेमभावनेचे सौंदर्य आयुष्यभर टिकून राहते व इतरांना आनंद देते."],
+    ["मित्रांशी व कुटुंबातील सदस्यांशी आपण कसे वागले पाहिजे?","आपण सर्वांशी गोड व आदराने बोलावे, एकमेकांच्या भावनांचा सन्मान करावा आणि अडचणीच्या वेळी मदतीचा हात पुढे करावा."]
+  ],
+  m4:[
+    ["'माणुसकी व चांगले विचार' या विषयावर आठ ओळींत तुमचे विचार लिहा.","बाह्य सौंदर्यापेक्षा मनाचे सौंदर्य अधिक श्रेष्ठ असते. मनात दया, प्रेम, सत्य आणि इतरांना मदत करण्याची भावना असेल तर आपले जीवन चांदण्याप्रमाणे शीतल व प्रकाशमान होते आणि समाजात शांतता नांदते."]
+  ]
+},
+"24":{
+  sem:"s2", title:"वीर स्त्री रायबागन",
+  mcq:[
+    ["रायबागन यांचे मूळ नाव काय होते?",["सावित्रीबाई देशमुख","जिजाबाई","अहिल्याबाई","लक्ष्मीबाई"],"A) सावित्रीबाई देशमुख"],
+    ["रायबागन कोणत्या गुणांसाठी इतिहासात प्रसिद्ध आहेत?",["शौर्य, धैर्य व पराक्रम","आळस","भीती","व्यापार"],"A) शौर्य, धैर्य व पराक्रम"],
+    ["'वीर स्त्री' म्हणजे काय?",["घाबरणारी स्त्री","शूर व पराक्रमी स्त्री","गाणारी स्त्री","कवयित्री"],"B) शूर व पराक्रमी स्त्री"],
+    ["रायबागन यांनी कोणत्या प्रसंगी अफाट धैर्य दाखविले?",["युद्धप्रसंगी (रणांगणावर)","समारंभात","बाजारात","प्रवासात"],"A) युद्धप्रसंगी (रणांगणावर)"],
+    ["'पराक्रम' या शब्दाचा समानार्थी शब्द कोणता?",["आळस","शौर्य","भीती","माघार"],"B) शौर्य"]
+  ],
+  fill:[
+    ["________ यांना त्यांच्या पराक्रमामुळे 'रायबागन' ही पदवी मिळाली.","सावित्रीबाई देशमुख"],
+    ["इतिहासात अनेक ________ स्त्रियांनी स्वराज्यासाठी शौर्य गाजवले.","शूर (वीर)"],
+    ["संकटकाळी न डगमगता लढणे म्हणजे ________ होय.","धैर्य / शौर्य"],
+    ["'रायबागन' म्हणजे ________ शूर स्त्री.","वाघिणीसारखी"]
+  ],
+  gram:[
+    ["विरुद्धार्थी शब्द लिहा : (1) वीर  (2) विजय","(1) भित्रा  (2) पराजय"],
+    ["समानार्थी शब्द लिहा : (1) रणभूमी  (2) पराक्रम","(1) रणांगण / युद्धभूमी  (2) शौर्य"],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) तोंड देणे  (2) पराक्रम गाजविणे","(1) धैर्याने मुकाबला करणे  (2) मोठे शौर्य दाखविणे"],
+    ["लिंग बदला : (1) वीर  (2) वाघ","(1) वीरांगना  (2) वाघीण"]
+  ],
+  m1:[
+    ["'रायबागन' या शब्दाचा अर्थ काय?","वाघिणीसारखी शूर व पराक्रमी स्त्री."],
+    ["सावित्रीबाई देशमुख यांना कोणती उपाधी मिळाली होती?","'रायबागन' ही उपाधी मिळाली होती."],
+    ["भारतीय इतिहासातील आणखी दोन वीर स्त्रियांची नावे लिहा.","राणी लक्ष्मीबाई, कित्तूर राणी चन्नम्मा, ताराराणी."],
+    ["वीर स्त्री रायबागन यांच्याकडून आपल्याला कोणती प्रेरणा मिळते?","संकटसमयी न घाबरता धैर्याने व स्वाभिमानाने उभे राहण्याची प्रेरणा मिळते."]
+  ],
+  m2:[
+    ["रायबागन यांच्या व्यक्तिमत्त्वाची दोन वैशिष्ट्ये लिहा.","त्या अत्यंत शूर, निर्भीड, कुशल युद्धनीतीज्ञ आणि संकटसमयी खंबीरपणे नेतृत्व करणाऱ्या वीर स्त्री होत्या."],
+    ["स्त्रीशक्तीचे महत्त्व इतिहासाच्या आधारे स्पष्ट करा.","जिजाऊ, कित्तूर चन्नम्मा, राणी लक्ष्मीबाई आणि रायबागन यांनी सिद्ध केले की स्त्रिया संकटकाळी तलवार हातात घेऊन राज्याचे रक्षण करू शकतात."],
+    ["आपल्या दैनंदिन जीवनात धैर्य व निर्भयता का आवश्यक आहे?","अन्यायाचा प्रतिकार करण्यासाठी, सत्याची बाजू घेण्यासाठी आणि कठीण प्रसंगांवर मात करण्यासाठी धैर्य आवश्यक आहे."]
+  ],
+  m3:[
+    ["इतिहासातील वीर स्त्रियांचे चरित्र वाचल्याने विद्यार्थ्यांना कोणते फायदे होतात?","विद्यार्थ्यांमध्ये देशभक्ती, स्वाभिमान, निर्भयता आणि स्त्रियांच्या कर्तृत्वाबद्दल आदर निर्माण होतो."],
+    ["आजच्या काळात स्त्रिया कोणकोणत्या क्षेत्रांत आपले शौर्य व कर्तृत्व सिद्ध करत आहेत?","संरक्षण दले (लष्कर, वायुदल), पोलीस, विज्ञान, अवकाश संशोधन, क्रीडा आणि प्रशासन या सर्वच क्षेत्रांत स्त्रिया आघाडीवर आहेत."]
+  ],
+  m4:[
+    ["'वीर स्त्री रायबागन' यांच्या शौर्याबद्दल सात ते आठ वाक्यांत माहिती लिहा.","सावित्रीबाई देशमुख ऊर्फ रायबागन या महाराष्ट्रातील एक तेजस्वी व पराक्रमी वीर स्त्री होत्या. युद्धाच्या मैदानावर त्यांनी दाखविलेल्या अद्वितीय धाडसामुळे व नेतृत्वामुळे त्यांना 'रायबागन' म्हणून गौरविले गेले. त्यांचे चरित्र आजच्या पिढीला स्वाभिमान व शौर्याची प्रेरणा देते."]
+  ]
+},
+"25":{
+  sem:"s2", title:"शब्दखेळ (सत्र 2)",
+  mcq:[
+    ["दोन्ही बाजूंनी वाचल्यास सारखाच राहणारा (विलोमपद) शब्द कोणता?",["कमल","नयन","पाणी","फूल"],"B) नयन"],
+    ["म्हण पूर्ण करा : थेंबे थेंबे ________ साचे.",["नदी","तळे","समुद्र","विहीर"],"B) तळे"],
+    ["अक्षर उलटापालट करून 'कनक' मधून कोणता शब्द तयार होतो?",["कनक","नमक","कमल","कळस"],"A) कनक"],
+    ["म्हण पूर्ण करा : नाचता येईना ________ वाकडे.",["पाय","अंगण","घर","रस्ता"],"B) अंगण"],
+    ["म्हण पूर्ण करा : करावे तसे ________.",["पाहावे","भरावे","लिहावे","वाचावे"],"B) भरावे"]
+  ],
+  fill:[
+    ["म्हण पूर्ण करा : गर्जेल तो ________ काय?","पडेल"],
+    ["म्हण पूर्ण करा : अति तेथे ________.","माती"],
+    ["भाषाखेळामुळे विद्यार्थ्यांची ________ वाढते.","शब्दसंपत्ती व सृजनशीलता"],
+    ["म्हण पूर्ण करा : एकी हेच ________.","बळ"]
+  ],
+  gram:[
+    ["अक्षरांचा योग्य क्रम लावून अर्थपूर्ण शब्द बनवा : (1) र भा त  (2) क प स्त","(1) भारत  (2) पुस्तक"],
+    ["दोन्ही बाजूंनी सारखे वाचले जाणारे (विलोमपद) दोन शब्द लिहा.","नयन, कनक, मलयालम, नवजीवन."],
+    ["वाक्प्रचाराचा अर्थ लिहा : (1) डोळे दिपणे  (2) कंबर कसणे","(1) खूप आश्चर्यचकित होणे  (2) काम करण्यासाठी सज्ज होणे"],
+    ["शब्दसमूहाबद्दल एक शब्द लिहा : (1) कधीही खोटे न बोलणारा  (2) दरमहा प्रसिद्ध होणारे","(1) सत्यवादी  (2) मासिक"]
+  ],
+  m1:[
+    ["'शब्दकोडे' सोडविण्याचा एक फायदा लिहा.","नवीन शब्दांची ओळख होते आणि बुद्धीला चालना मिळते."],
+    ["अंताक्षरी खेळ कसा खेळतात?","एका शब्दाच्या शेवटच्या अक्षरावरून पुढचा नवीन शब्द सांगून खेळतात."],
+    ["'अती तेथे माती' या म्हणीचा अर्थ काय?","कोणत्याही गोष्टीचा अतिरेक केल्यास नुकसान होते."],
+    ["'नवजीवन' हा शब्द दोन्ही बाजूंनी वाचल्यास काय होतो?","नवजीवन (विलोमपद)."]
+  ],
+  m2:[
+    ["अंताक्षरी साखळी पूर्ण करा : कमळ -> ________ -> ________ -> ________","कमळ -> लसूण -> नदी -> दप्तर -> रथ."],
+    ["'थेंबे थेंबे तळे साचे' या म्हणीचा अर्थ उदाहरणासह स्पष्ट करा.","थोडे थोडे साठवत गेल्यास मोठा संचय होतो; जसे रोज एक रुपया साठवल्यास वर्षभरात मोठी रक्कम जमा होते."],
+    ["भाषाखेळ वर्गात खेळल्याने विद्यार्थ्यांना कोणते फायदे होतात?","भाषेत गोडी निर्माण होते, शब्दसंग्रह वाढतो, शुद्धलेखन सुधारते आणि खेळातून आनंददायी शिक्षण मिळते."]
+  ],
+  m3:[
+    ["पुढील तीन म्हणींचे अर्थ लिहा : (1) करावे तसे भरावे  (2) नाचता येईना अंगण वाकडे  (3) एकी हेच बळ","(1) जसे कर्म तसे फळ मिळते. (2) स्वतःला काम येत नसताना दुसऱ्याला दोष देणे. (3) संघटित राहिल्यास मोठी शक्ती निर्माण होते."],
+    ["'पर्यावरण' या शब्दातील अक्षरांपासून कोणतेही चार नवीन अर्थपूर्ण शब्द तयार करा.","रण, वर, पण, यण / वन / पर (दिलेल्या अक्षरांनुसार)."]
+  ],
+  m4:[
+    ["कोणतेही दोन मराठी कोडी लिहून त्यांची उत्तरे लिहा व दोन म्हणी अर्थासह स्पष्ट करा.","कोडे 1: हिरवा माझा रंग, लाल माझी चोच (उत्तर: पोपट). कोडे 2: पाय नाहीत तरी चालते, तोंड नाही तरी बोलते (उत्तर: घड्याळ/पुस्तक). म्हण 1: गर्जेल तो पडेल काय – फक्त मोठ्या बाता मारणाऱ्याकडून काम होत नाही. म्हण 2: अति तेथे माती – अतिरेक केल्यास नुकसान होते."]
+  ]
+},
+"26":{
+  sem:"s2", title:"गोड गाणी (पूरक अभ्यास - सत्र 2)",
+  mcq:[
+    ["पूरक अभ्यासातील गोड गाणी कशासाठी उपयुक्त असतात?",["आनंद, लय व भाषासमृद्धीसाठी","फक्त परीक्षेसाठी","वेळ घालवण्यासाठी","यापैकी नाही"],"A) आनंद, लय व भाषासमृद्धीसाठी"],
+    ["गाण्यात तालासुरासाठी कोणत्या शब्दांचा वापर केला जातो?",["यमक / प्रासयुक्त शब्द","कठीण शब्द","परकीय शब्द","निरर्थक शब्द"],"A) यमक / प्रासयुक्त शब्द"],
+    ["कवितेचे सामूहिक गायन केल्याने मनात काय निर्माण होते?",["कंटाळा","आनंद व उत्साह","भीती","राग"],"B) आनंद व उत्साह"],
+    ["निसर्गगीतांमध्ये कोणाचे सुंदर वर्णन असते?",["नदी, डोंगर, फुले व पाखरांचे","यंत्रांचे","कारखान्यांचे","इमारतींचे"],"A) नदी, डोंगर, फुले व पाखरांचे"],
+    ["कविता रचणाऱ्या स्त्रीला काय म्हणतात?",["लेखिका","कवयित्री","गायिका","नायिका"],"B) कवयित्री"]
+  ],
+  fill:[
+    ["कवितेच्या शेवटी येणाऱ्या सारख्या उच्चाराच्या शब्दांना ________ शब्द म्हणतात.","यमक (प्रासयुक्त)"],
+    ["गोड गाणी गाताना ________ व सुरांची काळजी घ्यावी.","तालाची"],
+    ["कवितेतून आपल्याला ________ व आनंद दोन्ही मिळतात.","बोध / संदेश"],
+    ["कविता रचणाऱ्या व्यक्तीला ________ म्हणतात.","कवी"]
+  ],
+  gram:[
+    ["समानार्थी शब्द लिहा : (1) गीत  (2) पाखरू","(1) गाणे  (2) पक्षी / खग"],
+    ["विरुद्धार्थी शब्द लिहा : (1) गोड  (2) हसणे","(1) कडू  (2) रडणे"],
+    ["यमक जुळणारे शब्द लिहा : (1) गाणे  (2) झरा","(1) जाणे / राणे  (2) वारा / तारा"],
+    ["लिंग बदला : (1) कवी  (2) गायक","(1) कवयित्री  (2) गायिका"]
+  ],
+  m1:[
+    ["कविता तालासुरात का म्हणावी?","तालासुरात म्हटल्याने कवितेचा आनंद व भावार्थ अधिक चांगल्या प्रकारे समजतो."],
+    ["गोड गाणी लहान मुलांना का आवडतात?","त्यांची भाषा सोपी, गेय आणि तालासुरात गाता येणारी असते म्हणून."],
+    ["तुमच्या आवडत्या कोणत्याही एका मराठी कवितेचे नाव लिहा.","(विद्यार्थी आपल्या आवडत्या कवितेचे नाव लिहितील, उदा. सर्वात्मका शिवसुंदरा / आठवणींचे गाव)."],
+    ["निसर्गगीत म्हणजे काय?","निसर्गाचे सौंदर्य वर्णन करणारे गीत म्हणजे निसर्गगीत."]
+  ],
+  m2:[
+    ["कवितेचे वाचन व गायन करण्याचे कोणते दोन फायदे आहेत?","1) उच्चार स्पष्ट होतात व भाषेची गोडी वाढते. 2) कल्पनाशक्ती व स्मरणशक्ती विकसित होते."],
+    ["निसर्गातील कोणकोणत्या गोष्टींवर तुम्ही कविता लिहू शकता?","पाऊस, इंद्रधनुष्य, फुले, फुलपाखरू, नदी, झाडे आणि सूर्योदय यांवर कविता लिहिता येते."],
+    ["चांगल्या कवितेची दोन वैशिष्ट्ये सांगा.","सोपी व भावपूर्ण भाषा, योग्य लय-ताल आणि मनाला भिडणारा सुंदर आशय."]
+  ],
+  m3:[
+    ["सामूहिक गीतगायनाचे तीन फायदे लिहा.","1) विद्यार्थ्यांमध्ये आत्मविश्वास व स्टेजचे धैर्य वाढते. 2) सर्वांमध्ये एकोपा व संघभावना निर्माण होते. 3) भाषा शुद्ध व लयबद्ध होते."],
+    ["'पाऊस' या विषयाशी संबंधित कोणतेही सहा सुंदर शब्द लिहा.","मेघ, थेंब, इंद्रधनुष्य, हिरवळ, मृदगंध, झरे."]
+  ],
+  m4:[
+    ["पाऊस किंवा निसर्ग या विषयावर तुमच्या शब्दांत चार ओळींची छोटीशी कविता रचा व तिचा आशय लिहा.","आभाळात जमले काळे ढग, / थेंब थेंब बरसे हिरवे जग; / नाचे मोर रानी आनंदाने, / गाऊया चला पावसाचे गाणे! (पावसाच्या आगमनाने निसर्ग हिरवागार होऊन सर्वांना आनंद मिळतो.)"]
+  ]
+}
+};
 
-    function generatePaper() {
-        var school = escapeHtml(document.getElementById("sg5School").value.trim() || "शाळेचे नाव");
-        var chapterId = document.getElementById("sg5Chapter").value;
-        var chapterData = DB[chapterId];
-        
-        var d = new Date();
-        var dateStr = d.toLocaleDateString('mr-IN');
+var lessonWrap=root.querySelector("#sg7m26Lessons"),school=root.querySelector("#sg7m26School"),test=root.querySelector("#sg7m26Test"),timeEl=root.querySelector("#sg7m26Time"),statusEl=root.querySelector("#sg7m26Status"),previewArea=root.querySelector("#sg7m26PreviewArea"),paper=root.querySelector("#sg7m26Paper"),btnGen=root.querySelector("#sg7m26Generate"),btnKey=root.querySelector("#sg7m26Key"),btnPrev=root.querySelector("#sg7m26Preview"),btnPrint=root.querySelector("#sg7m26Print"),btnAll=root.querySelector("#sg7m26SelectAll");
+var current=null,paperMode="qcas",activeCat="all",selectedMarks=20;
 
-        // Select Random Questions
-        // 2 MCQ, 2 Fill, 2 Solve, 1 Long
-        var mcqs = pickRandom(chapterData.mcq, 2);
-        var fills = pickRandom(chapterData.fill, 2);
-        var solves = pickRandom(chapterData.solve, 2);
-        var longs = pickRandom(chapterData.long, 1);
+Object.keys(DB).forEach(function(k){
+  var it=DB[k];
+  var lab=document.createElement("label");
+  lab.className="sg7m26-lesson";
+  lab.setAttribute("data-sem",it.sem);
+  var bdg=it.sem==="s1"?'<span class="sg7m26-badge sg7m26-bS1">सत्र 1</span>':'<span class="sg7m26-badge sg7m26-bS2">सत्र 2</span>';
+  lab.innerHTML='<input type="checkbox" class="sg7m26-chk" value="'+k+'"> <span>'+bdg+'पाठ '+k+'. '+it.title+'</span>';
+  lessonWrap.appendChild(lab);
+});
 
-        var html = '<div class="sg5-watermark">SmartGuruji </div>';
-        
-        html += '<div class="sg5-paper-header">';
-        html += '<h1 class="sg5-school-title">' + school + '</h1>';
-        html += '<h2 class="sg5-exam-title">LBA आधारित सराव चाचणी</h2>';
-        html += '<div class="sg5-meta-row"><span>इयत्ता: 5 वी</span><span>विषय: गणित</span></div>';
-        html += '<div class="sg5-meta-row"><span>पाठ: ' + chapterData.title + '</span><span>गुण: 10</span></div>';
-        html += '</div>';
+var markBtns=root.querySelectorAll(".sg7m26-markBtn");
+for(var m=0;m<markBtns.length;m++){
+  markBtns[m].addEventListener("click",function(){
+    selectedMarks=parseInt(this.getAttribute("data-marks"),10)||20;
+    for(var j=0;j<markBtns.length;j++){markBtns[j].classList.remove("sg7m26-active");}
+    this.classList.add("sg7m26-active");
+    if(selectedMarks===15){timeEl.value="30";}
+    else if(selectedMarks===20){timeEl.value="45";}
+    else{timeEl.value="60";}
+  });
+}
 
-        // Q1. MCQ (2 Marks)
-        html += '<div class="sg5-q-main">प्र.१. योग्य उत्तर निवडून लिहा. (२ गुण)</div>';
-        var keyHtml = '<div class="sg5-key-sheet"><div class="sg5-key-title">उत्तरतालिका (Answer Key)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.१. योग्य उत्तर:</div>';
-        
-        for(var i=0; i<mcqs.length; i++){
-            html += '<div class="sg5-q-sub">' + mcqs[i].q + '</div>';
-            html += '<div class="sg5-options">';
-            for(var j=0; j<mcqs[i].opts.length; j++){
-                html += '<span>' + String.fromCharCode(65+j) + ') ' + mcqs[i].opts[j] + '</span>';
-            }
-            html += '</div>';
-            keyHtml += '<div class="sg5-key-ans">' + mcqs[i].q.split(' ')[0] + ' उत्तर: ' + mcqs[i].ans + '</div>';
-        }
-
-        // Q2. Fill in the blanks (2 Marks)
-        html += '<div class="sg5-q-main">प्र.२. रिकाम्या जागा भरा / एका वाक्यात उत्तरे लिहा. (२ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.२. अचूक उत्तरे:</div>';
-        for(var i=0; i<fills.length; i++){
-            html += '<div class="sg5-q-sub">' + fills[i].q + '</div><div class="sg5-ans-line"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + fills[i].q.split(' ')[0] + ' उत्तर: ' + fills[i].ans + '</div>';
-        }
-
-        // Q3. Solve (4 Marks)
-        html += '<div class="sg5-q-main">प्र.३. खालील उदाहरणे सोडवा. (४ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.३. अचूक उत्तरे:</div>';
-        for(var i=0; i<solves.length; i++){
-            html += '<div class="sg5-q-sub">' + solves[i].q + '</div><div class="sg5-ans-box"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + solves[i].q.split(' ')[0] + ' उत्तर: ' + solves[i].ans + '</div>';
-        }
-
-        // Q4. Long (2 Marks)
-        html += '<div class="sg5-q-main">प्र.४. खालील शाब्दिक उदाहरणे सोडवा / सविस्तर उत्तरे लिहा. (२ गुण)</div>';
-        keyHtml += '<div class="sg5-q-main">प्र.४. अचूक उत्तरे:</div>';
-        for(var i=0; i<longs.length; i++){
-            html += '<div class="sg5-q-sub">' + longs[i].q + '</div><div class="sg5-ans-box" style="height: 100px;"></div>';
-            keyHtml += '<div class="sg5-key-ans">' + longs[i].q.split(' ')[0] + ' उत्तर: ' + longs[i].ans + '</div>';
-        }
-
-        keyHtml += '</div>'; // End Key
-
-        document.getElementById("sg5PaperTarget").innerHTML = html + keyHtml;
-
-        // Enable buttons
-        document.getElementById("sg5BtnKey").disabled = false;
-        document.getElementById("sg5BtnPreview").disabled = false;
-        document.getElementById("sg5BtnPrint").disabled = false;
-        var previewArea = document.getElementById("sg5PreviewArea");
-        previewArea.style.display = "block";
-        previewArea.scrollIntoView({behavior: "smooth", block: "start"});
+var catBtns=root.querySelectorAll(".sg7m26-catBtn");
+for(var c=0;c<catBtns.length;c++){
+  catBtns[c].addEventListener("click",function(){
+    activeCat=this.getAttribute("data-cat");
+    for(var j=0;j<catBtns.length;j++){catBtns[j].classList.remove("sg7m26-catOn");}
+    this.classList.add("sg7m26-catOn");
+    var items=lessonWrap.querySelectorAll(".sg7m26-lesson");
+    for(var k=0;k<items.length;k++){
+      items[k].style.display=(activeCat==="all"||items[k].getAttribute("data-sem")===activeCat)?"flex":"none";
     }
+  });
+}
 
-    function escapeHtml(value) {
-        return String(value)
-            .replace(/&/g, "&amp;")
-            .replace(/</g, "&lt;")
-            .replace(/>/g, "&gt;")
-            .replace(/"/g, "&quot;")
-            .replace(/'/g, "&#39;");
-    }
+function syncModeTabs(mode){
+  paperMode=mode;
+  var btns=root.querySelectorAll(".sg7m26-tabBtn,.sg7m26-miniTab");
+  for(var i=0;i<btns.length;i++){
+    if(btns[i].getAttribute("data-mode")===mode){btns[i].classList.add("sg7m26-active");}
+    else{btns[i].classList.remove("sg7m26-active");}
+  }
+  if(current){render();}
+}
+var modeBtns=root.querySelectorAll(".sg7m26-tabBtn,.sg7m26-miniTab");
+for(var mb=0;mb<modeBtns.length;mb++){
+  modeBtns[mb].addEventListener("click",function(){syncModeTabs(this.getAttribute("data-mode"));});
+}
 
-    function pickRandom(arr, count) {
-        var copy = arr.slice();
-        var result = [];
-        for(var i=0; i<count; i++) {
-            if(copy.length === 0) break;
-            var idx = Math.floor(Math.random() * copy.length);
-            result.push(copy[idx]);
-            copy.splice(idx, 1);
-        }
-        return result;
-    }
+function esc(v){var d=document.createElement("div");d.textContent=v==null?"":String(v);return d.innerHTML;}
+function shuf(a){var x=a.slice(),i,j,t;for(i=x.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=x[i];x[i]=x[j];x[j]=t;}return x;}
+function checked(){return Array.prototype.slice.call(root.querySelectorAll(".sg7m26-chk:checked")).map(function(x){return x.value;});}
+function msg(t,good){statusEl.className="sg7m26-status "+(good?"sg7m26-ok":"sg7m26-warn");statusEl.textContent=t;}
+function pool(ids,type){var a=[];ids.forEach(function(id){a=a.concat(DB[id][type]||[]);});return shuf(a);}
 
-    function toggleKey() {
-        var keySheet = document.querySelector('.sg5-key-sheet');
-        if(keySheet) {
-            if(keySheet.style.display === 'block') {
-                keySheet.style.display = 'none';
-            } else {
-                keySheet.style.display = 'block';
-            }
-        }
-    }
+function generate(){
+  var ids=checked();
+  if(!ids.length){msg("कृपया किमान एक पाठ किंवा कविता निवडा.",false);alert("कृपया किमान एक पाठ किंवा कविता निवडा.");return;}
+  var targetMarks=selectedMarks;
+  var p={
+    mcq:pool(ids,"mcq"),
+    fill:pool(ids,"fill"),
+    gram:pool(ids,"gram"),
+    m1:pool(ids,"m1"),
+    m2:pool(ids,"m2"),
+    m3:pool(ids,"m3"),
+    m4:pool(ids,"m4")
+  };
 
-    function togglePreview() {
-        var preview = document.getElementById("sg5PreviewArea");
-        if(preview.style.display === 'block') {
-            preview.style.display = 'none';
-        } else {
-            preview.style.display = 'block';
-            preview.scrollIntoView({behavior: "smooth"});
-        }
-    }
+  var blueprint={
+    15:{mcq:3,fill:2,gram:2,m1:2,m2:3,m3:0,m4:0},
+    20:{mcq:4,fill:2,gram:3,m1:3,m2:2,m3:0,m4:1},
+    30:{mcq:5,fill:3,gram:3,m1:3,m2:3,m3:2,m4:1}
+  };
+  var bp=blueprint[targetMarks]||blueprint[20];
 
-    // Bind Events
-    document.getElementById("sg5BtnGenerate").addEventListener("click", generatePaper);
-    document.getElementById("sg5BtnKey").addEventListener("click", toggleKey);
-    document.getElementById("sg5BtnPreview").addEventListener("click", togglePreview);
-    document.getElementById("sg5BtnPrint").addEventListener("click", printPaper);
+  var wMcq=Math.min(bp.mcq,p.mcq.length);
+  var wFill=Math.min(bp.fill,p.fill.length);
+  var wGram=Math.min(bp.gram,p.gram.length);
+  var wM1=Math.min(bp.m1,p.m1.length);
+  var wM2=Math.min(bp.m2,p.m2.length);
+  var wM3=Math.min(bp.m3,p.m3.length);
+  var wM4=Math.min(bp.m4,p.m4.length);
 
-    function printPaper() {
-        var paper = document.getElementById("sg5PaperTarget");
-        if (!paper || !paper.innerHTML.trim()) return;
+  var used=wMcq+wFill+wGram+wM1+wM2*2+wM3*3+wM4*4;
+  var rem=targetMarks-used;
 
-        var printWindow = window.open("", "_blank", "width=900,height=700");
-        if (!printWindow) {
-            alert("Print window उघडता आले नाही. कृपया Pop-up परवानगी द्या.");
-            return;
-        }
+  while(rem>=4 && p.m4.length>wM4){wM4++;rem-=4;}
+  while(rem>=3 && p.m3.length>wM3){wM3++;rem-=3;}
+  while(rem>=2 && p.m2.length>wM2){wM2++;rem-=2;}
+  while(rem>=1 && p.mcq.length>wMcq){wMcq++;rem-=1;}
+  while(rem>=1 && p.fill.length>wFill){wFill++;rem-=1;}
+  while(rem>=1 && p.gram.length>wGram){wGram++;rem-=1;}
+  while(rem>=1 && p.m1.length>wM1){wM1++;rem-=1;}
 
-        var printDoc = printWindow.document;
-        printDoc.open();
-        printDoc.write("<!DOCTYPE html><html lang='mr'><head><meta charset='UTF-8'>");
-        printDoc.write("<meta name='viewport' content='width=device-width, initial-scale=1'>");
-        printDoc.write("<title>इयत्ता 5 वी गणित - LBA प्रश्नपत्रिका</title>");
-        printDoc.write("<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&display=swap' rel='stylesheet'>");
-        printDoc.write("<style>");
-        printDoc.write("@page{size:A4 portrait;margin:15mm}*{box-sizing:border-box}body{margin:0;color:#000;font-family:'Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:12pt;line-height:1.5}");
-        printDoc.write(".sg5-a4-sheet{width:100%;min-height:0;margin:0;padding:0 0 18mm;position:relative;box-shadow:none}");
-        printDoc.write(".sg5-paper-header{text-align:center;border-bottom:2px solid #000;padding-bottom:10px;margin-bottom:15px}");
-        printDoc.write(".sg5-school-title{font-size:20pt;font-weight:900;margin:0}.sg5-exam-title{font-size:15pt;font-weight:800;margin:5px 0}");
-        printDoc.write(".sg5-meta-row{display:flex;justify-content:space-between;gap:12px;font-weight:700;margin-top:8px;font-size:11pt}");
-        printDoc.write(".sg5-q-main{font-weight:900;font-size:12pt;margin:14px 0 5px;break-after:avoid}");
-        printDoc.write(".sg5-q-sub{font-weight:600;margin:8px 0 4px 12px;break-inside:avoid}");
-        printDoc.write(".sg5-options{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-left:25px;margin-bottom:10px}");
-        printDoc.write(".sg5-ans-line{width:95%;height:20px;border-bottom:1px dotted #666;margin:5px 0 10px 25px}");
-        printDoc.write(".sg5-ans-box{width:95%;height:60px;border:1px solid #999;margin:5px 0 10px 25px}");
-        printDoc.write(".sg5-key-sheet{display:none;margin-top:20px;border-top:3px dashed #aaa;padding-top:15px}");
-        printDoc.write(".sg5-key-title{text-align:center;font-size:16pt;font-weight:900;text-decoration:underline;margin-bottom:15px}");
-        printDoc.write(".sg5-key-ans{font-weight:700;margin:0 0 6px 20px;color:#000}");
-        printDoc.write(".sg5-watermark{position:fixed;bottom:2mm;right:2mm;font-size:10pt;font-weight:800;color:#999;font-style:italic}");
-        printDoc.write("</style></head><body>");
-        printDoc.write("<main class='sg5-a4-sheet'>" + paper.innerHTML + "</main>");
-        printDoc.write("</body></html>");
-        printDoc.close();
+  var sel={
+    mcq:p.mcq.slice(0,wMcq),
+    fill:p.fill.slice(0,wFill),
+    gram:p.gram.slice(0,wGram),
+    m1:p.m1.slice(0,wM1),
+    m2:p.m2.slice(0,wM2),
+    m3:p.m3.slice(0,wM3),
+    m4:p.m4.slice(0,wM4)
+  };
+  var totalMarks=sel.mcq.length+sel.fill.length+sel.gram.length+sel.m1.length+sel.m2.length*2+sel.m3.length*3+sel.m4.length*4;
+  var baseTest=test.value.trim()||"अध्ययन आधारित मूल्यमापन (LBA / FA)";
+  var lessonNums=ids.join(", ");
+  var lessonNames=ids.map(function(id){return id+". "+DB[id].title;}).join(" | ");
+  current={
+    school:school.value.trim()||"सरकारी मराठी उच्च प्राथमिक शाळा",
+    test:baseTest+" (पाठ क्र.: "+lessonNums+")",
+    lessonSummary:lessonNames,
+    marks:totalMarks,
+    time:timeEl.value,
+    sel:sel
+  };
+  render();
+  previewArea.style.display="block";
+  btnKey.disabled=false;btnPrev.disabled=false;btnPrint.disabled=false;
+  btnKey.textContent="🔑 उत्तरतालिका दाखवा / लपवा";
+  msg(totalMarks+" गुणांची मराठी प्रश्नपत्रिका (पाठ क्र.: "+lessonNums+") यशस्वीरीत्या तयार झाली.",true);
+  setTimeout(function(){try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}},60);
+}
 
-        var key = printDoc.querySelector(".sg5-key-sheet");
-        if (key) key.style.display = "none";
-        printWindow.focus();
-        setTimeout(function() {
-            printWindow.print();
-            printWindow.close();
-        }, 500);
-    }
+function render(){
+  var d=current,s=d.sel,isAns=(paperMode==="qcas"),h="",key="",qn=1;
+  paper.className="sg7m26-sheet"+(isAns?"":" sg7m26-qpOnly");
+  h+='<div class="sg7m26-header">';
+  h+='<div class="sg7m26-school">'+esc(d.school)+'</div>';
+  h+='<div class="sg7m26-test">'+esc(d.test)+'</div>';
+  h+='<div class="sg7m26-lessonInfo">घटक : '+esc(d.lessonSummary)+'</div>';
+  h+='<div class="sg7m26-modeBadge">'+(isAns?"प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)":"प्रश्नपत्रिका (Question Paper)")+'</div>';
+  h+='<div class="sg7m26-meta"><span>इयत्ता: 7 वी</span><span>विषय: मराठी (प्रथम भाषा)</span><span>एकूण गुण: '+d.marks+'</span><span>वेळ: '+d.time+' मिनिटे</span></div>';
+  if(isAns){
+    h+='<div class="sg7m26-studentRow"><span>विद्यार्थ्याचे नाव: ____________________________________</span><span>हजेरी क्र.: ______</span><span>दिनांक: ___/___/20__</span></div>';
+  }
+  h+='</div>';
 
+  key='<div id="sg7m26KeySheet" class="sg7m26-keySheet"><div class="sg7m26-keyTitle">उत्तरतालिका (Answer Key)</div>';
+
+  if(s.mcq.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. योग्य पर्याय निवडून पूर्ण उत्तर लिहा.</span><span class="sg7m26-qmarks">['+s.mcq.length+' × 1 = '+s.mcq.length+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. बहुपर्यायी उत्तरे:</span></div>';
+    s.mcq.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div><div class="sg7m26-options">';
+      x[1].forEach(function(o,j){h+='<div>'+String.fromCharCode(65+j)+') '+esc(o)+'</div>';});
+      h+='</div>';
+      if(isAns){h+='<div class="sg7m26-ansLine"><span>उत्तर:</span><span class="sg7m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[2])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.fill.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. रिकाम्या जागा योग्य शब्दांनी भरा.</span><span class="sg7m26-qmarks">['+s.fill.length+' × 1 = '+s.fill.length+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. रिकाम्या जागा:</span></div>';
+    s.fill.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7m26-ansLine"><span>उत्तर:</span><span class="sg7m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.gram.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. भाषाभ्यास व शब्दसंपत्ती (सूचनेप्रमाणे उत्तरे लिहा).</span><span class="sg7m26-qmarks">['+s.gram.length+' × 1 = '+s.gram.length+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. भाषाभ्यास उत्तरे:</span></div>';
+    s.gram.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7m26-ansLine"><span>उत्तर:</span><span class="sg7m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m1.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची एका वाक्यात उत्तरे लिहा.</span><span class="sg7m26-qmarks">['+s.m1.length+' × 1 = '+s.m1.length+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. एका वाक्यात उत्तरे:</span></div>';
+    s.m1.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7m26-ansLine"><span>उत्तर:</span><span class="sg7m26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m2.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची दोन ते तीन वाक्यांत उत्तरे लिहा.</span><span class="sg7m26-qmarks">['+s.m2.length+' × 2 = '+(s.m2.length*2)+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. दोन गुणांची उत्तरे:</span></div>';
+    s.m2.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7m26-box"></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m3.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची तीन ते चार वाक्यांत सविस्तर उत्तरे लिहा.</span><span class="sg7m26-qmarks">['+s.m3.length+' × 3 = '+(s.m3.length*3)+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. तीन गुणांची उत्तरे:</span></div>';
+    s.m3.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7m26-box sg7m26-medbox"></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m4.length){
+    h+='<div class="sg7m26-sec"><div class="sg7m26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची सविस्तर उत्तरे / भावार्थ / टीप / निबंध लिहा.</span><span class="sg7m26-qmarks">['+s.m4.length+' × 4 = '+(s.m4.length*4)+' गुण]</span></div>';
+    key+='<div class="sg7m26-qhead"><span>प्र. '+qn+'. चार गुणांची उत्तरे:</span></div>';
+    s.m4.forEach(function(x,i){
+      h+='<div class="sg7m26-qblock"><div class="sg7m26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7m26-box sg7m26-longbox"></div>';}
+      h+='</div>';
+      key+='<div class="sg7m26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';
+  }
+
+  h+='<div class="sg7m26-watermark">SmartGuruji</div>';
+  key+='</div>';
+  paper.innerHTML=h+key;
+}
+
+btnGen.addEventListener("click",function(e){e.preventDefault();generate();});
+btnAll.addEventListener("click",function(){
+  var vis=Array.prototype.slice.call(lessonWrap.querySelectorAll(".sg7m26-lesson")).filter(function(el){return el.style.display!=="none";});
+  var allOn=vis.every(function(el){return el.querySelector(".sg7m26-chk").checked;});
+  vis.forEach(function(el){el.querySelector(".sg7m26-chk").checked=!allOn;});
+});
+btnKey.addEventListener("click",function(){
+  if(!current) return;
+  var s=paper.querySelector("#sg7m26KeySheet");
+  if(!s) return;
+  var show=s.style.display!=="block";
+  s.style.display=show?"block":"none";
+  btnKey.textContent=show?"🔐 उत्तरतालिका लपवा":"🔑 उत्तरतालिका दाखवा / लपवा";
+});
+btnPrev.addEventListener("click",function(){
+  if(!current) return;
+  try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}
+});
+btnPrint.addEventListener("click",function(){
+  if(!current){alert("प्रथम पेपर तयार करा.");return;}
+  var clone=paper.cloneNode(true);
+  var ks=clone.querySelector("#sg7m26KeySheet");
+  if(ks){ks.parentNode.removeChild(ks);}
+  var pCss="@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');@page{size:A4 portrait;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:14.5px;line-height:1.58}.sg7m26-sheet{width:100%;min-height:270mm;padding:10mm 11mm 16mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px}.sg7m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}.sg7m26-school{font-size:19.5px;font-weight:800;margin:0}.sg7m26-test{font-size:16px;font-weight:800;margin:2px 0 3px}.sg7m26-lessonInfo{font-size:12.5px;font-weight:700;color:#1e293b;margin:0 0 4px}.sg7m26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:12px;font-weight:800;margin-bottom:4px}.sg7m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:13px;font-weight:800;flex-wrap:wrap}.sg7m26-studentRow{display:flex;justify-content:space-between;gap:8px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:12.5px;font-weight:700;flex-wrap:wrap}.sg7m26-sec{margin-bottom:10px}.sg7m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:800;margin:11px 0 6px;padding-bottom:2px;border-bottom:1px solid #94a3b8}.sg7m26-qmarks{font-size:12.8px;font-weight:800;white-space:nowrap;margin-left:8px}.sg7m26-qblock{margin:6px 0 9px;break-inside:avoid;page-break-inside:avoid}.sg7m26-q{margin:4px 0 3px 8px;font-weight:700}.sg7m26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;margin:3px 0 5px 20px;font-size:13.2px;font-weight:600}.sg7m26-ansLine{display:flex;align-items:flex-end;gap:7px;margin:5px 0 10px 20px;font-size:13px;font-weight:700}.sg7m26-line{flex:1;height:22px;border-bottom:1.2px dotted #444}.sg7m26-box{width:94%;height:82px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,#e2e8f0 25px,#e2e8f0 26px)}.sg7m26-medbox{height:114px}.sg7m26-longbox{height:146px}.sg7m26-watermark{position:fixed;right:12mm;bottom:7mm;font-size:9.5px;color:rgba(0,0,0,.44);font-style:italic;font-weight:800;letter-spacing:.4px}";
+  try{
+    var fr=document.createElement("iframe");
+    fr.style.cssText="position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+    document.body.appendChild(fr);
+    var doc=fr.contentWindow.document;
+    doc.open();
+    doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 7 वी मराठी LBA / FA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body>'+clone.outerHTML+'</body></html>');
+    doc.close();
+    setTimeout(function(){
+      try{fr.contentWindow.focus();fr.contentWindow.print();}
+      catch(err){window.print();}
+      finally{setTimeout(function(){if(fr.parentNode){fr.parentNode.removeChild(fr);}},2000);}
+    },600);
+  }catch(e){
+    window.print();
+  }
+});
+}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initSg7Mar26);}
+else{initSg7Mar26();}
 })();
 </script>
 </body>
